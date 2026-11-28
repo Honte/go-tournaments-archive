@@ -2,7 +2,6 @@ stages:
   - type: tournament
     file: wwagc1989.txt
     category: wwagc
-    notes: No results available.
     scoringColumns:
       - wins
       - sos
@@ -12,4 +11,4 @@ stages:
     findSharedPlaces: true
     collapsed: false
     games:
-      - 2-1 1:W+6.5 round:1 sgf:1989/4-YingKan-LixianAo.sgf
+      - 2-1 1:W+6.5 round:4 sgf:1989/4-YingKan-LixianAo.sgf

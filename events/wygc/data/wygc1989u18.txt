@@ -1,5 +1,18 @@
 ; PC[SG, Singapore]
 ; DT[1989-08-08,1989-08-11]
-1 Kim Mansoo 31k KR xxx 2+ 1
-2 Liu Yiyi 31k CN xxx 1- 2
-3 Nechanicky Radek 31k CS xxx 0= 3
+   1 Kim Mansoo                     4d KR  xxx    2-  14+   6+   7+  11+   3+   2+     4     9    14
+   2 Liu Yiyi                       1p CN  xxx    1+   7+   4+   3+   8+   4+   1-     5    17    17
+   3 Tada Takumi                    6d JP  xxx   11+  13+   5+   2-   4+   1-   4+     4     9    14
+   4 Nechanicky Radek               5d CS  xxx   12+   6+   2-   5+   3-   2-   3-     3     8    17
+   5 Ong Peng-Gee                   2d SG  xxx   15+   8+   3-   4-   9+   0=   0=     3     6    13
+   6 Chang Stanley                  4d CA  xxx    9+   4-   1-  12+  10+   0=   0=     3     6    13
+   7 Chan Wai-Kit                   5d HK  xxx   14+   2-   9+   1-  13+   0=   0=     3     4    13
+   8 Teng Boon-Ping                 1d MY  xxx   16+   5-  13+  10+   2-   0=   0=     3     4    12
+   9 Han Hou-En                     5d US  xxx    6-  12+   7-  16+   5-   0=   0=     2     3    12
+  10 Chen Yen-Hua                   2d US  xxx   13-  11+  16+   8-   6-   0=   0=     2     3    10
+  11 Pomstra Willem-Koen            1d NL  xxx    3-  10-  15+  13+   1-   0=   0=     2     2    12
+  12 Rosenstiehl Fabrice            1d FR  xxx    4-   9-  14+   6-  15+   0=   0=     2     2    10
+  13 Ong Peng-Chwan                 1k SG  xxx   10+   3-   8-  11-   7-   0=   0=     1     2    14
+  14 Yong Yew-Fook                  1k SG  xxx    7-   1-  12-  15-  16+   0=   0=     1     1    11
+  15 Roermund Martijn_van           1k NL  xxx    5-  16-  11-  14+  12-   0=   0=     1     1     9
+  16 Roehri Christophe              1k FR  xxx    8-  15+  10-   9-  14-   0=   0=     1     1     9

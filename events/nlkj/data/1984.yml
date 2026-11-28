@@ -1,0 +1,16 @@
+name: NK Jeugd
+stages:
+  - type: tournament
+    file: nlj1984.txt
+    category: u18
+    name: U18
+    dir: 1984/u18
+    notes: No results available
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - wins
+      - place
+    findSharedPlaces: true
+    collapsed: false
