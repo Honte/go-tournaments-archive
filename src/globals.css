@@ -95,8 +95,9 @@
 
   --color-archive-page: #15181c;
   --color-archive-surface: #1e2329;
-  --color-archive-text: #f1f4f6;
+  --color-archive-text: #c3c9d0;
   --color-archive-shell: #0d0f12;
+  --color-archive-shell-text: var(--color-archive-text);
   --color-archive-accent: #c68e1e;
   --color-archive-accent-text: #1a160b;
 
