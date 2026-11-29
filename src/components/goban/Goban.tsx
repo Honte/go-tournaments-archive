@@ -16,8 +16,8 @@ export type GobanProps = {
   board: Board;
   mark?: SgfMove;
   pointer?: SgfPointer;
-  onClick?: (move: SgfMove, svg: SVGSVGElement) => void;
-  onMouseMove?: (move: SgfMove, svg: SVGSVGElement) => void;
+  onClick?: (move: SgfMove | null, svg: SVGSVGElement) => void;
+  onMouseMove?: (move: SgfMove | null, svg: SVGSVGElement) => void;
   onWheel?: (event: WheelEvent<SVGSVGElement>) => void;
 };
 
@@ -50,17 +50,11 @@ export function Goban({ className, board, mark, pointer, onClick, onMouseMove, o
           return;
         }
 
-        const vertex = getVertex(ev, size);
+        const move = getMove(board, ev);
 
-        if (
-          vertex[0] >= 0 &&
-          vertex[1] >= 0 &&
-          vertex[0] < size &&
-          vertex[1] < size &&
-          !isSameVertex(vertex, lastTriggered.current)
-        ) {
-          onMouseMove({ sign: (board.get(vertex) ?? 0) as Sign, vertex }, ev.currentTarget);
-          lastTriggered.current = vertex;
+        if (!isSameVertex(move?.vertex, lastTriggered.current)) {
+          lastTriggered.current = move ? move.vertex : undefined;
+          onMouseMove(move, ev.currentTarget);
           ev.stopPropagation();
         }
       }}
@@ -69,12 +63,17 @@ export function Goban({ className, board, mark, pointer, onClick, onMouseMove, o
           return;
         }
 
-        const vertex = getVertex(ev, size);
-
-        if (vertex[0] >= 0 && vertex[1] >= 0 && vertex[0] < size && vertex[1] < size) {
-          onClick({ sign: (board.get(vertex) ?? 0) as Sign, vertex }, ev.currentTarget);
-          ev.stopPropagation();
+        onClick(getMove(board, ev), ev.currentTarget);
+        ev.stopPropagation();
+      }}
+      onMouseLeave={(ev) => {
+        if (typeof onMouseMove !== 'function') {
+          return;
         }
+
+        lastTriggered.current = undefined;
+        onMouseMove(null, ev.currentTarget);
+        ev.stopPropagation();
       }}
     >
       <defs>
@@ -183,6 +182,20 @@ function getVertex(ev: MouseEvent, size: number): Vertex {
   const height = rect.height / (size + 1);
 
   return [Math.round((ev.clientX - rect.left) / width) - 1, Math.round((ev.clientY - rect.top) / height) - 1];
+}
+
+function getMove(board: Board, ev: MouseEvent): SgfMove | null {
+  const size = board.width;
+  const vertex = getVertex(ev, size);
+
+  if (vertex[0] >= 0 && vertex[1] >= 0 && vertex[0] < size && vertex[1] < size) {
+    return {
+      sign: (board.get(vertex) ?? 0) as Sign,
+      vertex,
+    };
+  }
+
+  return null;
 }
 
 function isSameVertex(a?: Vertex, b?: Vertex) {

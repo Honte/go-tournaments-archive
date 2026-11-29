@@ -1,23 +1,28 @@
 import Board from '@sabaki/go-board';
 import { clsx } from 'clsx';
-import { type ChangeEvent, useCallback, useEffect, useMemo, useState, type WheelEvent } from 'react';
+import { type ChangeEvent, type ReactNode, useCallback, useEffect, useMemo, useState, type WheelEvent } from 'react';
 import {
   FaBackward,
   FaBackwardFast,
   FaBackwardStep,
+  FaChevronLeft,
+  FaChevronRight,
   FaForward,
   FaForwardFast,
   FaForwardStep,
   FaPause,
   FaPlay,
+  FaXmark,
 } from 'react-icons/fa6';
 import type { EventContext } from '@/schema/event';
 import type { Translations } from '@/i18n/consts';
-import { getTranslator } from '@/i18n/translator';
+import { getTranslation, getTranslator } from '@/i18n/translator';
 import { between } from '@/libs/math';
 import type { SgfData, SgfEdit, SgfMove, SgfPlayer } from '@/libs/sgf';
 import { Goban, type SgfPointer } from '@/components/goban/Goban';
 import { Stone } from '@/components/Stone';
+import { Button } from '@/components/ui/Button';
+import { CountryLink } from '@/components/ui/CountryLink';
 import { PlayerCell } from '@/components/ui/PlayerCell';
 import { Slider } from '@/components/ui/Slider';
 import { GameControlButton } from '@/components/viewer/GameControlButton';
@@ -25,11 +30,20 @@ import { GameControlButton } from '@/components/viewer/GameControlButton';
 type GameViewerContentProps = {
   event: EventContext;
   sgf: SgfData;
+  title?: string;
   translations: Translations;
+  actions?: ReactNode;
+  onClose: () => void;
+  onPrevious?: () => void;
+  onNext?: () => void;
+  loading?: boolean;
 };
 
+// Keeps the element's size while hiding its content behind a pulsing placeholder.
+const SKELETON = 'animate-pulse rounded-sm bg-archive-surface-muted text-transparent select-none *:invisible';
+
 function GameViewerContent(props: GameViewerContentProps) {
-  const { event, sgf, translations } = props;
+  const { event, sgf, title, translations, actions, onClose, onPrevious, onNext, loading } = props;
   const t = getTranslator(translations);
   const [position, setPosition] = useState(sgf.moves.length);
   const [playing, setPlaying] = useState(false);
@@ -108,8 +122,8 @@ function GameViewerContent(props: GameViewerContentProps) {
   );
 
   const goToMove = useCallback(
-    (boardMove: SgfMove) => {
-      const gameMove = findMove(sgf.moves, boardMove, position);
+    (boardMove: SgfMove | null) => {
+      const gameMove = boardMove && findMove(sgf.moves, boardMove, position);
 
       if (gameMove) {
         setPosition(sgf.moves.indexOf(gameMove) + 1);
@@ -120,8 +134,8 @@ function GameViewerContent(props: GameViewerContentProps) {
   );
 
   const showPointer = useCallback(
-    (boardMove: SgfMove, element: SVGSVGElement) => {
-      const gameMove = findMove(sgf.moves, boardMove, position);
+    (boardMove: SgfMove | null, element: SVGSVGElement) => {
+      const gameMove = boardMove && findMove(sgf.moves, boardMove, position);
 
       element.style.cursor = gameMove ? 'pointer' : 'default';
       setPointer(
@@ -140,7 +154,7 @@ function GameViewerContent(props: GameViewerContentProps) {
   const board = useMemo(() => {
     let state = Board.fromDimensions(sgf.size, sgf.size);
 
-    for (let i = 0; i < position; i++) {
+    for (let i = 0; i < (loading ? 0 : position); i++) {
       const move = sgf.moves[i];
 
       if ('vertex' in move) {
@@ -161,7 +175,7 @@ function GameViewerContent(props: GameViewerContentProps) {
     }
 
     return state;
-  }, [position, sgf.moves, sgf.size]);
+  }, [loading, position, sgf.moves, sgf.size]);
 
   useEffect(() => {
     if (!playing) {
@@ -228,69 +242,141 @@ function GameViewerContent(props: GameViewerContentProps) {
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [goBack, goBackTen, goForwardTen, goNext, goToEnd, goToStart, togglePlay]);
 
+  // Portrait stacks every block with `order`; on md landscape the two `contents` wrappers become the board and side columns.
   return (
-    <div className="flex min-h-0 flex-1 flex-col gap-2 p-2 md:px-4">
-      <div className="flex shrink-0 items-center justify-between text-sm font-semibold">
-        <span>
-          {t('game.komi')}: {sgf.komi && !isNaN(sgf.komi) ? sgf.komi : '?'}
-        </span>
-        <span>
-          {t('game.result')}: {sgf.result ?? '?'}
-        </span>
-        <span>{t('game.prisoners')}</span>
+    <div className="flex min-h-0 flex-1 flex-col gap-2 p-2 md:px-4 md:landscape:flex-row md:landscape:gap-4 md:landscape:p-4">
+      <div className="contents md:landscape:flex md:landscape:min-w-0 md:landscape:flex-1 md:landscape:flex-col md:landscape:gap-2">
+        {/* Landscape size = space left beside the 20rem panel, or below the slider and buttons, whichever is smaller. */}
+        <div
+          className={`
+            order-3 flex min-h-0 flex-1 items-center justify-center overflow-hidden
+            md:landscape:size-[min(95vw_-_23rem,95dvh_-_6.5rem)] md:landscape:flex-none
+          `}
+        >
+          <Goban
+            board={board}
+            mark={loading ? undefined : getPrevMove(sgf.moves, position)}
+            pointer={pointer}
+            className={clsx('block aspect-square max-h-full max-w-full rounded-md', loading && 'animate-pulse')}
+            onClick={goToMove}
+            onMouseMove={showPointer}
+            onWheel={onBoardWheel}
+          />
+        </div>
+
+        <div className="order-4 shrink-0">
+          <Slider min={0} max={maxMove} value={position} onChange={onSliderChange} />
+        </div>
+
+        <div className="order-5 grid shrink-0 grid-cols-7 gap-1">
+          <GameControlButton label={t('game.controls.first')} icon={<FaBackwardFast />} onClick={goToStart} />
+          <GameControlButton label={t('game.controls.backTen')} icon={<FaBackward />} onClick={goBackTen} />
+          <GameControlButton label={t('game.controls.previous')} icon={<FaBackwardStep />} onClick={goBack} />
+          <GameControlButton
+            label={playing ? t('game.controls.pause') : t('game.controls.play')}
+            icon={playing ? <FaPause /> : <FaPlay />}
+            active={playing}
+            onClick={togglePlay}
+          />
+          <GameControlButton label={t('game.controls.next')} icon={<FaForwardStep />} onClick={goNext} />
+          <GameControlButton label={t('game.controls.forwardTen')} icon={<FaForward />} onClick={goForwardTen} />
+          <GameControlButton label={t('game.controls.end')} icon={<FaForwardFast />} onClick={goToEnd} />
+        </div>
       </div>
 
-      <div className="flex shrink-0 flex-col gap-1">
-        <PlayerRow
-          event={event}
-          player={sgf.black}
-          color="black"
-          locale={translations.locale}
-          prisoners={board.getCaptures(1)}
-        />
-        <PlayerRow
-          event={event}
-          player={sgf.white}
-          color="white"
-          locale={translations.locale}
-          prisoners={board.getCaptures(-1)}
-        />
-      </div>
+      <div className="contents md:landscape:flex md:landscape:w-80 md:landscape:shrink-0 md:landscape:flex-col md:landscape:gap-3 md:landscape:overflow-y-auto">
+        <div className="flex items-center gap-2">
+          {(onPrevious || onNext) && (
+            <HeaderButton label={t('game.controls.previousGame')} onClick={onPrevious}>
+              <FaChevronLeft />
+            </HeaderButton>
+          )}
+          <h2
+            className={clsx('line-clamp-2 min-w-0 flex-1 text-base font-semibold', loading && !title && SKELETON)}
+            title={title ?? sgf.title}
+          >
+            {title ?? sgf.title}
+          </h2>
+          {(onPrevious || onNext) && (
+            <HeaderButton label={t('game.controls.nextGame')} onClick={onNext}>
+              <FaChevronRight />
+            </HeaderButton>
+          )}
+          <HeaderButton label={t('navigation.close')} onClick={onClose}>
+            <FaXmark />
+          </HeaderButton>
+        </div>
+        <div
+          className={`
+            order-1 flex shrink-0 items-center justify-between
+            md:landscape:order-2 md:landscape:flex-col md:landscape:items-stretch md:landscape:gap-1
+            text-sm font-semibold md:landscape:rounded-md md:landscape:p-3
+            md:landscape:border md:landscape:border-archive-border md:landscape:bg-archive-surface
+            ${loading ? '*:animate-pulse *:rounded-sm *:bg-archive-surface-muted *:text-transparent' : ''}
+          `}
+        >
+          <span>
+            {t('game.komi')}: {sgf.komi && !isNaN(sgf.komi) ? sgf.komi : '?'}
+          </span>
+          <span>
+            {t('game.result')}: {sgf.result ?? '?'}
+          </span>
+          <span className="md:landscape:hidden">{t('game.prisoners')}</span>
+        </div>
 
-      <div className="flex min-h-0 flex-1 items-center justify-center overflow-hidden">
-        <Goban
-          board={board}
-          mark={getPrevMove(sgf.moves, position)}
-          pointer={pointer}
-          className="block aspect-square max-h-full max-w-full rounded-md"
-          onClick={goToMove}
-          onMouseMove={showPointer}
-          onWheel={onBoardWheel}
-        />
-      </div>
+        <div className="order-2 flex shrink-0 flex-col gap-1 md:landscape:order-1 md:landscape:gap-3">
+          <PlayerRow
+            event={event}
+            player={sgf.black}
+            color="black"
+            translations={translations}
+            prisoners={board.getCaptures(1)}
+            loading={loading}
+          />
+          <PlayerRow
+            event={event}
+            player={sgf.white}
+            color="white"
+            translations={translations}
+            prisoners={board.getCaptures(-1)}
+            loading={loading}
+          />
+        </div>
 
-      <div className="grid shrink-0 grid-cols-7 gap-1">
-        <GameControlButton label={t('game.controls.first')} icon={<FaBackwardFast />} onClick={goToStart} />
-        <GameControlButton label={t('game.controls.backTen')} icon={<FaBackward />} onClick={goBackTen} />
-        <GameControlButton label={t('game.controls.previous')} icon={<FaBackwardStep />} onClick={goBack} />
-        <GameControlButton
-          label={playing ? t('game.controls.pause') : t('game.controls.play')}
-          icon={playing ? <FaPause /> : <FaPlay />}
-          onClick={togglePlay}
-        />
-        <GameControlButton label={t('game.controls.next')} icon={<FaForwardStep />} onClick={goNext} />
-        <GameControlButton label={t('game.controls.forwardTen')} icon={<FaForward />} onClick={goForwardTen} />
-        <GameControlButton label={t('game.controls.end')} icon={<FaForwardFast />} onClick={goToEnd} />
-      </div>
-
-      <div className="shrink-0">
-        <Slider min={0} max={maxMove} value={position} onChange={onSliderChange} />
+        <footer className="order-6 flex shrink-0 items-center gap-3 pt-1 md:pb-2 md:landscape:contents">
+          {actions && <div className="md:landscape:order-3 md:landscape:*:mt-0">{actions}</div>}
+          <Button
+            type="button"
+            onClick={onClose}
+            className="mt-1 ml-auto md:landscape:order-4 md:landscape:mt-auto md:landscape:self-end"
+          >
+            {t('navigation.close')}
+          </Button>
+        </footer>
       </div>
     </div>
   );
 }
 
 export default GameViewerContent;
+
+function HeaderButton({ label, onClick, children }: { label: string; onClick?: () => void; children: ReactNode }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={!onClick}
+      className={`
+        inline-flex size-8 shrink-0 items-center justify-center rounded-sm
+        enabled:cursor-pointer enabled:hover:bg-archive-control-hover disabled:opacity-40
+      `}
+      aria-label={label}
+      title={label}
+    >
+      {children}
+    </button>
+  );
+}
 
 function isKeyboardInputTarget(target: EventTarget | null): boolean {
   if (!(target instanceof HTMLElement)) {
@@ -310,23 +396,90 @@ function PlayerRow({
   event,
   player,
   color,
-  locale,
+  translations,
   prisoners,
+  loading,
 }: {
   event: EventContext;
   player: SgfPlayer;
   color: 'black' | 'white';
-  locale: string;
+  translations: Translations;
   prisoners?: number;
+  loading?: boolean;
 }) {
+  const t = getTranslator(translations);
+  const country = event.showCountry ? player.country : undefined;
+  const won = player.won && !loading;
+
   return (
-    <div className="flex items-center gap-2 text-sm">
-      <Stone color={color} className="size-5" />
-      <div className={clsx('min-w-0', { 'font-semibold': player.won })}>
-        <PlayerCell event={event} player={{ ...player, id: player.id ?? '' }} locale={locale} />
+    <div
+      className={clsx(
+        `
+          relative flex items-center gap-2 md:landscape:gap-3
+          text-sm md:landscape:rounded-md md:landscape:p-3
+          md:landscape:border-2 md:landscape:bg-archive-surface
+        `,
+        won ? 'md:landscape:border-archive-accent-fill' : 'md:landscape:border-archive-border'
+      )}
+    >
+      {won && (
+        <span
+          className={`
+            absolute -top-2 left-3 hidden md:landscape:block
+            rounded-sm px-1.5 text-[10px] leading-4 font-semibold tracking-wide uppercase
+            bg-archive-accent-fill text-archive-accent-text
+          `}
+        >
+          {t('gamesFilter.winner')}
+        </span>
+      )}
+      <Stone color={color} className="size-5 shrink-0" />
+      <div
+        className={clsx('flex min-w-0 flex-wrap gap-x-1.5 md:landscape:flex-col', {
+          'font-semibold': won,
+          [SKELETON]: loading,
+        })}
+      >
+        <PlayerCell
+          event={event}
+          player={{ ...player, id: player.id ?? '' }}
+          locale={translations.locale}
+          showCountry={false}
+        />
+        {country && <PlayerCountry event={event} code={country} translations={translations} />}
       </div>
-      <span className="ml-auto font-semibold">{prisoners ?? 0}</span>
+      <span className={clsx('ml-auto text-right font-semibold', loading && SKELETON)}>
+        <span className="hidden text-xs font-normal text-archive-text-muted md:landscape:block">
+          {t('game.prisoners')}
+        </span>
+        {prisoners ?? 0}
+      </span>
     </div>
+  );
+}
+
+function PlayerCountry({
+  event,
+  code,
+  translations,
+}: {
+  event: EventContext;
+  code: string;
+  translations: Translations;
+}) {
+  // SGF team values can be free text; only known country codes have a country page.
+  if (typeof getTranslation(translations, `country.${code.toUpperCase()}`) !== 'string') {
+    return <span className="font-normal text-archive-text-muted">{code}</span>;
+  }
+
+  return (
+    <CountryLink
+      event={event}
+      code={code}
+      translations={translations}
+      full={true}
+      className="font-normal text-archive-text-muted"
+    />
   );
 }
 

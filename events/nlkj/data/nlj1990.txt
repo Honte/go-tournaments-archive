@@ -1,0 +1,9 @@
+; PC[NL, Apeldoorn]
+; DT[1990-03-10,1990-03-10]
+   1 Roermund Martijn_van           1k NL  xxx      1 |13537062
+   2 Osinga Jouke                   7k NL  xxx      2 |10586873
+   3 Leest Micha_van_der            9k NL  xxx      3 |10601261
+   4 Proost Take                   13k NL  xxx      4
+   5 Kallen Victor                 20k NL  xxx      5
+   6 Kruis Ronald_vd               23k NL  xxx      6
+   7 Wery Joost                    17k NL  xxx      7

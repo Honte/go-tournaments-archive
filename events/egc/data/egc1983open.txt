@@ -20,7 +20,7 @@
   19 Hall T_Mark                    3d UK  xxx      4     14-      0+     22-      0+      7-     10-      0-      0+      0+
   20 Yoon X                         5d KR  xxx      3      0=      0=      7+     15+      0+      0=      0=      0=      0=
   21 Zandveld Peter                 4d NL  xxx      3     30+      5+      4+      1-      3-      8-     13-     10-      0-
-  22 Koncer S.                      3d YU  xxx      3      0=     18-     19+      9-      6-     15-      0-      0+      0+
+  22 Koncer S.                      3d YU  xxx      3      0=     18-     19+      9-      6-     23-      0-      0+      0+
   23 Baumann Hans_Peter             4d CH  xxx    2.5      9-     16-      0-      0=     24-     22+      0+      0-     15-
   24 Granville Richard              3d UK  xxx      2      0=      0=      0=      0-     23+      0+      7-     17-      0=
   25 Takame X                       6d JP  xxx      1     10+      0=      0=      0=      0=      0=      0=      0=      0=

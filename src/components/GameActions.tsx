@@ -15,7 +15,7 @@ type GameActionProps = {
 
 export function GameActions({ event, t, props, showViewer, showOriginal = false }: GameActionProps) {
   return (
-    <div className="flex gap-2 mt-1">
+    <div className="flex flex-wrap gap-2 mt-1">
       {event.generateSgfs && showViewer && props.sgf && (
         <GameViewerButton sgfPath={props.sgf}>{t('game.open')}</GameViewerButton>
       )}

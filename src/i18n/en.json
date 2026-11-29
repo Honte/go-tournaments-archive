@@ -188,7 +188,9 @@
       "pause": "Pause",
       "next": "Next move",
       "forwardTen": "Go forward 10 moves",
-      "end": "Go to end"
+      "end": "Go to end",
+      "previousGame": "Previous game",
+      "nextGame": "Next game"
     }
   },
   "gamesFilter": {

@@ -1,0 +1,14 @@
+name: NK Jeugd
+stages:
+  - type: tournament
+    file: nlj1989.txt
+    category: u18
+    name: U18
+    dir: 1989/u18
+    notes: No results available
+    scoringColumns:
+      - place
+    breakers:
+      - place
+    findSharedPlaces: true
+    collapsed: false

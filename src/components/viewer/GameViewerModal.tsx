@@ -1,11 +1,9 @@
 import { useEffect } from 'react';
-import { FaXmark } from 'react-icons/fa6';
 import type { EventContext } from '@/schema/event';
 import type { Translations } from '@/i18n/consts';
 import { getTranslator } from '@/i18n/translator';
+import type { SgfData } from '@/libs/sgf';
 import { GameActions } from '@/components/GameActions';
-import { Button } from '@/components/ui/Button';
-import { Loader } from '@/components/ui/Loader';
 import { Overlay } from '@/components/ui/Overlay';
 import GameViewerContent from '@/components/viewer/GameViewerContent';
 import { useSgfData } from '@/hooks/useSgfData';
@@ -13,13 +11,27 @@ import { useSgfData } from '@/hooks/useSgfData';
 type GameViewerDialogProps = {
   event: EventContext;
   sgfPath: string;
+  title?: string;
   translations: Translations;
   onClose: () => void;
+  onPrevious?: () => void;
+  onNext?: () => void;
 };
 
-export function GameViewerModal({ event, sgfPath, translations, onClose }: GameViewerDialogProps) {
+export function GameViewerModal({
+  event,
+  sgfPath,
+  title,
+  translations,
+  onClose,
+  onPrevious,
+  onNext,
+}: GameViewerDialogProps) {
   const t = getTranslator(translations);
-  const { data, isPending } = useSgfData(event, sgfPath);
+  const { data, isPlaceholderData } = useSgfData(event, sgfPath);
+  // Until the next game loads, the previous game (or a placeholder) keeps the dialog size and renders as a skeleton.
+  const loading = !data || isPlaceholderData;
+  const sgf = data ?? PLACEHOLDER_SGF;
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -45,38 +57,37 @@ export function GameViewerModal({ event, sgfPath, translations, onClose }: GameV
         <section
           role="dialog"
           aria-modal="true"
-          aria-label={data?.title}
-          className="flex h-[95dvh] w-[95vw] flex-col overflow-hidden rounded-md bg-archive-page text-archive-text shadow-2xl md:w-[min(95vw,calc(95dvh-16.5rem))] md:min-w-md"
+          aria-label={title ?? data?.title}
+          aria-busy={loading}
+          className={`
+            flex h-[95dvh] w-[95vw] flex-col overflow-hidden md:w-[min(95vw,calc(95dvh-16.5rem))] md:min-w-md
+            md:landscape:h-auto md:landscape:max-h-[95dvh] md:landscape:w-auto
+            rounded-md bg-archive-page text-archive-text shadow-2xl
+          `}
         >
-          <header className="flex shrink-0 items-center gap-2 p-1 md:p-2 md:px-3 bg-archive-shell text-archive-shell-text">
-            <h2 className="min-w-0 px-1 flex-1 truncate text-sm font-semibold">{data?.title}</h2>
-            <button
-              type="button"
-              onClick={onClose}
-              className="inline-flex size-6 md:size-8 cursor-pointer items-center justify-center rounded-sm hover:bg-white/15"
-              aria-label={t('navigation.close')}
-              title={t('navigation.close')}
-            >
-              <FaXmark />
-            </button>
-          </header>
-
-          {isPending || !data ? (
-            <div className="flex min-h-0 flex-1 items-center justify-center">
-              <Loader />
-            </div>
-          ) : (
-            <GameViewerContent event={event} sgf={data} translations={translations} />
-          )}
-
-          <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-archive-border px-2 md:px-4 py-2 md:py-3">
-            <Button type="button" onClick={onClose}>
-              {t('navigation.close')}
-            </Button>
-            {data?.props && <GameActions event={event} props={data.props} t={t} showOriginal={true} />}
-          </footer>
+          <GameViewerContent
+            key={loading ? 'loading' : sgfPath}
+            event={event}
+            sgf={sgf}
+            title={title}
+            loading={loading}
+            translations={translations}
+            onClose={onClose}
+            onPrevious={onPrevious}
+            onNext={onNext}
+            actions={!loading && sgf.props && <GameActions event={event} props={sgf.props} t={t} showOriginal={true} />}
+          />
         </section>
       </div>
     </>
   );
 }
+
+// Text lengths only shape the skeleton bars; the text itself is never visible.
+const PLACEHOLDER_SGF: SgfData = {
+  size: 19,
+  title: 'Tournament name and year - Round - Game',
+  black: { name: 'Player name' },
+  white: { name: 'Player name' },
+  moves: [],
+};

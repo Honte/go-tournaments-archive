@@ -188,7 +188,9 @@
       "pause": "Pauza",
       "next": "Następny ruch",
       "forwardTen": "Przejdź o 10 ruchów",
-      "end": "Przejdź na koniec"
+      "end": "Przejdź na koniec",
+      "previousGame": "Poprzednia gra",
+      "nextGame": "Następna gra"
     }
   },
   "gamesFilter": {

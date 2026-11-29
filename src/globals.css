@@ -93,10 +93,11 @@
 :root[data-theme='dark'] {
   color-scheme: dark;
 
-  --color-archive-page: #15181c;
-  --color-archive-surface: #1e2329;
-  --color-archive-text: #f1f4f6;
-  --color-archive-shell: #0d0f12;
+  --color-archive-page: #181817;
+  --color-archive-surface: #222120;
+  --color-archive-text: #c9c6c1;
+  --color-archive-shell: #0f0f0e;
+  --color-archive-shell-text: var(--color-archive-text);
   --color-archive-accent: #c68e1e;
   --color-archive-accent-text: #1a160b;
 

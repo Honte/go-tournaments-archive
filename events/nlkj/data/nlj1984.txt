@@ -1,0 +1,11 @@
+; PC[NL, Den Bosch]
+; DT[1984-01-07,1984-01-08]
+   1 Buit Bernd-Jan                 1k NL  Utre     5     1
+   2 Leenders Edgar                31k NL  DenB     3     2 |10474431
+   3 Alink Maarten                 31k NL  Leid     3     3
+   4 Luyten Edwin                  31k NL  Amst     3     4
+   5 Pistorius Thomas              31k NL  Dong     3     5
+   6 Zwiers Raimond                31k NL  Utre     3     6
+   7 Schrijver Wim_de              31k NL  Utre     2     7
+   8 Adorf Martijn                 31k NL  DenB     2     8
+   9 Ederveen Zjef                 31k NL  Nijm     1     9
