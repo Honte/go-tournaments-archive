@@ -1,4 +1,4 @@
-import { skipToken, useQuery } from '@tanstack/react-query';
+import { keepPreviousData, skipToken, useQuery } from '@tanstack/react-query';
 import type { EventContext } from '@/schema/event';
 import { loadSgf } from '@/libs/sgf';
 import { gameSgfUrl } from '@/libs/urls';
@@ -14,6 +14,7 @@ export function useSgfData(event: EventContext, sgfPath: string) {
           return loadSgf(content, sgfPath);
         }
       : skipToken,
+    placeholderData: keepPreviousData,
     staleTime: Infinity,
     enabled: Boolean(sgfPath && typeof window !== 'undefined'),
   });

@@ -4,7 +4,7 @@ import { useMemo } from 'react';
 import { useStore } from 'zustand';
 import type { ApiGameInfo } from '@/schema/api';
 import type { EventContext } from '@/schema/event';
-import type { Locale, Translations } from '@/i18n/consts';
+import type { Locale, Translations, Translator } from '@/i18n/consts';
 import { getTranslator } from '@/i18n/translator';
 import type { GameRecordsOptions } from '@/libs/gameRecords';
 import { getStageName } from '@/libs/stage';
@@ -14,6 +14,9 @@ import { type GameRecordGroup, VirtualGameRecordGrid } from '@/components/gameRe
 import { Button } from '@/components/ui/Button';
 import { H1 } from '@/components/ui/H1';
 import { Loader } from '@/components/ui/Loader';
+import { GameViewerPlaylist } from '@/components/viewer/GameViewerPlaylist';
+import { GameViewerPlaylistEntry } from '@/components/viewer/playlist';
+import { getGameViewerTitle } from '@/components/viewer/utils';
 import { useGamesData } from '@/hooks/useGamesData';
 import { useTranslationsData } from '@/hooks/useTranslationsData';
 
@@ -83,8 +86,14 @@ function AllGamesContent({ event, games, translations }: AllGamesContentProps) {
     [model.groups]
   );
 
+  const playlist = useMemo(
+    () => getPlaylist(model.groups, (game) => getGameTitle(game, t, translations)),
+    [model.groups, t, translations]
+  );
+
   return (
     <>
+      <GameViewerPlaylist entries={playlist} />
       <H1>
         {t('site.gamesListTitle')} ({titleCount})
       </H1>
@@ -103,4 +112,26 @@ function AllGamesContent({ event, games, translations }: AllGamesContentProps) {
       )}
     </>
   );
+}
+
+function getPlaylist(groups: readonly { games: readonly ApiGameInfo[] }[], getTitle: (game: ApiGameInfo) => string) {
+  const playlist: GameViewerPlaylistEntry[] = [];
+
+  for (const group of groups) {
+    for (const game of group.games) {
+      playlist.push({ sgf: game.sgf, title: getTitle(game) });
+    }
+  }
+
+  return playlist;
+}
+
+// stageType is set only for editions with more than one stage.
+function getGameTitle(game: ApiGameInfo, t: Translator, translations: Translations) {
+  return getGameViewerTitle(t, {
+    year: game.tournament,
+    stage: game.stageType ? getStageName({ name: game.stageName, type: game.stageType }, translations) : undefined,
+    round: game.round,
+    game: game.index,
+  });
 }

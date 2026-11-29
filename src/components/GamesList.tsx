@@ -8,6 +8,9 @@ import { Game } from '@/components/Game';
 import { Button } from '@/components/ui/Button';
 import { ExternalLink } from '@/components/ui/ExternalLink';
 import { H2 } from '@/components/ui/H2';
+import { GameViewerPlaylist } from '@/components/viewer/GameViewerPlaylist';
+import { GameViewerPlaylistEntry } from '@/components/viewer/playlist';
+import { getGameViewerTitle } from '@/components/viewer/utils';
 
 type GamesListProps = {
   event: EventContext;
@@ -76,8 +79,28 @@ export function GamesList({ event, tournament, translations }: GamesListProps) {
     return null;
   }
 
+  const playlist: GameViewerPlaylistEntry[] = [];
+
+  for (const group of list) {
+    for (const id of group.games) {
+      const { props, stage } = games[id] ?? {};
+
+      if (props?.sgf) {
+        // The year is already in the page context, so single-tournament titles skip it.
+        const title = getGameViewerTitle(t, {
+          stage: stages.length > 1 && stages[stage] ? getStageName(stages[stage], translations) : undefined,
+          round: props.round,
+          game: props.index,
+        });
+
+        playlist.push({ sgf: props.sgf, title });
+      }
+    }
+  }
+
   return (
     <div className="my-4">
+      <GameViewerPlaylist entries={playlist} />
       <H2 className="flex items-center justify-between gap-3">
         <span>{t('stage.games')}</span>
         {event.generateZips && tournament.hasSgfs && (

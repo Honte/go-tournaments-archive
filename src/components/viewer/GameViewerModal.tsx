@@ -1,10 +1,9 @@
 import { useEffect } from 'react';
-import { FaXmark } from 'react-icons/fa6';
 import type { EventContext } from '@/schema/event';
 import type { Translations } from '@/i18n/consts';
 import { getTranslator } from '@/i18n/translator';
+import type { SgfData } from '@/libs/sgf';
 import { GameActions } from '@/components/GameActions';
-import { Loader } from '@/components/ui/Loader';
 import { Overlay } from '@/components/ui/Overlay';
 import GameViewerContent from '@/components/viewer/GameViewerContent';
 import { useSgfData } from '@/hooks/useSgfData';
@@ -12,13 +11,27 @@ import { useSgfData } from '@/hooks/useSgfData';
 type GameViewerDialogProps = {
   event: EventContext;
   sgfPath: string;
+  title?: string;
   translations: Translations;
   onClose: () => void;
+  onPrevious?: () => void;
+  onNext?: () => void;
 };
 
-export function GameViewerModal({ event, sgfPath, translations, onClose }: GameViewerDialogProps) {
+export function GameViewerModal({
+  event,
+  sgfPath,
+  title,
+  translations,
+  onClose,
+  onPrevious,
+  onNext,
+}: GameViewerDialogProps) {
   const t = getTranslator(translations);
-  const { data, isPending } = useSgfData(event, sgfPath);
+  const { data, isPlaceholderData } = useSgfData(event, sgfPath);
+  // Until the next game loads, the previous game (or a placeholder) keeps the dialog size and renders as a skeleton.
+  const loading = !data || isPlaceholderData;
+  const sgf = data ?? PLACEHOLDER_SGF;
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -44,37 +57,37 @@ export function GameViewerModal({ event, sgfPath, translations, onClose }: GameV
         <section
           role="dialog"
           aria-modal="true"
-          aria-label={data?.title}
+          aria-label={title ?? data?.title}
+          aria-busy={loading}
           className={`
             flex h-[95dvh] w-[95vw] flex-col overflow-hidden md:w-[min(95vw,calc(95dvh-16.5rem))] md:min-w-md
             md:landscape:h-auto md:landscape:max-h-[95dvh] md:landscape:w-auto
             rounded-md bg-archive-page text-archive-text shadow-2xl
           `}
         >
-          {isPending || !data ? (
-            <div className="relative flex min-h-0 flex-1 items-center justify-center">
-              <button
-                type="button"
-                onClick={onClose}
-                className="absolute top-2 right-2 inline-flex size-8 cursor-pointer items-center justify-center rounded-sm hover:bg-archive-control-hover"
-                aria-label={t('navigation.close')}
-                title={t('navigation.close')}
-              >
-                <FaXmark />
-              </button>
-              <Loader />
-            </div>
-          ) : (
-            <GameViewerContent
-              event={event}
-              sgf={data}
-              translations={translations}
-              onClose={onClose}
-              actions={data.props && <GameActions event={event} props={data.props} t={t} showOriginal={true} />}
-            />
-          )}
+          <GameViewerContent
+            key={loading ? 'loading' : sgfPath}
+            event={event}
+            sgf={sgf}
+            title={title}
+            loading={loading}
+            translations={translations}
+            onClose={onClose}
+            onPrevious={onPrevious}
+            onNext={onNext}
+            actions={!loading && sgf.props && <GameActions event={event} props={sgf.props} t={t} showOriginal={true} />}
+          />
         </section>
       </div>
     </>
   );
 }
+
+// Text lengths only shape the skeleton bars; the text itself is never visible.
+const PLACEHOLDER_SGF: SgfData = {
+  size: 19,
+  title: 'Tournament name and year - Round - Game',
+  black: { name: 'Player name' },
+  white: { name: 'Player name' },
+  moves: [],
+};

@@ -5,6 +5,8 @@ import {
   FaBackward,
   FaBackwardFast,
   FaBackwardStep,
+  FaChevronLeft,
+  FaChevronRight,
   FaForward,
   FaForwardFast,
   FaForwardStep,
@@ -28,13 +30,20 @@ import { GameControlButton } from '@/components/viewer/GameControlButton';
 type GameViewerContentProps = {
   event: EventContext;
   sgf: SgfData;
+  title?: string;
   translations: Translations;
   actions?: ReactNode;
   onClose: () => void;
+  onPrevious?: () => void;
+  onNext?: () => void;
+  loading?: boolean;
 };
 
+// Keeps the element's size while hiding its content behind a pulsing placeholder.
+const SKELETON = 'animate-pulse rounded-sm bg-archive-surface-muted text-transparent select-none *:invisible';
+
 function GameViewerContent(props: GameViewerContentProps) {
-  const { event, sgf, translations, actions, onClose } = props;
+  const { event, sgf, title, translations, actions, onClose, onPrevious, onNext, loading } = props;
   const t = getTranslator(translations);
   const [position, setPosition] = useState(sgf.moves.length);
   const [playing, setPlaying] = useState(false);
@@ -145,7 +154,7 @@ function GameViewerContent(props: GameViewerContentProps) {
   const board = useMemo(() => {
     let state = Board.fromDimensions(sgf.size, sgf.size);
 
-    for (let i = 0; i < position; i++) {
+    for (let i = 0; i < (loading ? 0 : position); i++) {
       const move = sgf.moves[i];
 
       if ('vertex' in move) {
@@ -166,7 +175,7 @@ function GameViewerContent(props: GameViewerContentProps) {
     }
 
     return state;
-  }, [position, sgf.moves, sgf.size]);
+  }, [loading, position, sgf.moves, sgf.size]);
 
   useEffect(() => {
     if (!playing) {
@@ -246,9 +255,9 @@ function GameViewerContent(props: GameViewerContentProps) {
         >
           <Goban
             board={board}
-            mark={getPrevMove(sgf.moves, position)}
+            mark={loading ? undefined : getPrevMove(sgf.moves, position)}
             pointer={pointer}
-            className="block aspect-square max-h-full max-w-full rounded-md"
+            className={clsx('block aspect-square max-h-full max-w-full rounded-md', loading && 'animate-pulse')}
             onClick={goToMove}
             onMouseMove={showPointer}
             onWheel={onBoardWheel}
@@ -276,19 +285,26 @@ function GameViewerContent(props: GameViewerContentProps) {
       </div>
 
       <div className="contents md:landscape:flex md:landscape:w-80 md:landscape:shrink-0 md:landscape:flex-col md:landscape:gap-3 md:landscape:overflow-y-auto">
-        <div className="flex items-start gap-2">
-          <h2 className="line-clamp-2 min-w-0 flex-1 text-base font-semibold" title={sgf.title}>
-            {sgf.title}
-          </h2>
-          <button
-            type="button"
-            onClick={onClose}
-            className="inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-sm hover:bg-archive-control-hover"
-            aria-label={t('navigation.close')}
-            title={t('navigation.close')}
+        <div className="flex items-center gap-2">
+          {(onPrevious || onNext) && (
+            <HeaderButton label={t('game.controls.previousGame')} onClick={onPrevious}>
+              <FaChevronLeft />
+            </HeaderButton>
+          )}
+          <h2
+            className={clsx('line-clamp-2 min-w-0 flex-1 text-base font-semibold', loading && !title && SKELETON)}
+            title={title ?? sgf.title}
           >
+            {title ?? sgf.title}
+          </h2>
+          {(onPrevious || onNext) && (
+            <HeaderButton label={t('game.controls.nextGame')} onClick={onNext}>
+              <FaChevronRight />
+            </HeaderButton>
+          )}
+          <HeaderButton label={t('navigation.close')} onClick={onClose}>
             <FaXmark />
-          </button>
+          </HeaderButton>
         </div>
         <div
           className={`
@@ -296,6 +312,7 @@ function GameViewerContent(props: GameViewerContentProps) {
             md:landscape:order-2 md:landscape:flex-col md:landscape:items-stretch md:landscape:gap-1
             text-sm font-semibold md:landscape:rounded-md md:landscape:p-3
             md:landscape:border md:landscape:border-archive-border md:landscape:bg-archive-surface
+            ${loading ? '*:animate-pulse *:rounded-sm *:bg-archive-surface-muted *:text-transparent' : ''}
           `}
         >
           <span>
@@ -314,6 +331,7 @@ function GameViewerContent(props: GameViewerContentProps) {
             color="black"
             translations={translations}
             prisoners={board.getCaptures(1)}
+            loading={loading}
           />
           <PlayerRow
             event={event}
@@ -321,6 +339,7 @@ function GameViewerContent(props: GameViewerContentProps) {
             color="white"
             translations={translations}
             prisoners={board.getCaptures(-1)}
+            loading={loading}
           />
         </div>
 
@@ -340,6 +359,24 @@ function GameViewerContent(props: GameViewerContentProps) {
 }
 
 export default GameViewerContent;
+
+function HeaderButton({ label, onClick, children }: { label: string; onClick?: () => void; children: ReactNode }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={!onClick}
+      className={`
+        inline-flex size-8 shrink-0 items-center justify-center rounded-sm
+        enabled:cursor-pointer enabled:hover:bg-archive-control-hover disabled:opacity-40
+      `}
+      aria-label={label}
+      title={label}
+    >
+      {children}
+    </button>
+  );
+}
 
 function isKeyboardInputTarget(target: EventTarget | null): boolean {
   if (!(target instanceof HTMLElement)) {
@@ -361,15 +398,18 @@ function PlayerRow({
   color,
   translations,
   prisoners,
+  loading,
 }: {
   event: EventContext;
   player: SgfPlayer;
   color: 'black' | 'white';
   translations: Translations;
   prisoners?: number;
+  loading?: boolean;
 }) {
   const t = getTranslator(translations);
   const country = event.showCountry ? player.country : undefined;
+  const won = player.won && !loading;
 
   return (
     <div
@@ -379,14 +419,14 @@ function PlayerRow({
           text-sm md:landscape:rounded-md md:landscape:p-3
           md:landscape:border-2 md:landscape:bg-archive-surface
         `,
-        player.won ? 'md:landscape:border-archive-accent-fill md:landscape:pt-7' : 'md:landscape:border-archive-border'
+        won ? 'md:landscape:border-archive-accent-fill' : 'md:landscape:border-archive-border'
       )}
     >
-      {player.won && (
+      {won && (
         <span
           className={`
-            absolute inset-x-0 top-0 hidden md:landscape:block
-            rounded-t px-3 text-[10px] leading-4 font-semibold tracking-wide uppercase
+            absolute -top-2 left-3 hidden md:landscape:block
+            rounded-sm px-1.5 text-[10px] leading-4 font-semibold tracking-wide uppercase
             bg-archive-accent-fill text-archive-accent-text
           `}
         >
@@ -394,7 +434,12 @@ function PlayerRow({
         </span>
       )}
       <Stone color={color} className="size-5 shrink-0" />
-      <div className={clsx('flex min-w-0 flex-wrap gap-x-1.5 md:landscape:flex-col', { 'font-semibold': player.won })}>
+      <div
+        className={clsx('flex min-w-0 flex-wrap gap-x-1.5 md:landscape:flex-col', {
+          'font-semibold': won,
+          [SKELETON]: loading,
+        })}
+      >
         <PlayerCell
           event={event}
           player={{ ...player, id: player.id ?? '' }}
@@ -403,7 +448,7 @@ function PlayerRow({
         />
         {country && <PlayerCountry event={event} code={country} translations={translations} />}
       </div>
-      <span className="ml-auto text-right font-semibold">
+      <span className={clsx('ml-auto text-right font-semibold', loading && SKELETON)}>
         <span className="hidden text-xs font-normal text-archive-text-muted md:landscape:block">
           {t('game.prisoners')}
         </span>
