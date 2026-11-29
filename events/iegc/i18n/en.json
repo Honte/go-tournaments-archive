@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Irish Go Championships Archive",
+    "eventName": "Irish Go Championship",
     "acronym": "IEGC",
     "description": "Archive of all Irish Championships tournaments",
     "yearDescription": "Results of IEGC {year}",

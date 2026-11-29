@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Dutch Go Championships Archive",
+    "eventName": "Dutch Go Championship",
     "acronym": "NLK",
     "description": "Archive of all Dutch Championships tournaments",
     "yearDescription": "Results of NLK {year}",

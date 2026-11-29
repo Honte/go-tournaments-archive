@@ -185,7 +185,7 @@ export function buildEventGamesCardSpec(
   t: Translator
 ): GamesCardSpec {
   const sgfCount = totalStats.sgfs;
-  const span = getYearSpan(getSgfTournamentYears(tournaments));
+  const span = sgfCount > 0 ? getYearSpan(getSgfTournamentYears(tournaments)) : undefined;
   const title = getEventDisplayName(t);
   const pills: string[] = [];
 

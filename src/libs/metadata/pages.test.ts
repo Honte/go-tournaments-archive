@@ -566,12 +566,55 @@ describe('event metadata builders', () => {
       opponents: {},
     };
     const plPlayerMeta = buildPlayerStatsMetadata({
-      event: createEvent({ id: 'pgc', locales: ['pl'], showBestPlace: true }),
+      event: createEvent({ id: 'pgc', locales: ['pl'], showCountry: true, showBestPlace: true }),
       locale: 'pl',
       t: tPl,
       player: playerWithoutGames,
     });
+    assert.match(plPlayerMeta.description ?? '', /^Stanisław Frejlak \(Polska\) — Mistrzostwa Polski w Go:/);
     assert.match(plPlayerMeta.description ?? '', /najlepsze: 1\. miejsce\.$/);
     assert.equal(plPlayerMeta.description?.includes('..'), false);
+    assert.equal(plPlayerMeta.description?.includes(') ('), false);
+
+    const tPygcPl = getTranslator(
+      createTranslations('pl', {
+        site: {
+          name: 'Archiwum Mistrzostw Polski Juniorów w Go',
+          eventName: 'Mistrzostwa Polski Juniorów w Go',
+          acronym: 'MPJ',
+        },
+        categories: {
+          full: { u21: 'Kategoria U21' },
+          short: { u21: 'U21' },
+        },
+      })
+    );
+    const pygcEditionMeta = buildTournamentMetadata({
+      event: createEvent({ id: 'pygc', locales: ['pl', 'en'] }),
+      locale: 'pl',
+      t: tPygcPl,
+      tournament: createTournament({ year: 2026, name: 'Polish Youth Championship 2026' }),
+    });
+    assert.equal(pygcEditionMeta.title, 'MPJ 2026 - Archiwum Mistrzostw Polski Juniorów w Go');
+    assert.equal(pygcEditionMeta.openGraph?.title, 'MPJ 2026');
+    assert.match(pygcEditionMeta.description ?? '', /^MPJ 2026 — /);
+
+    const pygcCategoryMeta = buildCategoryStatsMetadata({
+      event: createEvent({ id: 'pygc', locales: ['pl', 'en'], categories: ['u21'] }),
+      locale: 'pl',
+      t: tPygcPl,
+      category: 'u21',
+      stats: {
+        category: 'u21',
+        tournaments: [
+          { year: 2025, results: [] },
+          { year: 2026, results: [] },
+        ],
+      },
+    });
+    assert.equal(
+      pygcCategoryMeta.description,
+      'Statystyki i wyniki: Kategoria U21 — Mistrzostwa Polski Juniorów w Go, 2 edycje (2025–2026).'
+    );
   });
 });

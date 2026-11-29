@@ -7,6 +7,7 @@ import {
   getEventDisplayName,
   getOpenGraphLocale,
   getSgfTournamentYears,
+  getTournamentHeading,
   getTournamentPodiumPlaces,
   getYearSpan,
   resolveMetadataBase,
@@ -74,5 +75,24 @@ describe('metadata format helpers', () => {
       { rank: 1, names: 'Alice, Bob' },
       { rank: 3, names: 'Carol' },
     ]);
+  });
+
+  it('uses explicit localized tournament names and ignores unlocalized string names', () => {
+    const tPl = getTranslator({ locale: 'pl', site: { acronym: 'MPJ' } } as never);
+    const tEn = getTranslator({ locale: 'en', site: { acronym: 'PYGC' } } as never);
+
+    const fromH9 = { year: 2026, name: 'Polish Youth Championship 2026' } as Tournament;
+    assert.equal(getTournamentHeading(fromH9, 'pl', tPl), 'MPJ 2026');
+    assert.equal(getTournamentHeading(fromH9, 'en', tEn), 'PYGC 2026');
+
+    const localized = {
+      year: 2026,
+      name: { pl: '  Mistrzostwa Polski Juniorów 2026  ', en: 'Polish Youth Go Championship 2026' },
+    } as Tournament;
+    assert.equal(getTournamentHeading(localized, 'pl', tPl), 'Mistrzostwa Polski Juniorów 2026');
+    assert.equal(getTournamentHeading(localized, 'en', tEn), 'Polish Youth Go Championship 2026');
+
+    const partialLocalized = { year: 2026, name: { en: 'Only English' } } as unknown as Tournament;
+    assert.equal(getTournamentHeading(partialLocalized, 'pl', tPl), 'MPJ 2026');
   });
 });

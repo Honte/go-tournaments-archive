@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Polish Pair Go Championships Archive",
+    "eventName": "Polish Pair Go Championship",
     "acronym": "PPGC",
     "description": "Archive of all Polish Pair Go Championships tournaments",
     "yearDescription": "Results of PPGC {year}",

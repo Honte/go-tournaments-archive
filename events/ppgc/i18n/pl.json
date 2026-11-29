@@ -23,8 +23,5 @@
     "attendants": "Top {count} zawodników",
     "opponents": "Podsumowanie przeciwników",
     "medalists": "Zawodnicy"
-  },
-  "total": {
-    "participants": "Zawodników"
   }
 }

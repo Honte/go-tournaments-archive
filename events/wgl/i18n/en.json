@@ -9,7 +9,7 @@
     "playerStatsDescription": "Participation statistics of {player} in all Warsaw Go League events"
   },
   "details": {
-    "goToWebsite": "Go to PAGC {year} website"
+    "goToWebsite": "Go to WGL {year} website"
   },
   "winners": {
     "first": "Warsaw Go League Champion"

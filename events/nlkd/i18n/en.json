@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Dutch Women's Go Championships Archive",
+    "eventName": "Dutch Women's Go Championship",
     "acronym": "NLKD",
     "description": "Archive of all Dutch Women Championships tournaments",
     "yearDescription": "Results of NLKD {year}",

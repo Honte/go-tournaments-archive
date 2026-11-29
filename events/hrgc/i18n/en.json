@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Croatian Go Championships Archive",
+    "eventName": "Croatian Go Championship",
     "acronym": "HRGC",
     "description": "Archive of all Croatian Championships tournaments",
     "yearDescription": "Results of HRGC {year}",

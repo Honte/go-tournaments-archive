@@ -22,9 +22,9 @@
   "stats": {
     "attendants": "Top {count} zawodniczek",
     "opponents": "Podsumowanie przeciwniczek",
-    "medalists": "Medalistki"
-  },
-  "total": {
-    "participants": "Zawodniczek"
+    "medalists": "Medalistki",
+    "total": {
+      "participants": "Zawodniczek"
+    }
   }
 }

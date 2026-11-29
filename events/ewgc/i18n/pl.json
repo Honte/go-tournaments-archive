@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Archiwum Mistrzostw Europy Kobiet w Go",
+    "eventName": "Mistrzostwa Europy Kobiet w Go",
     "acronym": "EWGC",
     "description": "Archiwum wyników wszystkich edycji Mistrzostw Europy Kobiet w Go",
     "yearDescription": "Wyniki mistrzostw z roku {year}",

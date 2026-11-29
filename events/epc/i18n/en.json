@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "European Pro Go Championships Archive",
+    "eventName": "European Pro Go Championship",
     "acronym": "EPC",
     "description": "Archive of all European Pro Championships tournaments",
     "yearDescription": "Results of EPC {year}",

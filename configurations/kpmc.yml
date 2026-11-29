@@ -17,7 +17,7 @@ config:
         - title: WAGC
           website:
             pl: https://wagc.go.art.pl/pl
-            en: https://wagc.go.art.pl/pl
+            en: https://wagc.go.art.pl/en
           description: &wagc
             pl: Archiwum Amatorskich Mistrzostw Świata w Go
             en: World Amateur Go Championships Archive

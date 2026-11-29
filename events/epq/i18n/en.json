@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "European Pro Qualifications Archive",
+    "eventName": "European Pro Qualification",
     "acronym": "EPQ",
     "description": "Archive of all European Pro Qualifications tournaments",
     "yearDescription": "Results of EPQ {year}",

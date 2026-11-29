@@ -46,10 +46,10 @@ export function getEventDisplayName(t: Translator): string {
 }
 
 export function getTournamentHeading(tournament: Tournament, locale: Locale, t: Translator): string {
-  const customName = getString(tournament.name, locale);
+  const localizedName = typeof tournament.name === 'object' ? getString(tournament.name, locale)?.trim() : undefined;
 
-  if (customName) {
-    return customName;
+  if (localizedName) {
+    return localizedName;
   }
 
   return `${t('site.acronym')} ${tournament.year}`;

@@ -150,6 +150,9 @@ describe('social card spec builders', () => {
     const gamesWithoutHeader = buildEventGamesCardSpec(statsInput, tWithoutEventName);
     assert.equal(gamesWithoutHeader.siteName, undefined);
     assert.equal(gamesWithoutHeader.title, 'European Go Championships Archive');
+
+    const gamesNoSgf = buildEventGamesCardSpec(noSgfInput, tWithEventName);
+    assert.deepEqual(gamesNoSgf.pills, []);
   });
 
   it('builds standard, tied-podium, categorized, and announcement edition cards using commas instead of dots', () => {
@@ -157,7 +160,12 @@ describe('social card spec builders', () => {
       site: { name: 'Archiwum Mistrzostw Polski w Go', acronym: 'MP' },
     });
 
-    const standard = buildEditionCardSpec(createEvent(), createTournament(), 'pl', tPl);
+    const standard = buildEditionCardSpec(
+      createEvent(),
+      createTournament({ name: 'Polish Go Championship 2025' }),
+      'pl',
+      tPl
+    );
     assert.equal(standard.siteName, 'Archiwum Mistrzostw Polski w Go');
     assert.equal(standard.heading, 'MP 2025');
     assert.equal(standard.metaLine?.includes('·'), false);

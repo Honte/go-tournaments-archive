@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Czech Women's Go Championships Archive",
+    "eventName": "Czech Women's Go Championship",
     "acronym": "CZWGC",
     "description": "Archive of all Czech Women Championships tournaments",
     "yearDescription": "Results of CZWGC {year}",

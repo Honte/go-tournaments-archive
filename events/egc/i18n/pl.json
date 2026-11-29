@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Archiwum Mistrzostw Europy w Go",
+    "eventName": "Mistrzostwa Europy w Go",
     "acronym": "EGC",
     "description": "Archiwum wyników wszystkich edycji Mistrzostw Europy w Go",
     "yearDescription": "Wyniki mistrzostw z roku {year}",

@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "European Student Go Championships Archive",
+    "eventName": "European Student Go Championship",
     "acronym": "ESGC",
     "description": "Archive of all European Student Championships tournaments",
     "yearDescription": "Results of ESGC {year}",

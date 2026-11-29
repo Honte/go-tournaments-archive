@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Slovak Go Championships Archive",
+    "eventName": "Slovak Go Championship",
     "acronym": "SKGC",
     "description": "Archive of all Slovak Championships tournaments",
     "yearDescription": "Results of SKGC {year}",

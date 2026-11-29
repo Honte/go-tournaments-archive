@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Archiwum Mistrzostw Europy Pro w Go",
+    "eventName": "Mistrzostwa Europy Pro w Go",
     "acronym": "EPC",
     "description": "Archiwum wyników wszystkich edycji Mistrzostw Europy Pro w Go",
     "yearDescription": "Wyniki mistrzostw z roku {year}",

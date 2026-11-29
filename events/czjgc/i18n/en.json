@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Czech Junior Go Championships Archive",
+    "eventName": "Czech Junior Go Championship",
     "acronym": "CZJGC",
     "description": "Archive of all Czech Junior Championships tournaments",
     "yearDescription": "Results of CZJGC {year}",

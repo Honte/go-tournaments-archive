@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "International Amateur Pair Go Championships Archive",
+    "eventName": "International Amateur Pair Go Championship",
     "acronym": "IAPGC",
     "description": "Archive of all International Amateur Pair Championships tournaments",
     "yearDescription": "Results of IAPGC {year}",

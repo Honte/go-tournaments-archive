@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "European Pair Go Championships Archive",
+    "eventName": "European Pair Go Championship",
     "acronym": "EPGC",
     "description": "Archive of all European Pair Championships tournaments",
     "yearDescription": "Results of EPGC {year}",

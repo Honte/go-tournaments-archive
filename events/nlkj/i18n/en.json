@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Dutch Junior Go Championships Archive",
+    "eventName": "Dutch Junior Go Championship",
     "acronym": "NLKJ",
     "description": "Archive of all Dutch Junior Championships tournaments",
     "yearDescription": "Results of NLKJ {year}",

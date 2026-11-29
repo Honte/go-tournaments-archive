@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Czech Pair Go Championships Archive",
+    "eventName": "Czech Pair Go Championship",
     "acronym": "CZPGC",
     "description": "Archive of all Czech Pair Championships tournaments",
     "yearDescription": "Results of CZPGC {year}",

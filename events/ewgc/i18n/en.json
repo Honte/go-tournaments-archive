@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "European Women's Go Championships Archive",
+    "eventName": "European Women's Go Championship",
     "acronym": "EWGC",
     "description": "Archive of all European Women Championships tournaments",
     "yearDescription": "Results of EWGC {year}",
