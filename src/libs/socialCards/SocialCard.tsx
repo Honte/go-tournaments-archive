@@ -16,11 +16,11 @@ import type {
   StatsCardSpec,
 } from './schema';
 
-const DARK_BG = '#15181c';
-const BLUE_TEXT = '#93c5fd';
+const DARK_BG = '#181817';
+const GOLD_TEXT = '#e0a83a';
 
 const MEDAL_COLORS = ['#fece43', '#c0c0c0', '#cd7f32'] as const;
-const MEDAL_TEXT_COLORS = ['#f8fafc', '#e2e8f0', '#cbd5e1'] as const;
+const MEDAL_TEXT_COLORS = ['#fafaf9', '#e7e5e4', '#d6d3d1'] as const;
 
 type CardVariantProps<TCard> = {
   backgroundSrc: string;
@@ -73,7 +73,7 @@ function ArchiveCard({ backgroundSrc, card, logo }: CardVariantProps<ArchiveCard
           <div style={{ fontSize: titleFontSize, fontWeight: 700, lineHeight: 1.08, letterSpacing: '-0.02em' }}>
             {card.title}
           </div>
-          <div style={{ fontSize: 23, color: '#cbd5e1', lineHeight: 1.4 }}>{card.subtitle}</div>
+          <div style={{ fontSize: 23, color: '#d6d3d1', lineHeight: 1.4 }}>{card.subtitle}</div>
         </div>
       }
       footer={
@@ -112,7 +112,7 @@ function GeneralCard({ backgroundSrc, card, logo }: CardVariantProps<GeneralCard
           <div style={{ fontSize: titleFontSize, fontWeight: 700, lineHeight: 1.12, letterSpacing: '-0.02em' }}>
             {card.siteName}
           </div>
-          <div style={{ fontSize: 23, color: '#cbd5e1', lineHeight: 1.4 }}>{card.subtitle}</div>
+          <div style={{ fontSize: 23, color: '#d6d3d1', lineHeight: 1.4 }}>{card.subtitle}</div>
         </div>
       }
       footer={
@@ -152,8 +152,8 @@ function EditionCard({ backgroundSrc, card, logo }: CardVariantProps<EditionCard
           <div style={{ fontSize: headingSize, fontWeight: 700, lineHeight: 1.04, letterSpacing: '-0.02em' }}>
             {card.heading}
           </div>
-          {card.metaLine ? <div style={{ fontSize: 26, color: '#e2e8f0' }}>{card.metaLine}</div> : null}
-          {card.statsLine ? <div style={{ fontSize: 20, color: '#94a3b8', marginTop: 2 }}>{card.statsLine}</div> : null}
+          {card.metaLine ? <div style={{ fontSize: 26, color: '#e7e5e4' }}>{card.metaLine}</div> : null}
+          {card.statsLine ? <div style={{ fontSize: 20, color: '#a8a29e', marginTop: 2 }}>{card.statsLine}</div> : null}
         </div>
       }
       footer={<EditionFooter card={card} width={footerWidth} />}
@@ -180,7 +180,7 @@ function StatsCard({ backgroundSrc, card, logo }: CardVariantProps<StatsCardSpec
       body={
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           <div style={{ fontSize: titleFontSize, fontWeight: 700, lineHeight: 1.1 }}>{card.title}</div>
-          <div style={{ fontSize: 23, color: '#cbd5e1', lineHeight: 1.4 }}>{card.subtitle}</div>
+          <div style={{ fontSize: 23, color: '#d6d3d1', lineHeight: 1.4 }}>{card.subtitle}</div>
         </div>
       }
       footer={
@@ -217,7 +217,7 @@ function GamesCard({ backgroundSrc, card, logo }: CardVariantProps<GamesCardSpec
       body={
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           <div style={{ fontSize: titleFontSize, fontWeight: 700, lineHeight: 1.1 }}>{card.title}</div>
-          <div style={{ fontSize: 23, color: '#cbd5e1', lineHeight: 1.4 }}>{card.subtitle}</div>
+          <div style={{ fontSize: 23, color: '#d6d3d1', lineHeight: 1.4 }}>{card.subtitle}</div>
         </div>
       }
       footer={
@@ -263,7 +263,7 @@ function CardShell({
         position: 'relative',
         backgroundColor: DARK_BG,
         fontFamily: 'Inter',
-        color: '#f1f4f6',
+        color: '#f5f4f2',
         overflow: 'hidden',
       }}
     >
@@ -313,7 +313,7 @@ function EventHeader({ logo, siteName, middleTitle }: EventHeaderProps): ReactEl
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
       <img src={logo.src} width={logo.width} height={logo.height} style={{ borderRadius: 6 }} />
-      {showSiteName ? <div style={{ fontSize: 22, fontWeight: 600, color: '#e2e8f0' }}>{siteName}</div> : null}
+      {showSiteName ? <div style={{ fontSize: 22, fontWeight: 600, color: '#e7e5e4' }}>{siteName}</div> : null}
     </div>
   );
 }
@@ -334,9 +334,9 @@ function EditionFooter({ card, width }: { card: EditionCardSpec; width: number }
           style={{
             padding: '8px 18px',
             borderRadius: 999,
-            backgroundColor: 'rgba(82,135,174,0.22)',
-            border: '1px solid rgba(82,135,174,0.55)',
-            color: BLUE_TEXT,
+            backgroundColor: 'rgba(198,142,30,0.2)',
+            border: '1px solid rgba(198,142,30,0.6)',
+            color: GOLD_TEXT,
             fontSize: 18,
             fontWeight: 700,
             letterSpacing: '0.05em',
@@ -416,7 +416,7 @@ function GeneralPill({ label }: { label: string }): ReactElement {
         border: '1px solid rgba(255,255,255,0.16)',
         fontSize: 19,
         fontWeight: 600,
-        color: '#f1f5f9',
+        color: '#f5f5f4',
       }}
     >
       {label}
@@ -436,10 +436,10 @@ function PodiumRow({ place, isPairs }: { place: PodiumPlace; isPairs: boolean })
         gap: 14,
         fontSize,
         fontWeight: place.rank === 1 ? 600 : 400,
-        color: MEDAL_TEXT_COLORS[rankIndex] ?? '#cbd5e1',
+        color: MEDAL_TEXT_COLORS[rankIndex] ?? '#d6d3d1',
       }}
     >
-      <MedalDot color={MEDAL_COLORS[rankIndex] ?? '#94a3b8'} rank={String(place.rank)} />
+      <MedalDot color={MEDAL_COLORS[rankIndex] ?? '#a8a29e'} rank={String(place.rank)} />
       {place.names}
     </div>
   );
@@ -463,7 +463,7 @@ function CategoryWinnerRow({ item }: { item: CategoryWinner }): ReactElement {
       >
         {item.category}
       </div>
-      <div style={{ fontWeight: 600, color: '#f1f5f9' }}>{item.winner}</div>
+      <div style={{ fontWeight: 600, color: '#f5f5f4' }}>{item.winner}</div>
     </div>
   );
 }
@@ -481,8 +481,8 @@ function StatsMetric({ value, label }: { value: string; label: string }): ReactE
         minWidth: 165,
       }}
     >
-      <div style={{ fontSize: 36, fontWeight: 700, color: '#f8fafc' }}>{value}</div>
-      <div style={{ fontSize: 18, color: '#94a3b8' }}>{label}</div>
+      <div style={{ fontSize: 36, fontWeight: 700, color: '#fafaf9' }}>{value}</div>
+      <div style={{ fontSize: 18, color: '#a8a29e' }}>{label}</div>
     </div>
   );
 }
@@ -497,7 +497,7 @@ function GamesPill({ label, primary }: { label: string; primary: boolean }): Rea
         border: primary ? '1px solid rgba(255,255,255,0.16)' : '1px solid rgba(255,255,255,0.12)',
         fontSize: primary ? 24 : 22,
         fontWeight: primary ? 700 : 500,
-        color: primary ? '#f8fafc' : '#cbd5e1',
+        color: primary ? '#fafaf9' : '#d6d3d1',
       }}
     >
       {label}
