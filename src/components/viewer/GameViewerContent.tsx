@@ -122,8 +122,8 @@ function GameViewerContent(props: GameViewerContentProps) {
   );
 
   const goToMove = useCallback(
-    (boardMove: SgfMove) => {
-      const gameMove = findMove(sgf.moves, boardMove, position);
+    (boardMove: SgfMove | null) => {
+      const gameMove = boardMove && findMove(sgf.moves, boardMove, position);
 
       if (gameMove) {
         setPosition(sgf.moves.indexOf(gameMove) + 1);
@@ -134,8 +134,8 @@ function GameViewerContent(props: GameViewerContentProps) {
   );
 
   const showPointer = useCallback(
-    (boardMove: SgfMove, element: SVGSVGElement) => {
-      const gameMove = findMove(sgf.moves, boardMove, position);
+    (boardMove: SgfMove | null, element: SVGSVGElement) => {
+      const gameMove = boardMove && findMove(sgf.moves, boardMove, position);
 
       element.style.cursor = gameMove ? 'pointer' : 'default';
       setPointer(

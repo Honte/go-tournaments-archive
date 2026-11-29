@@ -11,7 +11,7 @@ import { useNavigationSearchParams } from '@/hooks/useNavigation';
 const GameViewerDialog = dynamic(
   () => import('@/components/viewer/GameViewerModal').then((mod) => mod.GameViewerModal),
   {
-    ssr: false
+    ssr: false,
   }
 );
 
@@ -20,7 +20,7 @@ type GameViewerProps = {
   translations: Translations;
 };
 
-export function GameViewer({event, translations}: GameViewerProps) {
+export function GameViewer({ event, translations }: GameViewerProps) {
   const search = useNavigationSearchParams();
   const sgfPath = search.get('sgf');
   const entries = useGameViewerPlaylist((state) => state.entries);
