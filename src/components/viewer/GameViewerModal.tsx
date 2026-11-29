@@ -4,7 +4,6 @@ import type { EventContext } from '@/schema/event';
 import type { Translations } from '@/i18n/consts';
 import { getTranslator } from '@/i18n/translator';
 import { GameActions } from '@/components/GameActions';
-import { Button } from '@/components/ui/Button';
 import { Loader } from '@/components/ui/Loader';
 import { Overlay } from '@/components/ui/Overlay';
 import GameViewerContent from '@/components/viewer/GameViewerContent';
@@ -46,35 +45,34 @@ export function GameViewerModal({ event, sgfPath, translations, onClose }: GameV
           role="dialog"
           aria-modal="true"
           aria-label={data?.title}
-          className="flex h-[95dvh] w-[95vw] flex-col overflow-hidden rounded-md bg-archive-page text-archive-text shadow-2xl md:w-[min(95vw,calc(95dvh-16.5rem))] md:min-w-md"
+          className={`
+            flex h-[95dvh] w-[95vw] flex-col overflow-hidden md:w-[min(95vw,calc(95dvh-16.5rem))] md:min-w-md
+            md:landscape:h-auto md:landscape:max-h-[95dvh] md:landscape:w-auto
+            rounded-md bg-archive-page text-archive-text shadow-2xl
+          `}
         >
-          <header className="flex shrink-0 items-center gap-2 p-1 md:p-2 md:px-3 bg-archive-shell text-archive-shell-text">
-            <h2 className="min-w-0 px-1 flex-1 truncate text-sm font-semibold">{data?.title}</h2>
-            <button
-              type="button"
-              onClick={onClose}
-              className="inline-flex size-6 md:size-8 cursor-pointer items-center justify-center rounded-sm hover:bg-white/15"
-              aria-label={t('navigation.close')}
-              title={t('navigation.close')}
-            >
-              <FaXmark />
-            </button>
-          </header>
-
           {isPending || !data ? (
-            <div className="flex min-h-0 flex-1 items-center justify-center">
+            <div className="relative flex min-h-0 flex-1 items-center justify-center">
+              <button
+                type="button"
+                onClick={onClose}
+                className="absolute top-2 right-2 inline-flex size-8 cursor-pointer items-center justify-center rounded-sm hover:bg-archive-control-hover"
+                aria-label={t('navigation.close')}
+                title={t('navigation.close')}
+              >
+                <FaXmark />
+              </button>
               <Loader />
             </div>
           ) : (
-            <GameViewerContent event={event} sgf={data} translations={translations} />
+            <GameViewerContent
+              event={event}
+              sgf={data}
+              translations={translations}
+              onClose={onClose}
+              actions={data.props && <GameActions event={event} props={data.props} t={t} showOriginal={true} />}
+            />
           )}
-
-          <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-archive-border px-2 md:px-4 py-2 md:py-3">
-            <Button type="button" onClick={onClose}>
-              {t('navigation.close')}
-            </Button>
-            {data?.props && <GameActions event={event} props={data.props} t={t} showOriginal={true} />}
-          </footer>
         </section>
       </div>
     </>
