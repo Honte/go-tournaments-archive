@@ -1,7 +1,7 @@
 ; TC[W170719B]
 ; CL[A]
 ; EV[34th World Youth Goe Championships - Junior Group U12]
-; PC[TH, Chiangmai]
+; PC[TH, Chiang Mai]
 ; DT[2017-07-19,2017-07-22]
 ; HA[h9]
 ; KM[7.5]

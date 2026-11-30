@@ -1,7 +1,7 @@
 ; CL[A]
 ; EV[European Children Go Championship]
 ; PC[CZ, Mikulov]
-; DT[2008-03-07,2007-03-09]
+; DT[2008-03-07,2008-03-09]
 ; HA[h9]
 ; KM[7.5]
 ; TM[75]

@@ -1,5 +1,5 @@
 ; EV[Czech Championship `93]
-; PC[CZ, Jesenik]
+; PC[CZ, Jeseník]
 ; DT[1993-10-07,1993-10-10]
 ; KM[5.5]
 ; HA[h9]

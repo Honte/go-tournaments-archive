@@ -1,6 +1,6 @@
 ; TC[T141203B]
 ; CL[A]
-; EV[Croatian Champiomship 2014. Final Match]
+; EV[Croatian Championship 2014. Final Match]
 ; PC[HR, Velika Gorica - Zagreb]
 ; DT[2014-12-03,2014-12-17]
 ; HA[h9]

@@ -1,7 +1,7 @@
 ; TC[T160924N]
 ; CL[A]
 ; EV[Czech Championship]
-; PC[CZ, Mokra-Horakov]
+; PC[CZ, Mokrá-Horákov]
 ; DT[2016-09-24,2016-09-27]
 ; HA[h9]
 ; KM[6.5]

@@ -4,7 +4,7 @@
 ; TM[0]
 ; HA[h9]
 ; EV[Czech Youth Championship]
-; PC[CZ, Zlin]
+; PC[CZ, Zlín]
 ; DT[1997-09-13,1997-09-14]
 ;https://web.archive.org/web/20071029191346/http://www.czech-go.net/tour/1997/t970913.php
 ; == Under 18                                       18 15 12

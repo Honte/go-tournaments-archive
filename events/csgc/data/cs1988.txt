@@ -1,5 +1,5 @@
 ; EV[Czechoslovak Championship]
-; PC[CS, Plzen]
+; PC[CS, Plzeň]
 ; DT[1988-10-25,1988-10-30]
 ; HA[h9]
 ;Por.    jmeno    klub trida 1.  2.  3.  4.  5.  6.  7.  8. MM BC SOS SDOS

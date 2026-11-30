@@ -1,7 +1,7 @@
 ; TC[W170719A]
 ; CL[A]
 ; EV[34th World Youth Goe Championships - Senior Group U16]
-; PC[TH, Chiangmai]
+; PC[TH, Chiang Mai]
 ; DT[2017-07-19,2017-07-22]
 ; HA[h9]
 ; KM[7.5]

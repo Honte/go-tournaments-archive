@@ -1,7 +1,7 @@
 ; TC[T030430A]
 ; CL[A]
 ; EV[12th Slovak Championship]
-; PC[SK,Zlata Idka]
+; PC[SK,Zlatá Idka]
 ; DT[2003-04-30,2003-05-04]
 ; KM[5.5]
 ; TM[2h15]

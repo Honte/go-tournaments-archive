@@ -1,12 +1,12 @@
 ; TC[E170819A]
 ; CL[A]
-; EV[EUROPEAN WOMEN`S GO CHAMPIONSHIP 2017]
+; EV[EUROPEAN WOMEN'S GO CHAMPIONSHIP 2017]
 ; PC[UA, Odesa]
 ; DT[2017-08-19,2017-08-20]
 ; HA[h9]
 ; KM[6.5]
 ; TM[75]
-; CM[EUROPEAN WOMEN`S GO CHAMPIONSHIP 2017, Ukraine, Odesa, 19-20.08.2017, class A (basic time 60 minutes + byoyomi (Canadian) 5min x 20 no limit periods), even games (submitted by VKachanovskyj)]
+; CM[EUROPEAN WOMEN'S GO CHAMPIONSHIP 2017, Ukraine, Odesa, 19-20.08.2017, class A (basic time 60 minutes + byoyomi (Canadian) 5min x 20 no limit periods), even games (submitted by VKachanovskyj)]
 ;.
 ;
  1 Marz Manja               3d DE  J     22   5    99   7+/b    2+/b    3+/w    4+/b    5+/w     |13062412

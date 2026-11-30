@@ -1,7 +1,7 @@
 ; TC[E160924A]
 ; CL[A]
 ; EV[European Student Go Championship]
-; PC[NL, European Go Cultural Centre]
+; PC[NL, Amstelveen]
 ; DT[2016-09-24,2016-09-25]
 ; HA[h9]
 ; KM[6.5]

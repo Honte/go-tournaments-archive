@@ -1,7 +1,7 @@
 ; TC[T980402]
 ; CL[A]
 ; EV[]
-; PC[NL,Hilversum-Nijmegen-Utrecht]
+; PC[NL, Hilversum, Nijmegen, Utrecht]
 ; DT[1998-04-02,1998-05-18]
 ; KM[6=]
 ; TM[90]

@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[European Youth Championship]
-; PC[CZ, Praha]
+; PC[CZ, Prague]
 ; DT[2002-03-15,2002-03-16]
 ; TC[E020315A]
 ; HA[h9]

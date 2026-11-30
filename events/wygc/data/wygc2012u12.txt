@@ -1,7 +1,7 @@
 ; TC[W120815B]
 ; CL[A]
 ; EV[29th World Youth Go Championship (qualification under 12)]
-; PC[CN, Luo-Yang]
+; PC[CN, Luoyang]
 ; DT[2012-08-15,2012-08-21]
 ; HA[h9]
 ; KM[7.5]

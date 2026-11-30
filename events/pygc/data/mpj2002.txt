@@ -2,7 +2,7 @@
 ; DT[2002-01-19,2002-01-20]
 ; CL[A]
 ; EV[Polish Youth Championship]
-; PC[PL,Bielsko-Biala]
+; PC[PL,Bielsko-Biała]
 ; KM[5.5]
 ; TM[75]
 ; HA[h9]

@@ -1,7 +1,7 @@
 ; TC[T150506A]
 ; CL[A]
 ; EV[24th Slovak Championship]
-; PC[SK, Liptovsky Jan]
+; PC[SK, Liptovský Ján]
 ; DT[2015-05-06,2015-05-10]
 ; HA[h9]
 ; KM[6.5]

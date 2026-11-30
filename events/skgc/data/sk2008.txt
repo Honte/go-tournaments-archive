@@ -1,7 +1,7 @@
 ; TC[T080507A]
 ; CL[A]
 ; EV[17th Slovak Championship]
-; PC[SK, Cerveny Klastor]
+; PC[SK, Červený Kláštor]
 ; DT[2008-05-07,2008-05-11]
 ; HA[h9]
 ; KM[6.5]

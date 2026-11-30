@@ -1,6 +1,6 @@
 ; TC[E230513A]
 ; CL[A]
-; EV[European women`s championship 2023]
+; EV[European women's championship 2023]
 ; PC[FR, Strasbourg]
 ; DT[2023-05-13,2023-05-14]
 ; HA[h9]

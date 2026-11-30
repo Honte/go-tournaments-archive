@@ -1,6 +1,6 @@
 ; TC[E150711A]
 ; CL[A]
-; EV[European Women`s Go Championship 2015]
+; EV[European Women's Go Championship 2015]
 ; PC[TR, Antalya]
 ; DT[2015-07-11,2015-07-12]
 ; HA[h9]

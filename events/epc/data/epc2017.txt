@@ -1,7 +1,7 @@
 ; TC[E170208A]
 ; CL[A]
 ; EV[2nd European Professional Go Championship]
-; PC[RU, Sankt-Peterburg]
+; PC[RU, Saint Petersburg]
 ; DT[2017-02-08,2017-02-10]
 ; HA[h9]
 ; KM[6.5]

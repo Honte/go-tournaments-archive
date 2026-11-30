@@ -1,7 +1,7 @@
 ; TC[T220310A]
 ; CL[A]
 ; EV[European Youth Go Championship, Under 20]
-; PC[CZ, Praha]
+; PC[CZ, Prague]
 ; DT[2022-03-10,2022-03-12]
 ; HA[h9]
 ; KM[6.5]

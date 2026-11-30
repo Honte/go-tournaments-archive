@@ -1,5 +1,5 @@
 ; EV[Czech Championship `95]
-; PC[CZ, Plzen]
+; PC[CZ, Plzeň]
 ; DT[1995-08-23,1995-08-27]
 ; KM[5.5]
 ; HA[h9]

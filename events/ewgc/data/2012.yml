@@ -1,5 +1,5 @@
 website: https://www.eurogofed.org/results/women/womens2012.htm
-name: 10th European Women`s Championship
+name: 10th European Women's Championship
 stages:
   - type: tournament
     file: ewgc2012.txt

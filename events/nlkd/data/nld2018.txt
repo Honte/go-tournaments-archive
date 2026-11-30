@@ -1,7 +1,7 @@
 ; TC[T180127C]
 ; CL[A]
 ; EV[NK Dames  2018 (Dutch Female Championship)]
-; PC[NL, EGCC Amstelveen]
+; PC[NL, Amstelveen]
 ; DT[2018-01-27,2018-01-28]
 ; HA[h9]
 ; KM[6.5]

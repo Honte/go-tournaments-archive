@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[European Youth Go Championship]
-; PC[NL, Zadnvoort]
+; PC[NL, Zandvoort]
 ; DT[2007-03-09,2007-03-11]
 ; TC[E070309A]
 ; HA[h9]

@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[European Youth Championship - under 12]
-; PC[RO, Bayle Felix]
+; PC[RO, Baile Felix]
 ; DT[1996-03-01,1996-03-03]
 ; TC[E960301B]
 ; HA[h9]

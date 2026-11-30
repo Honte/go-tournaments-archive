@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[40th European Go Congress (rounds 1-5)]
-; PC[IT, Abano di Terme]
+; PC[IT, Abano Terme]
 ; DT[1996-07-21,1996-08-03]
 ; HA[h9]
 ; KM[5.5]

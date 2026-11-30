@@ -1,7 +1,7 @@
 ; TC[T100702B]
 ; CL[A]
 ; EV[Czech Championship]
-; PC[CZ, Zlutice]
+; PC[CZ, Žlutice]
 ; DT[2010-07-02,2010-07-06]
 ; HA[h9]
 ; KM[6.5]

@@ -3,7 +3,7 @@
 ; TM[80]
 ; HA[h9]
 ; EV[Dutch Female Championship]
-; PC[NL, Amstelveen, EGCC]
+; PC[NL, Amstelveen]
 ; DT[2005-01-15,2005-01-16]
 ; KM[6.5]
 ;

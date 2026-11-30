@@ -1,7 +1,7 @@
 ; TC[T180113H]
 ; CL[A]
 ; EV[49th Dutch Championship]
-; PC[NL, EGCC Amstelveen]
+; PC[NL, Amstelveen]
 ; DT[2018-01-13,2018-01-28]
 ; HA[h9]
 ; KM[6.5]

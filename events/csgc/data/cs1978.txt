@@ -1,5 +1,5 @@
 ; EV[Czechoslovak Championship]
-; PC[CS, Plzen]
+; PC[CS, Plzeň]
 ; DT[1978-08-24,1978-08-27]
 ; HA[h9]
 ;                               1     2     3     4     5      6     7     8   Pt

@@ -1,6 +1,6 @@
 ; TC[E240914A]
 ; CL[A]
-; EV[European Women`s Championship]
+; EV[European Women's Championship]
 ; PC[SK, Bratislava]
 ; DT[2024-09-14,2024-09-15]
 ; HA[h9]

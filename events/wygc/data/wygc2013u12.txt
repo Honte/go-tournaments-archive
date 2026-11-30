@@ -1,7 +1,7 @@
 ; TC[T130814A]
 ; CL[A]
 ; EV[30th World Youth Goe Championship]
-; PC[CZ, Praha]
+; PC[CZ, Prague]
 ; DT[2013-08-14,2013-08-18]
 ; HA[h9]
 ; KM[7.5]

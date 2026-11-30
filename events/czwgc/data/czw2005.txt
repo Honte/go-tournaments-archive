@@ -1,7 +1,7 @@
 ; TC[T050826B]
 ; CL[A]
 ; EV[Czech Ladies Championship]
-; PC[CZ, Zlate Hory]
+; PC[CZ, Zlaté Hory]
 ; DT[2005-08-26,2005-08-27]
 ; HA[h9]
 ; KM[6.5]

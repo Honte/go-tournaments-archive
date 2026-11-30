@@ -1,6 +1,6 @@
 ; TC[T210904A]
 ; CL[A]
-; EV[European Women`s Championship 2021 (online)]
+; EV[European Women's Championship 2021 (online)]
 ; PC[XO, Online Go Server]
 ; DT[2021-09-04,2021-09-05]
 ; HA[h9]

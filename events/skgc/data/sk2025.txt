@@ -1,7 +1,7 @@
 ; TC[T250507A]
 ; CL[A]
 ; EV[34th Slovak Championship]
-; PC[SK, Tatranska Strba]
+; PC[SK, Tatranská Štrba]
 ; DT[2025-05-07,2025-05-11]
 ; HA[h9]
 ; KM[6.5]

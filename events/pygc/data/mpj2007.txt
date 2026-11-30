@@ -1,7 +1,7 @@
 ; TC[T061111B]
 ; CL[A]
 ; EV[Polish Youth Championship]
-; PC[PL, Wisla]
+; PC[PL, Wisła]
 ; DT[2006-11-11,2006-11-12]
 ; HA[h9]
 ; KM[6.5]

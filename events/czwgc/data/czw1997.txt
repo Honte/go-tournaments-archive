@@ -1,7 +1,7 @@
 ; TC[T970619]
 ; CL[A]
 ; EV[Czech Women Championship `97]
-; PC[CZ,Prostejov]
+; PC[CZ,Prostějov]
 ; DT[1997-06-19,1997-06-21]
 ; KM[5.5]
 ; TM[0]

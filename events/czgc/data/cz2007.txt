@@ -1,7 +1,7 @@
 ; TC[T071030A]
 ; CL[A]
 ; EV[Czech Championship]
-; PC[CZ, Frydek-Mistek]
+; PC[CZ, Frýdek-Místek]
 ; DT[2007-10-30,2007-11-04]
 ; HA[h9]
 ; KM[6.5]

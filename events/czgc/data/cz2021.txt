@@ -1,7 +1,7 @@
 ; TC[T210702A]
 ; CL[A]
 ; EV[Czech Championship 2021]
-; PC[CZ, Haj ve Slezsku]
+; PC[CZ, Háj ve Slezsku]
 ; DT[2021-07-02,2021-07-06]
 ; HA[h9]
 ; KM[6.5]

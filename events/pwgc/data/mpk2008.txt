@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[Polish Female Championship]
-; PC[PL, Bielsko-Biala]
+; PC[PL, Bielsko-Biała]
 ; DT[2008-05-22,2008-05-23]
 ; HA[h9]
 ; KM[6.5]

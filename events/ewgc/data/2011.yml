@@ -1,5 +1,5 @@
 website: https://www.eurogofed.org/results/women/womens2011.htm
-name: 9th European Women`s Championship
+name: 9th European Women's Championship
 stages:
   - type: tournament
     file: ewgc2011.txt

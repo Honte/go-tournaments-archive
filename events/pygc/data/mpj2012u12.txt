@@ -1,5 +1,5 @@
 ; EV[Polish Youth Championship]
-; PC[PL, Torun]
+; PC[PL, Toruń]
 ; DT[2012-03-17,2012-03-18]
 ; HA[h9]
 ; KM[6.5]

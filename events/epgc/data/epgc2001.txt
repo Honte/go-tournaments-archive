@@ -1,5 +1,5 @@
 ; EV[4th European Pair Go Championship]
-; PC[BA, Banja-Luka]
+; PC[BA, Banja Luka]
 ; DT[2001-04-07,2001-04-08]
 ;Pl. Name               Str.  MMS  1   2   3   4   5  Pt SOS 
    1 Simunkova Martina   2d Hora Jan          4d   3d CZ   xxxx   3+   2+   4+   6+   5+     5    14 |10298904|10401083

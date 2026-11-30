@@ -1,7 +1,7 @@
 ; TC[T250118D]
 ; CL[A]
 ; EV[Polish Youth Championship 2025]
-; PC[PL, Wroclaw]
+; PC[PL, Wrocław]
 ; DT[2025-01-18,2025-01-19]
 ; HA[h9]
 ; KM[6.5]

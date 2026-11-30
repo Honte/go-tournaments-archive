@@ -1,7 +1,7 @@
 ; TC[T180427B]
 ; CL[A]
 ; EV[27th Slovak Championship]
-; PC[SK, Zdiar]
+; PC[SK, Ždiar]
 ; DT[2018-04-27,2018-05-01]
 ; HA[h9]
 ; KM[6.5]

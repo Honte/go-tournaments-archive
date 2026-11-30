@@ -1,5 +1,5 @@
 ; EV[13th European Pair Go Championship]
-; PC[RU, St Petersburg]
+; PC[RU, Saint Petersburg]
 ; DT[2010-04-23,2010-04-25]
 ;Pl Names                   Gr Cy     1   2   3   4   5   6  Pt SOS SODOS
    1 Kovaleva Natalia     31k Surin Dmitrij         31k   5d RU   xxxx   9+   7+   6+   4+   2+   3-     5    25    20 |10537087|10825254

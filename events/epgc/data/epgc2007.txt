@@ -1,5 +1,5 @@
 ; EV[10th European Pair Go Championship]
-; PC[RU, boat]
+; PC[RU, Boat]
 ; DT[2007-06-25,2007-06-30]
 ;Moscow - Sankt-Peterburg
 ;Pl    Name                        Country        1     2     3     4     5    Pt   SOS  SODOS

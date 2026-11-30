@@ -1,7 +1,7 @@
 ; TC[E120413C]
 ; CL[A]
 ; EV[EYGC 2012, Group U12]
-; PC[RU, Sankt-Peterburg]
+; PC[RU, Saint Petersburg]
 ; DT[2012-04-13,2012-04-15]
 ; HA[h9]
 ; KM[7.5]

@@ -1,7 +1,7 @@
 ; TC[T150111A]
 ; CL[A]
 ; EV[Polish Youth Championship - U16 playoff]
-; PC[PL, Ozarow Mazowiecki]
+; PC[PL, Ożarów Mazowiecki]
 ; DT[2015-01-11,2015-01-11]
 ; HA[h9]
 ; KM[6.5]

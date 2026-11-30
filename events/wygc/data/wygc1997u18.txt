@@ -1,7 +1,7 @@
 ; TC[W970809A]
 ; CL[A]
 ; EV[World Youth Go Championship 1997]
-; PC[TW,Tai-Pei]
+; PC[TW,Taipei]
 ; KM[5.5]
 ; TM[60]
 ; HA[h9]

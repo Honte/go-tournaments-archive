@@ -1,7 +1,7 @@
 ; TC[E180822A]
 ; CL[A]
 ; EV[European Student Championship 2018]
-; PC[SE, Leksand / Sweden]
+; PC[SE, Leksand]
 ; DT[2018-08-22,2018-08-23]
 ; HA[h9]
 ; KM[6.5]
