@@ -94,6 +94,7 @@
     "tournaments": "Tournaments",
     "otherEvents": "Other events",
     "allEvents": "All events",
+    "otherGroup": "Other",
     "externalArchive": "Self-hosted archive"
   },
   "actions": {

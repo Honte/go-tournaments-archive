@@ -108,4 +108,38 @@ describe('search index generation', () => {
 
     assert.deepEqual(index, { tournaments: [], players: [] });
   });
+
+  it('displays the localized event name while keeping raw H9 event names searchable', () => {
+    const index = buildSearchIndex(
+      { id: 'pygc', locales: ['pl', 'en'] },
+      {
+        tournaments: [
+          {
+            year: 2026,
+            name: 'Polish Youth Championship 2026',
+            location: 'Wrocław',
+            participants: {},
+            games: {},
+          },
+          {
+            year: 2025,
+            name: { en: 'Special Edition' },
+            location: 'Wrocław',
+            participants: {},
+            games: {},
+          },
+        ],
+        stats: { players: {}, countries: {} },
+      } as unknown as EventData,
+      {
+        locale: 'pl',
+        site: { eventName: 'Mistrzostwa Polski Juniorów w Go' },
+      } as Translations
+    );
+
+    assert.deepEqual(index.tournaments, [
+      [2026, 'Mistrzostwa Polski Juniorów w Go', 'Wrocław', null, 'polish', 'youth', 'championship'],
+      [2025, 'Mistrzostwa Polski Juniorów w Go', 'Wrocław', null, 'special', 'edition'],
+    ]);
+  });
 });

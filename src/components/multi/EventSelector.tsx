@@ -25,6 +25,7 @@ export type MultiEventTranslations = {
   themeLight: string;
   themeDark: string;
   externalArchive: string;
+  otherGroup: string;
 };
 
 export function EventSelector({ title, footer, groups, locales, hasSingleLocale, translations }: EventSelectorProps) {

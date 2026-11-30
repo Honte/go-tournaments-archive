@@ -63,8 +63,18 @@ export async function EventSelectorPage({ configuration }: EventSelectorPageProp
     }
   }
 
+  const translations = await loadMultiTranslations(configuration.locales);
+
   if (groups.length > 0) {
-    otherGroup.title = 'Other';
+    const otherGroupTitle = {} as Record<Locale, string>;
+
+    for (const [locale, strings] of Object.entries(translations)) {
+      if (strings) {
+        otherGroupTitle[locale as Locale] = strings.otherGroup;
+      }
+    }
+
+    otherGroup.title = otherGroupTitle;
   }
 
   if (otherGroup.events.length > 0) {
@@ -74,8 +84,6 @@ export async function EventSelectorPage({ configuration }: EventSelectorPageProp
   const hasSingleLocale =
     eventsWithTranslations.every((entry) => entry.event.locales.length === 1) &&
     (!configuration.locales || configuration.locales.length === 1);
-
-  const translations = await loadMultiTranslations(configuration.locales);
 
   return (
     <Content>
@@ -105,6 +113,7 @@ export async function loadMultiTranslations(locales?: string[]) {
       themeLight: t('navigation.theme.light'),
       themeDark: t('navigation.theme.dark'),
       externalArchive: t('navigation.externalArchive'),
+      otherGroup: t('navigation.otherGroup'),
     };
 
     return all;
