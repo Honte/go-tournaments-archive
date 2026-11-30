@@ -36,7 +36,7 @@ export function EventCard({ event, name, locale, hasSingleLocale, externalLabel 
             <LuExternalLink aria-hidden="true" />
           </span>
         )}
-        <ThemeLogo event={event} className="h-16 w-full max-w-48 object-contain my-2" />
+        <ThemeLogo event={event} className="h-16 w-full max-w-48 object-contain my-2" loading="lazy" />
         <h3 className="text-base font-bold leading-snug min-h-[2lh]">{eventName}</h3>
       </Link>
       {!hasSingleLocale && (
