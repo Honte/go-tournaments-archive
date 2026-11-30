@@ -17,6 +17,7 @@ export function GoResultsTable(props: HighlightedTableProps) {
 
       ref.current = attachHighlighter(element, {
         rearranging,
+        placeColumn: 0,
       });
     },
     [rearranging]

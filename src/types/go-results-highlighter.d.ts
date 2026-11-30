@@ -9,6 +9,7 @@ declare module 'go-results-highlighter' {
     options?: {
       rearranging?: boolean;
       clicking?: boolean;
+      placeColumn?: number;
     }
   ): GoResultsHighlighter;
 
