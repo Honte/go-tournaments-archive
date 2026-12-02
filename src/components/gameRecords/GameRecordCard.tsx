@@ -25,7 +25,7 @@ export function GameRecordCard({ event, game, translations }: GameRecordCardProp
   const t = getTranslator(translations);
   const thumb = game.jpg ?? game.svg ?? game.png;
   const title = `${getParticipantName(game.black)} vs ${getParticipantName(game.white)}`;
-  const previewLabel = t('game.preview', title);
+  const previewLabel = t('game.preview', { game: title });
   const stageName = game.stageType
     ? getStageName({ name: game.stageName, type: game.stageType }, translations)
     : undefined;
@@ -143,7 +143,14 @@ function PlayerRow({
         <Stone color={color} className="size-5" />
       </span>
       <div className="min-w-0">
-        <PlayerCell event={event} player={player} locale={locale} showRank={true} showCountry={event.showCountry} />
+        <PlayerCell
+          event={event}
+          player={player}
+          locale={locale}
+          fallbackToGames={true}
+          showRank={true}
+          showCountry={event.showCountry}
+        />
       </div>
       {result && <WinnerResult result={result} t={t} />}
     </div>

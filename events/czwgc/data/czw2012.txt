@@ -1,7 +1,7 @@
 ; TC[T121013B]
 ; CL[A]
 ; EV[Czech Female Championship]
-; PC[CZ, Kutna Hora]
+; PC[CZ, Kutná Hora]
 ; DT[2012-10-13,2012-10-14]
 ; HA[h9]
 ; KM[6.5]

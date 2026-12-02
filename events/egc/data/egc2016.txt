@@ -1,7 +1,7 @@
 ; TC[E160730B]
 ; CL[A]
 ; EV[European Championship 2016]
-; PC[RU, Sankt-Peterburg]
+; PC[RU, Saint Petersburg]
 ; DT[2016-07-24,2016-07-31]
 ; HA[h9]
 ; KM[6.5]

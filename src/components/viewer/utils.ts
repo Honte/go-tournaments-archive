@@ -32,11 +32,11 @@ export function getGameViewerTitle(t: Translator, { year, stage, round, game }: 
   }
 
   if (round !== undefined) {
-    parts.push(t('table.round', String(round)));
+    parts.push(t('table.round', { round }));
   }
 
   if (game !== undefined) {
-    parts.push(t('table.game', String(game)));
+    parts.push(t('table.game', { game }));
   }
 
   return parts.join(' - ');

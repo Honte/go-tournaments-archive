@@ -78,7 +78,6 @@ stages:
       - 17-23 23:W+R round:2 sgf:2026/2-MedakStjepan-YatsenkoDmytro.sgf
       - 17-27 17:B+R round:4 sgf:2026/4-MedakStjepan-ChenHungKim.sgf
       - 18-20 20:W+6.5 round:3 sgf:2026/3-JimenezEnrique-DegirmenciOzgur.sgf
-      - 18-24 18:B+R round:6 sgf:2026/6-JimenezEnrique-DachZbynek.sgf
       - 18-34 18:B+R round:5 sgf:2026/5-JimenezEnrique-SilfverAnton.sgf
       - 19-13 13:W+11.5 round:4 sgf:2026/4-WeltickeJonas-DobranisDenis.sgf
       - 19-31 19:B+R round:6 sgf:2026/6-WeltickeJonas-MakanyZalan.sgf

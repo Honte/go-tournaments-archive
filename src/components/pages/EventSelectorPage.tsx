@@ -1,8 +1,10 @@
+import type { Metadata } from 'next';
 import type { ArchiveConfiguration } from '@/schema/event';
 import { loadConfiguredEvents } from '@/events';
 import type { Locale } from '@/i18n/consts';
 import { loadAllTranslations, loadBaseTranslations } from '@/i18n/server';
 import { getTranslator } from '@/i18n/translator';
+import { buildMultiArchivePageMetadata } from '@/libs/metadata';
 import { EventSelector, type MultiEventTranslations } from '@/components/multi/EventSelector';
 import type { EventEntry, EventEntryGroup } from '@/components/multi/schema';
 import { Content } from '@/components/ui/Content';
@@ -10,6 +12,18 @@ import { Content } from '@/components/ui/Content';
 export type EventSelectorPageProps = {
   configuration: ArchiveConfiguration;
 };
+
+export async function getEventSelectorPageMetadata(configuration: ArchiveConfiguration): Promise<Metadata> {
+  const locale = (configuration.locales?.[0] ?? 'en') as Locale;
+  const [events, translations] = await Promise.all([loadConfiguredEvents(configuration), loadBaseTranslations(locale)]);
+
+  return buildMultiArchivePageMetadata({
+    configuration,
+    events,
+    locale,
+    t: getTranslator(translations),
+  });
+}
 
 export async function EventSelectorPage({ configuration }: EventSelectorPageProps) {
   const events = await loadConfiguredEvents(configuration);
@@ -49,8 +63,18 @@ export async function EventSelectorPage({ configuration }: EventSelectorPageProp
     }
   }
 
+  const translations = await loadMultiTranslations(configuration.locales);
+
   if (groups.length > 0) {
-    otherGroup.title = 'Other';
+    const otherGroupTitle = {} as Record<Locale, string>;
+
+    for (const [locale, strings] of Object.entries(translations)) {
+      if (strings) {
+        otherGroupTitle[locale as Locale] = strings.otherGroup;
+      }
+    }
+
+    otherGroup.title = otherGroupTitle;
   }
 
   if (otherGroup.events.length > 0) {
@@ -60,8 +84,6 @@ export async function EventSelectorPage({ configuration }: EventSelectorPageProp
   const hasSingleLocale =
     eventsWithTranslations.every((entry) => entry.event.locales.length === 1) &&
     (!configuration.locales || configuration.locales.length === 1);
-
-  const translations = await loadMultiTranslations(configuration.locales);
 
   return (
     <Content>
@@ -90,6 +112,8 @@ export async function loadMultiTranslations(locales?: string[]) {
       themeAuto: t('navigation.theme.auto'),
       themeLight: t('navigation.theme.light'),
       themeDark: t('navigation.theme.dark'),
+      externalArchive: t('navigation.externalArchive'),
+      otherGroup: t('navigation.otherGroup'),
     };
 
     return all;

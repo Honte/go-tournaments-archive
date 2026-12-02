@@ -1,7 +1,7 @@
 ; TC[T090702B]
 ; CL[A]
 ; EV[Czech Championship]
-; PC[CZ, Libcice nad Vltavou]
+; PC[CZ, Libčice nad Vltavou]
 ; DT[2009-07-02,2009-07-06]
 ; HA[h9]
 ; KM[6.5]

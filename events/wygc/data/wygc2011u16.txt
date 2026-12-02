@@ -1,7 +1,7 @@
 ; TC[W110813A]
 ; CL[A]
 ; EV[28th World Youth Goe Championship Under 16]
-; PC[RO, Bucuresti]
+; PC[RO, Bucharest]
 ; DT[2011-08-13,2011-08-17]
 ; HA[h9]
 ; KM[7.5]

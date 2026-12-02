@@ -1,7 +1,7 @@
 ; TC[T170114C]
 ; CL[A]
 ; EV[Polish Youth Championship]
-; PC[PL, Lubicz Gorny]
+; PC[PL, Lubicz Górny]
 ; DT[2017-01-14,2017-01-15]
 ; HA[h9]
 ; KM[6.5]

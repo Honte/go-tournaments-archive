@@ -1,7 +1,7 @@
 ; TC[T230610C]
 ; CL[A]
 ; EV[Polish Youth Championship 2023]
-; PC[PL, Wroclaw]
+; PC[PL, Wrocław]
 ; DT[2023-06-10,2023-06-11]
 ; HA[h9]
 ; KM[6.5]

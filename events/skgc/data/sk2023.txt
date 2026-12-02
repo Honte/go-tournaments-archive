@@ -1,7 +1,7 @@
 ; TC[T230505C]
 ; CL[A]
 ; EV[32nd Slovak Championship]
-; PC[SK, Telgart]
+; PC[SK, Telgárt]
 ; DT[2023-05-05,2023-05-09]
 ; HA[h9]
 ; KM[6.5]

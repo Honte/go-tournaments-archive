@@ -1,7 +1,7 @@
 ; TC[T000424]
 ; CL[A]
 ; EV[9th Slovak Championship]
-; PC[SK,Nove Zamky]
+; PC[SK,Nové Zámky]
 ; DT[2000-04-24,2000-05-01]
 ; KM[5.5]
 ; TM[135]

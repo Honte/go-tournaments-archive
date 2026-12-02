@@ -1,7 +1,7 @@
 ; TC[T100428A]
 ; CL[A]
 ; EV[19th Slovak Championship]
-; PC[SK, Terchova]
+; PC[SK, Terchová]
 ; DT[2010-04-28,2010-05-02]
 ; HA[h9]
 ; KM[6.5]

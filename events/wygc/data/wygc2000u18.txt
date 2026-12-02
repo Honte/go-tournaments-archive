@@ -1,7 +1,7 @@
 ; TC[W000716]
 ; CL[A]
 ; EV[17th World Youth Goe Championship]
-; PC[CZ,Praha]
+; PC[CZ,Prague]
 ; KM[7=]
 ; TM[80]
 ; HA[h9]

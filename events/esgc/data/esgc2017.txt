@@ -1,7 +1,7 @@
 ; TC[E170909A]
 ; CL[A]
 ; EV[European student go championship 2017]
-; PC[CZ, Cesk Budejovice]
+; PC[CZ, Ceske Budejovice]
 ; DT[2017-09-09,2017-09-10]
 ; HA[h9]
 ; KM[6.5]

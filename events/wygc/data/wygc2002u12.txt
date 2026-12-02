@@ -1,7 +1,7 @@
 ; TC[W020812]
 ; CL[A]
 ; EV[19th World Youth Goe Championship]
-; PC[TH,Bangkonk]
+; PC[TH,Bangkok]
 ; KM[7.5]
 ; TM[80]
 ; HA[h9]

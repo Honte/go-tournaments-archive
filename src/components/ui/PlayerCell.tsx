@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
 import type { EventContext } from '@/schema/event';
 import { getRankCountrySuffix } from '@/libs/labels';
-import { PlayerLink } from '@/components/ui/PlayerLink';
+import { PlayerLink, type PlayerLinkTarget } from '@/components/ui/PlayerLink';
 import { PlayerDetails, PlayerName } from '@/components/ui/PlayerName';
 
 export type PlayerCellProps = {
@@ -9,6 +9,7 @@ export type PlayerCellProps = {
   player: PlayerDetails;
   locale: string;
   showLink?: boolean;
+  fallbackToGames?: boolean;
   showRank?: boolean;
   showMembersRank?: boolean;
   showCountry?: boolean;
@@ -19,6 +20,7 @@ export function PlayerCell({
   player,
   locale,
   showLink = true,
+  fallbackToGames = false,
   showRank = true,
   showMembersRank = false,
   showCountry = event.showCountry,
@@ -34,6 +36,8 @@ export function PlayerCell({
               event={event}
               player={member}
               locale={locale}
+              showLink={showLink}
+              fallbackToGames={fallbackToGames}
               showRank={showMembersRank}
               showCountry={showMemberCountries}
             />
@@ -44,9 +48,32 @@ export function PlayerCell({
     );
   }
 
+  const linkTarget = getPlayerLinkTarget(event, player, showLink, fallbackToGames);
+
   return (
-    <PlayerLink event={event} playerId={showLink ? player.id : undefined} locale={locale}>
+    <PlayerLink event={event} playerId={linkTarget ? player.id : undefined} locale={locale} linkTo={linkTarget}>
       <PlayerName player={player} showRank={showRank} showCountry={showCountry} />
     </PlayerLink>
   );
+}
+
+function getPlayerLinkTarget(
+  event: EventContext,
+  player: PlayerDetails,
+  showLink: boolean,
+  fallbackToGames: boolean
+): PlayerLinkTarget | undefined {
+  if (!showLink || !player.id) {
+    return undefined;
+  }
+
+  if (player.hasStats !== false) {
+    return 'profile';
+  }
+
+  if (fallbackToGames && event.generateSgfs && player.hasSgfs !== false) {
+    return 'games';
+  }
+
+  return undefined;
 }

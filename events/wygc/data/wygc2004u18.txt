@@ -2,7 +2,7 @@
 ; CL[A]
 ; EV[21st World Youth Goe Championship]
 ; PC[CA, Vancouver]
-; DT[2004-08-17,2004-07-21]
+; DT[2004-08-17,2004-08-21]
 ; HA[h9]
 ; KM[7.5]
 ; TM[80]

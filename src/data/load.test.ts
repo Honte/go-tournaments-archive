@@ -5,7 +5,7 @@ import type { EventDefinition } from '@/schema/event';
 import { loadEventDefinition } from '@/events';
 import { getPartnerRows } from '@/libs/pairStats';
 import { filterPlayerStatsByCategory } from '@/libs/playerStats';
-import { loadData, parseTournament } from '@/data/load';
+import { decorateTournamentPlayers, loadData, parseTournament } from '@/data/load';
 import { createPlayersHandler } from '@/data/players';
 import { calculateStats } from '@/data/stats';
 
@@ -116,5 +116,57 @@ it('rejects malformed pairs, conflicting membership and unsupported stages', asy
   await assert.rejects(
     parseTournament('top: [missing]', 'inline/2025.yml', event, createPlayersHandler()),
     /inline\/2025.yml: unknown pair in podium: missing/
+  );
+});
+
+it('decorates players with hasStats and hasSgfs across excluded and regular stages', async () => {
+  const event: EventDefinition = { id: 'test', locales: ['en'] };
+  const handler = createPlayersHandler();
+  const playersWithSgfs = new Set<string>();
+  const tournament = await parseTournament(
+    [
+      'players:',
+      '  a: Alice One 5d',
+      '  b: Bob Two 5d',
+      '  c: Carol Three 5d',
+      '  d: Dave Four 5d',
+      'stages:',
+      '  - type: classification',
+      '    order: [a, b]',
+      '  - type: league',
+      '    breakers: [wins]',
+      '    excluded: true',
+      '    rounds:',
+      '      - - c-a c:B+R sgf:2025/open/1-Carol-Alice.sgf',
+      '      - - c-d d:W+R',
+    ].join('\n'),
+    'inline/2025.yml',
+    event,
+    handler,
+    playersWithSgfs
+  );
+  const stats = calculateStats(event, [tournament], handler);
+
+  decorateTournamentPlayers([tournament], stats.players, playersWithSgfs);
+
+  assert.deepEqual(
+    Object.fromEntries(
+      ['a', 'b', 'c', 'd'].map((key) => {
+        const participant = tournament.participants[key];
+        return [
+          key,
+          {
+            hasStats: 'hasStats' in participant && participant.hasStats,
+            hasSgfs: 'hasSgfs' in participant && participant.hasSgfs,
+          },
+        ];
+      })
+    ),
+    {
+      a: { hasStats: true, hasSgfs: true },
+      b: { hasStats: true, hasSgfs: false },
+      c: { hasStats: false, hasSgfs: true },
+      d: { hasStats: false, hasSgfs: false },
+    }
   );
 });

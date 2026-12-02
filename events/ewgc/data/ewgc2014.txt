@@ -1,6 +1,6 @@
 ; TC[E140628A]
 ; CL[A]
-; EV[European Women`s Go Championship]
+; EV[European Women's Go Championship]
 ; PC[RU, Kazan]
 ; DT[2014-06-28,2014-06-29]
 ; HA[h9]

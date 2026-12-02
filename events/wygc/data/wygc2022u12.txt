@@ -1,7 +1,7 @@
 ; TC[W220801B]
 ; CL[B]
 ; EV[37th World Youth Goe Championships - Junior Group U12]
-; PC[TW, Fox server]
+; PC[TW, Fox Server]
 ; DT[2022-08-01,2022-08-31]
 ; HA[h9]
 ; KM[7.5]

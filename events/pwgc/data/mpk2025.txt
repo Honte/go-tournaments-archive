@@ -2,7 +2,7 @@
 ; CL[A]
 ; EV[Mistrzostwa Polski Kobiet]
 ; PC[PL, Warszawa]
-; DT[2025-07-19,2025-06-20]
+; DT[2025-07-19,2025-07-20]
 ; HA[h9]
 ; KM[6.5]
 ; TM[82.5]

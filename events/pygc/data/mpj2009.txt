@@ -1,7 +1,7 @@
 ; TC[T080913A]
 ; CL[A]
 ; EV[Polish Youth Championship]
-; PC[PL, Gdansk]
+; PC[PL, Gdańsk]
 ; DT[2008-09-13,2008-09-14]
 ; HA[h9]
 ; KM[6.5]

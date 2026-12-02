@@ -1,6 +1,6 @@
 ; TC[T140906E]
 ; CL[A]
-; EV[Tournament of 6 challengers for match ws. Croatian Go Champion]
+; EV[Tournament of 6 challengers for match vs. Croatian Go Champion]
 ; PC[HR, Velika Gorica]
 ; DT[2014-09-06,2014-09-07]
 ; HA[h9]

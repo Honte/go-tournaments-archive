@@ -1,7 +1,7 @@
 ; TC[T170504A]
 ; CL[A]
 ; EV[26th Slovak Championship]
-; PC[SK, Turcianske Teplice]
+; PC[SK, Turčianske Teplice]
 ; DT[2017-05-04,2017-05-08]
 ; HA[h9]
 ; KM[6.5]

@@ -1,7 +1,7 @@
 ; TC[W240517A]
 ; CL[A]
 ; EV[44th World Amateur Go Championships]
-; PC[JP, The Nihon Ki-in (Tokyo)]
+; PC[JP, Tokyo]
 ; DT[2024-05-17,2024-05-23]
 ; HA[h9]
 ; KM[6.5]

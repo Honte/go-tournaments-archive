@@ -1,7 +1,7 @@
 ; TC[T220504A]
 ; CL[A]
 ; EV[31st Slovak Championship]
-; PC[SK, Vitanova]
+; PC[SK, Vitanová]
 ; DT[2022-05-04,2022-05-08]
 ; HA[h9]
 ; KM[6.5]

@@ -1,7 +1,7 @@
 ; TC[T091128E]
 ; CL[A]
 ; EV[Polish Junior Go Championship]
-; PC[PL, Andrychow]
+; PC[PL, Andrychów]
 ; DT[2009-11-28,2009-11-29]
 ; HA[h9]
 ; KM[6.5]

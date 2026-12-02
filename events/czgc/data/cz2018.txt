@@ -1,7 +1,7 @@
 ; TC[T180628A]
 ; CL[A]
 ; EV[Czech Go Championship 2018]
-; PC[CZ, Frydek-Mistek]
+; PC[CZ, Frýdek-Místek]
 ; DT[2018-06-28,2018-07-01]
 ; HA[h9]
 ; KM[6.5]

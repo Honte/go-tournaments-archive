@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[47th European Go Congress (rounds 1-5)]
-; PC[RU, Sankt-Peterburg]
+; PC[RU, Saint Petersburg]
 ; DT[2003-07-20,2003-08-02]
 ; HA[h9]
 ; KM[7.5]

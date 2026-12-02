@@ -6,6 +6,8 @@ export type PlayerDetails = {
   name?: string;
   rank?: string;
   country?: string | Iterable<string>;
+  hasStats?: boolean;
+  hasSgfs?: boolean;
 };
 
 export type PlayerNameProps = {

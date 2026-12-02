@@ -1,5 +1,5 @@
 ; EV[3rd Slovak Championship]
-; PC[SK, Kosice]
+; PC[SK, Košice]
 ; DT[1994-07-06,1994-07-10]
 ; KM[5.5]
 ; HA[h9]

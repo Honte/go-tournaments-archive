@@ -1,5 +1,5 @@
 ; EV[11th European Pair Go Championship]
-; PC[PL, Krakow]
+; PC[PL, Cracow]
 ; DT[2008-04-11,2008-04-13]
 ;https://epgc2008.go.art.pl/
 ;Pl Name                         Str Co  MMS   1    2    3    4    5    6   Pt  SOS  

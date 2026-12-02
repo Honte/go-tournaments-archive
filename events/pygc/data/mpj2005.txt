@@ -2,7 +2,7 @@
 ; DT[2004-11-12,2004-11-14]
 ; CL[A]
 ; EV[Polish Youth Championship]
-; PC[PL,Bilgoraj]
+; PC[PL,Biłgoraj]
 ; KM[6.5]
 ; TM[80]
 ; HA[h9]

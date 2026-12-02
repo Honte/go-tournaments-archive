@@ -2,7 +2,7 @@
 ; DT[2001-02-24,2001-02-25]
 ; CL[A]
 ; EV[Czech Youth Championship]
-; PC[CZ,Zlin]
+; PC[CZ,Zlín]
 ; KM[5.5]
 ; TM[80]
 ; HA[h9]

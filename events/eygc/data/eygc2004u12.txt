@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[European Youth Championship (Under 12)]
-; PC[DE, Koeln]
+; PC[DE, Cologne]
 ; DT[2004-04-30,2004-05-02]
 ; KM[7.5]
 ; TM[70]

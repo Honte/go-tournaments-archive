@@ -2,7 +2,7 @@
 ; HA[h9]
 ; CL[A]
 ; EV[Polish Youth Championship]
-; PC[PL, Wodzislaw]
+; PC[PL, Wodzisław Śląski]
 ; DT[2005-11-11,2005-11-13]
 ; KM[6.5]
 ; TM[75]

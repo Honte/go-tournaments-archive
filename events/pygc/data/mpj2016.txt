@@ -1,7 +1,7 @@
 ; TC[T160109B]
 ; CL[A]
 ; EV[Polish Youth Championship]
-; PC[PL, Ozarow Mazowiecki]
+; PC[PL, Ożarów Mazowiecki]
 ; DT[2016-01-09,2016-01-10]
 ; HA[h9]
 ; KM[6.5]

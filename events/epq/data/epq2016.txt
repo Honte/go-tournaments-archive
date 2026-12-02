@@ -1,7 +1,7 @@
 ; TC[E160304A]
 ; CL[A]
 ; EV[3rd European Pro Qualification 2016]
-; PC[DE, Baden Baden]
+; PC[DE, Baden-Baden]
 ; DT[2016-03-04,2016-03-06]
 ; HA[h9]
 ; KM[7.5]

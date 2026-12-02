@@ -1,6 +1,6 @@
 ; TC[W100524A]
 ; CL[A]
-; EV[31st World Amateur Go Championship ]
+; EV[31st World Amateur Go Championship]
 ; PC[CN, Hangzhou]
 ; DT[2010-05-24,2010-05-31]
 ; HA[h9]

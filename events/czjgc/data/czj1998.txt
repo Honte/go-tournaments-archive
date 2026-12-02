@@ -2,7 +2,7 @@
 ; DT[1998-07-04,1998-07-05]
 ; CL[A]
 ; EV[Czech Youth Championship `98]
-; PC[CZ,Becov]
+; PC[CZ,Bečov]
 ; KM[5.5]
 ; TM[0]
 ; HA[h9]

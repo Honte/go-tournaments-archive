@@ -1,7 +1,7 @@
 ; TC[T140507A]
 ; CL[A]
 ; EV[23rd Slovak Championship]
-; PC[SK, Banska Stiavnica]
+; PC[SK, Banská Štiavnica]
 ; DT[2014-05-07,2014-05-11]
 ; HA[h9]
 ; KM[6.5]

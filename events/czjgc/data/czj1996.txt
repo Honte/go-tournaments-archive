@@ -2,7 +2,7 @@
 ; DT[1996-09-14,1996-09-15]
 ; CL[A]
 ; EV[MR zaku a junioru]
-; PC[CZ, Zlin]
+; PC[CZ, Zlín]
 ; KM[5.5]
 ; TM[0]
 ; HA[h9]

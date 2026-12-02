@@ -1,7 +1,7 @@
 ; TC[T020702]
 ; CL[A]
 ; EV[Czech Championship 2002]
-; PC[CZ,Frydek-Mistek]
+; PC[CZ,Frýdek-Místek]
 ; DT[2002-07-02,2002-07-07]
 ; KM[5.5]
 ; TM[150]

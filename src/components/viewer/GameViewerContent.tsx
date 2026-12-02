@@ -16,7 +16,7 @@ import {
 } from 'react-icons/fa6';
 import type { EventContext } from '@/schema/event';
 import type { Translations } from '@/i18n/consts';
-import { getTranslation, getTranslator } from '@/i18n/translator';
+import { getTranslator, translateOptional } from '@/i18n/translator';
 import { between } from '@/libs/math';
 import type { SgfData, SgfEdit, SgfMove, SgfPlayer } from '@/libs/sgf';
 import { Goban, type SgfPointer } from '@/components/goban/Goban';
@@ -468,7 +468,7 @@ function PlayerCountry({
   translations: Translations;
 }) {
   // SGF team values can be free text; only known country codes have a country page.
-  if (typeof getTranslation(translations, `country.${code.toUpperCase()}`) !== 'string') {
+  if (translateOptional(getTranslator(translations), `country.${code.toUpperCase()}`) === undefined) {
     return <span className="font-normal text-archive-text-muted">{code}</span>;
   }
 

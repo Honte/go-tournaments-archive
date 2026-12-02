@@ -52,6 +52,14 @@ export function allGameStatsForCountryUrl(event: EventContext, locale: string, c
   return `${allGameStatsUrl(event, locale)}?country=${encodeURIComponent(country)}`;
 }
 
+export function multiFaviconUrl(basePath?: string) {
+  return joinPaths(basePath, '/multi-icon.svg');
+}
+
+export function multiAppleIconUrl(basePath?: string) {
+  return joinPaths(basePath, '/multi-icon.png');
+}
+
 export function faviconUrl(event: EventContext) {
   return joinPaths(event.basePath, event.prefix, '/event-icon.svg');
 }
@@ -66,6 +74,26 @@ export function logoBlackUrl(event: EventContext) {
 
 export function logoWhiteUrl(event: EventContext) {
   return joinPaths(event.basePath, event.prefix, '/logo-white.svg');
+}
+
+export function socialArchiveImageUrl(basePath: string | undefined, locale: string) {
+  return joinPaths(basePath, 'social', 'archive', `${locale}.jpg`);
+}
+
+export function socialGeneralImageUrl(event: EventContext, locale: string) {
+  return joinPaths(event.basePath, 'social', event.prefix, locale, 'general.jpg');
+}
+
+export function socialTournamentImageUrl(event: EventContext, locale: string, year: number | string) {
+  return joinPaths(event.basePath, 'social', event.prefix, locale, 'tournaments', `${year}.jpg`);
+}
+
+export function socialStatsImageUrl(event: EventContext, locale: string) {
+  return joinPaths(event.basePath, 'social', event.prefix, locale, 'stats.jpg');
+}
+
+export function socialGamesImageUrl(event: EventContext, locale: string) {
+  return joinPaths(event.basePath, 'social', event.prefix, locale, 'games.jpg');
 }
 
 export function i18nUrl(event: EventContext, locale: string) {
@@ -136,6 +164,16 @@ export function normalizeBasePath(basePath?: string) {
   }
 
   return normalizePath(basePath);
+}
+
+export function normalizeDomain(domain?: string): string | undefined {
+  if (!domain) {
+    return undefined;
+  }
+
+  const trimmed = domain.trim().replace(/\/+$/, '');
+
+  return trimmed.length > 0 ? trimmed : undefined;
 }
 
 function normalizePath(path: string) {

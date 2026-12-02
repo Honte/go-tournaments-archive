@@ -1,6 +1,6 @@
+domain: https://wagc.go.art.pl
 events:
   - id: wagc
-    domain: https://wagc.go.art.pl
 config:
   generateSgfs: true
   generateRawSgfs: true
@@ -15,7 +15,7 @@ config:
         - title: KPMC
           website:
             pl: https://kpmc.go.art.pl/pl
-            en: https://kpmc.go.art.pl/pl
+            en: https://kpmc.go.art.pl/en
           description: &kpmc
             pl: Archiwum Pucharu Premiera Korei w Go
             en: Korea Prime Minister Cup Archive

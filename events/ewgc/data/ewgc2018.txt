@@ -1,6 +1,6 @@
 ; TC[E180908A]
 ; CL[A]
-; EV[European Women`s Go Championship 2018]
+; EV[European Women's Go Championship 2018]
 ; PC[FI, Helsinki]
 ; DT[2018-09-08,2018-09-09]
 ; HA[h9]

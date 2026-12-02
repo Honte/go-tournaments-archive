@@ -1,5 +1,5 @@
 ; EV[12th European Pair Go Championship]
-; PC[CZ, Praha]
+; PC[CZ, Prague]
 ; DT[2009-04-24,2009-04-26]
 ;Tie-break was SOS ignoring round 1 (MS) followed by SOS.
 ;https://web.archive.org/web/20130315014709/http://www.promogo.cz/index.php?option=com_content&task=view&id=46&Itemid=72

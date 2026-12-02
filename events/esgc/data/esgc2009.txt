@@ -1,7 +1,7 @@
 ; TC[E090925A]
 ; CL[A]
 ; EV[European Student Go Championship]
-; PC[PL, Warszawa]
+; PC[PL, Warsaw]
 ; DT[2009-09-25,2009-09-27]
 ; HA[h9]
 ; KM[6.5]

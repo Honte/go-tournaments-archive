@@ -1,7 +1,7 @@
 ; TC[T211211C]
 ; CL[A]
 ; EV[Czech women championship 2021]
-; PC[CZ, Prague]
+; PC[CZ, Praha]
 ; DT[2021-12-11,2021-12-12]
 ; HA[h9]
 ; KM[6.5]

@@ -14,8 +14,10 @@
 /out/
 /public/data/
 /public/sgf/
+/public/social/
 /public/*/data/
 /public/*/sgf/
+/public/*/social/
 
 # sgf templates
 /templates/

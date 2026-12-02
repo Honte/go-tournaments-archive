@@ -1,6 +1,6 @@
 ; CL[A]
 ; EV[Polish Academic Championship]
-; PC[PL, Kedzierzyn-Kozle]
+; PC[PL, Kędzierzyn-Koźle]
 ; DT[2007-03-31,2007-04-01]
 ; HA[h9]
 ; KM[6.5]

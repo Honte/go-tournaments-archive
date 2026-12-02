@@ -1,5 +1,5 @@
 ; TC[T031109B]
-; DT[2003-11-09,2023-11-11]
+; DT[2003-11-09,2003-11-11]
 ; CL[A]
 ; EV[Polish Youth Championship]
 ; PC[PL,Szklary]

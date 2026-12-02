@@ -1,5 +1,5 @@
 ; EV[Czechoslovak Championship]
-; PC[CS, Ceske Budejovice]
+; PC[CS, České Budějovice]
 ; DT[1989-08-16,1989-08-20]
 ; HA[h9]
 ;  Poz.    jmeno    klub trida 1.  2.  3.  4.  5.  6.  7.  8.  MM  BC  SOS  SDOS

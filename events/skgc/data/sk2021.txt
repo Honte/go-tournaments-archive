@@ -1,7 +1,7 @@
 ; TC[T210623A]
 ; CL[A]
 ; EV[30th Slovak Championship]
-; PC[SK, Hradok]
+; PC[SK, Hrádok]
 ; DT[2021-06-23,2021-06-27]
 ; HA[h9]
 ; KM[6.5]

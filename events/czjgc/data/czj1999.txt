@@ -2,7 +2,7 @@
 ; DT[1999-07-03,1999-07-04]
 ; CL[A]
 ; EV[Czech Youth Championship]
-; PC[CZ,Becov]
+; PC[CZ,Bečov]
 ; KM[5.5]
 ; TM[90]
 ; HA[h9]

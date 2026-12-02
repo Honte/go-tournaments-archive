@@ -1,7 +1,7 @@
 ; TC[T100529I]
 ; CL[A]
 ; EV[Polish Academic Championship]
-; PC[PL, Wroclaw]
+; PC[PL, Wrocław]
 ; DT[2010-05-29,2010-05-29]
 ; HA[h9]
 ; KM[6.5]

@@ -1,7 +1,7 @@
 ; TC[T140626A]
 ; CL[A]
 ; EV[Czech Championship]
-; PC[CZ, Frydek-Mistek]
+; PC[CZ, Frýdek-Místek]
 ; DT[2014-06-26,2014-06-29]
 ; HA[h9]
 ; KM[6.5]

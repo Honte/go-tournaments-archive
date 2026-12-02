@@ -1,7 +1,7 @@
 ; TC[T090506A]
 ; CL[A]
 ; EV[18th Slovak Championship]
-; PC[SK, Topolcianky]
+; PC[SK, Topoľčianky]
 ; DT[2009-05-06,2009-05-10]
 ; HA[h9]
 ; KM[6.5]

@@ -1,5 +1,5 @@
 ; EV[7th European Pair Go Championship]
-; PC[RO, Drobeta - Turnu Severin]
+; PC[RO, Drobeta-Turnu Severin]
 ; DT[2004-03-20,2004-03-21]
 ;Pl. Name                       Str Co. MMS   1    2    3    4    5   Pt  SOS  SODOS 
    1 Zaloudkova Klara     31k Dach Zbynek          31k   2d CZ   xxxx  10+   4+   7+   2+   3-    20    98    78     4 |10798106|10233872

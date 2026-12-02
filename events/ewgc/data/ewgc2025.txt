@@ -1,7 +1,7 @@
 ; TC[T251004C]
 ; CL[A]
 ; EV[European Women Championship]
-; PC[CZ, Praha]
+; PC[CZ, Prague]
 ; DT[2025-10-04,2025-10-05]
 ; HA[h9]
 ; KM[6.5]

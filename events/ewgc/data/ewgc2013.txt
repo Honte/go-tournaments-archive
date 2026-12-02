@@ -1,6 +1,6 @@
 ; TC[T130722A]
 ; CL[A]
-; EV[European Women`s Go Championship]
+; EV[European Women's Go Championship]
 ; PC[SE, Leksand]
 ; DT[2013-07-22,2013-07-24]
 ; HA[h9]

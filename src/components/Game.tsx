@@ -23,11 +23,11 @@ type GameProps = {
 
 export function Game({ event, className, game, players, translations, title, wide }: GameProps) {
   const t = getTranslator(translations);
-  const [home, away] = useMemo(() => game.players.map((p) => ({ ...players[p.id], ...p })), [game, players]);
+  const [home, away] = useMemo(() => game.players.map((p) => ({ ...p, ...players[p.id] })), [game, players]);
   const hasSgf = event.generateSgfs && game.props.sgf;
   const hasProps = Object.keys(game.props).length > 0;
   const preview = game.props.jpg ?? game.props.svg ?? game.props.png;
-  const gameTitle = t('game.preview', `${title}: ${getParticipantName(home)} vs ${getParticipantName(away)}`);
+  const gameTitle = t('game.preview', { game: `${title}: ${getParticipantName(home)} vs ${getParticipantName(away)}` });
 
   return (
     <div
@@ -79,7 +79,8 @@ function PlayerRow({
   locale: string;
 }) {
   const color = player.color ? <Stone color={player.color} className={`h-4 inline`} /> : '';
-  const name = player.id === 'BYE' ? 'BYE' : <PlayerCell event={event} player={player} locale={locale} />;
+  const name =
+    player.id === 'BYE' ? 'BYE' : <PlayerCell event={event} player={player} locale={locale} fallbackToGames={true} />;
 
   return (
     <div className={`flex items-center gap-1 text-l ${player.won ? 'font-bold' : ''}`}>

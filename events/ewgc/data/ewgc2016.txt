@@ -1,7 +1,7 @@
 ; TC[E160820A]
 ; CL[A]
 ; EV[European Women Go Championship 2016]
-; PC[BE, Antwerpen]
+; PC[BE, Antwerp]
 ; DT[2016-08-20,2016-08-21]
 ; HA[h9]
 ; KM[6.5]

@@ -1,7 +1,7 @@
 ; TC[T250925A]
 ; CL[A]
 ; EV[Czech Championship 2025]
-; PC[CZ, Frydek-Mistek]
+; PC[CZ, Frýdek-Místek]
 ; DT[2025-09-25,2025-09-28]
 ; HA[h9]
 ; KM[6.5]

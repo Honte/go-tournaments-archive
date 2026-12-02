@@ -1,4 +1,4 @@
-; PC[CZ,Zlin]
+; PC[CZ,Zlín]
 ;https://web.archive.org/web/20081119154613/http://www.czech-go.net/igo/nr7/igo7-20.htm
 1 Grosser Tomas    8k CZ KVa 1 1 0 0 |10225908
 2 Prachar Jan     15k CZ Zli 2 2 0 0 |10274704
