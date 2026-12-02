@@ -186,6 +186,7 @@ export type Player = {
   original?: string;
   nickname?: string[];
   hasStats?: boolean;
+  hasSgfs?: boolean;
 };
 
 export type Pair = {

@@ -143,7 +143,14 @@ function PlayerRow({
         <Stone color={color} className="size-5" />
       </span>
       <div className="min-w-0">
-        <PlayerCell event={event} player={player} locale={locale} showRank={true} showCountry={event.showCountry} />
+        <PlayerCell
+          event={event}
+          player={player}
+          locale={locale}
+          fallbackToGames={true}
+          showRank={true}
+          showCountry={event.showCountry}
+        />
       </div>
       {result && <WinnerResult result={result} t={t} />}
     </div>

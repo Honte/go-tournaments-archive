@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import fg from 'fast-glob';
 import { LineCounter, parseDocument, isNode } from 'yaml';
-import type { Game, Participant, Tournament, TournamentDateSpan, TournamentDetails } from '@/schema/data';
+import type { Game, Participant, PlayerStats, Tournament, TournamentDateSpan, TournamentDetails } from '@/schema/data';
 import type { EventContext, EventData } from '@/schema/event';
 import type { InputTournament } from '@/schema/input';
 import { normalizePlayerName } from '@/libs/h9';
@@ -18,24 +18,18 @@ export async function loadData(event: EventContext): Promise<EventData> {
   const files = await fg.glob(`./events/${event.id}/data/*.yml`);
   const playersHandler = createPlayersHandler(await readEventPlayersFile(event.id));
   const tournaments: Tournament[] = [];
+  const playersWithSgfs = new Set<string>();
 
   for (const file of files) {
     const content = await readFile(file, 'utf-8');
-    tournaments.push(await parseTournament(content, file, event, playersHandler));
+    tournaments.push(await parseTournament(content, file, event, playersHandler, playersWithSgfs));
   }
 
   tournaments.sort((a, b) => a.year - b.year);
 
   const stats = calculateStats(event, tournaments, playersHandler);
 
-  // decorate every player entry with `hasStats` flag
-  for (const tournament of tournaments) {
-    for (const participant of Object.values(tournament.participants)) {
-      for (const player of getParticipantPlayers(participant)) {
-        player.hasStats = player.id in stats.players;
-      }
-    }
-  }
+  decorateTournamentPlayers(tournaments, stats.players, playersWithSgfs);
 
   const playersSummaries = Object.values(stats.players).map((player) => ({
     ...player,
@@ -64,7 +58,8 @@ export async function parseTournament(
   content: string,
   file: string,
   event: EventContext,
-  playersHandler: PlayersHandler
+  playersHandler: PlayersHandler,
+  playersWithSgfs?: Set<string>
 ): Promise<Tournament> {
   const lineCounter = new LineCounter();
   const document = parseDocument(content, { lineCounter });
@@ -151,8 +146,15 @@ export async function parseTournament(
     tournamentDetails.location = Array.from(stageLocations).join(', ');
   }
 
+  const normalizedParticipants = event.pairs
+    ? Object.fromEntries(Object.values(participants).map((participant) => [participant.id, participant]))
+    : participants;
+
+  let hasSgfs = false;
+
   for (const game of Object.values(games)) {
     if (game.props.sgf) {
+      hasSgfs = true;
       game.path = `./events/${event.id}/sgf/${game.props.sgf}`;
 
       if (event.generatePngs) {
@@ -166,6 +168,19 @@ export async function parseTournament(
       if (event.generateJpgs) {
         game.props.jpg = game.props.sgf.replace('.sgf', '.jpg');
       }
+
+      if (playersWithSgfs) {
+        for (const gamePlayer of game.players) {
+          const participant = normalizedParticipants[gamePlayer.id];
+          if (!participant) {
+            continue;
+          }
+
+          for (const player of getParticipantPlayers(participant)) {
+            playersWithSgfs.add(player.id);
+          }
+        }
+      }
     }
   }
 
@@ -174,17 +189,30 @@ export async function parseTournament(
     ...getDateRange(dates),
     id: year,
     games,
-    participants: event.pairs
-      ? Object.fromEntries(Object.values(participants).map((participant) => [participant.id, participant]))
-      : participants,
+    participants: normalizedParticipants,
     stages,
-    hasSgfs: Object.values(games).some((game) => game.props?.sgf),
+    hasSgfs,
   };
 
   function describeSource(key: (string | number)[]): string {
     const node = document.getIn(key, true);
     const line = isNode(node) && node.range ? lineCounter.linePos(node.range[0]).line : 1;
     return `${file}:${line}`;
+  }
+}
+
+export function decorateTournamentPlayers(
+  tournaments: Tournament[],
+  statsPlayers: Record<string, PlayerStats>,
+  playersWithSgfs: ReadonlySet<string>
+): void {
+  for (const tournament of tournaments) {
+    for (const participant of Object.values(tournament.participants)) {
+      for (const player of getParticipantPlayers(participant)) {
+        player.hasStats = player.id in statsPlayers;
+        player.hasSgfs = playersWithSgfs.has(player.id);
+      }
+    }
   }
 }
 
