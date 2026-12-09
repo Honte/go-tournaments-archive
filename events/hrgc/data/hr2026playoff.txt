@@ -1,0 +1,5 @@
+; EV[Croatian Championship Title Match 2026]
+; CM[Match between the champion and the challenger (winner of the tournament of six); best of three games; if 2-0 the third game is not played. (submitted by HIGOU)]
+; Pl Name                            Rk Co Club  NBW  SOSSOSOS
+1 Medak Stjepan   6d HR  Vrba  0    0   0   0          |17437574
+2 Crvelin Roko    4d HR  Vrba  0    0   0   0          |18262739
