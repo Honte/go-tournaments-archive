@@ -1,0 +1,52 @@
+website:
+  - http://so-imba.com/egoban/posts/praha-5-7-12-go-baron-2014-finale.html
+  - http://so-imba.com/egoban/posts/praha-21-23-11-go-baron-2014.html
+top:
+  - Ondrej Silt
+  - Jan Prokop
+  - Jan Hora
+name: 3rd Go Baron
+stages:
+  - type: tournament
+    file: baron2014.txt
+    dir: 2014/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-2 1:B+R round:6 sgf:2014/baron/6-JanProkop-JanHora.sgf
+      - 1-3 1:B+R round:5 sgf:2014/baron/5-JanProkop-OndrejKruml.sgf
+      - 1-8 1:B+R round:1 sgf:2014/baron/1-JanProkop-OndrejKachyna.sgf
+      - 2-1 1:W+R round:4 sgf:2014/baron/4-JanHora-JanProkop.sgf
+      - 2-7 2:B+3.5 round:2 sgf:2014/baron/2-JanHora-VladimirDanek.sgf
+      - 2-9 2:B+R round:1 sgf:2014/baron/1-JanHora-KlaraZaloudkova.sgf
+      - 3-7 3:B+R round:3 sgf:2014/baron/3-OndrejKruml-VladimirDanek.sgf
+      - 4-1 1:W+R round:3 sgf:2014/baron/3-MartinJurek-JanProkop.sgf
+      - 4-2 2:W+R round:5 sgf:2014/baron/5-MartinJurek-JanHora.sgf
+      - 5-8 5:B+R round:3 sgf:2014/baron/3-PetrCipra-OndrejKachyna.sgf
+      - 6-4 4:W+R round:4 sgf:2014/baron/4-RadekNechanicky-MartinJurek.sgf
+      - 9-6 6:W+4.5 round:3 sgf:2014/baron/3-KlaraZaloudkova-RadekNechanicky.sgf
+      - 10-7 7:W+R round:1 sgf:2014/baron/1-PetrWinkelhoefer-VladimirDanek.sgf
+      - 10-9 9:W+R round:2 sgf:2014/baron/2-PetrWinkelhoefer-KlaraZaloudkova.sgf
+      - 11-6 6:W+8.5 round:1 sgf:2014/baron/1-MartinKuzela-RadekNechanicky.sgf
+      - 12-3 3:W+R round:2 sgf:2014/baron/2-IvanKostka-OndrejKruml.sgf
+  - type: tournament
+    name: Final
+    file: baron2014final.txt
+    dir: 2014/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+R round:2 sgf:2014/final/2-OndrejSilt-JanProkop.sgf
+      - 2-1 1:W+R round:1 sgf:2014/final/1-JanProkop-OndrejSilt.sgf
+      - 2-1 1:W+R round:3 sgf:2014/final/3-JanProkop-OndrejSilt.sgf

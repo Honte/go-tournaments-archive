@@ -1,0 +1,422 @@
+(;CA[utf-8]FF[4]ST[2]RU[AGA]OT[1x30 byo-yomi]AP[CGoban:3]SZ[19]GM[1]RO[3]DT[2017-12-09]
+PC[The KGS Go Server at http\://www.gokgs.com/]PB[Jan Šimara]BR[6d]PW[Lukáš Podpěra]
+WR[7d]KM[7.5]TM[3600]RE[W+R]MULTIGOGM[1]
+;B[pe];W[dp];B[pq]C[GoBaron1 [-\]\: Hello, this is round 3 of the Czech go baron title match
+]
+;W[pc];B[nd]C[GoBaron1 [-\]\: this is a best of 5 match and the current score is 2-0 for Lukáš
+]
+;W[qe];B[qf];W[qd];B[pf];W[dd];B[ob];W[pb];B[fq];W[cn];B[po]C[bluetable [-\]\: this shape is not normal
+GoBaron1 [-\]\: bluetable commenting, what an honor \:D
+]
+;W[jp]C[bluetable [-\]\: *bow*
+darkronin [-\]\: what? there is no wall on the board yet?
+]
+;B[lq];W[pl];B[qj];W[pn]C[AlphaG0 [-\]\: Lukas is w? and who is b?
+GoBaron1 [-\]\: yes, Jan Šimara 6d
+AlphaG0 [-\]\: thx
+dparcoit [3k\]\: it's mentionned in the game details 
+dparcoit [3k\]\: ^^
+]
+;B[oo];W[qo];B[qp];W[rn]C[AlphaG0 [-\]\: oh, under rules
+AlphaG0 [-\]\: i think bluetable would r7 here
+]
+;B[fo];W[gp];B[fp];W[dr]C[bluetable [-\]\: I would have r6 \:3
+darkronin [-\]\: this game does not have enough walls
+AlphaG0 [-\]\: its early yet
+]
+;B[in]C[Veedee\: finally we ee a game, where jan has at least one corner
+];W[lp]
+C[AlphaG0 [-\]\: he avoids corners?
+];B[mp]C[Veedee\: The first 2 games were very similar to each other
+Veedee\: Jan prefers thickness
+]
+;W[jn]C[AlphaG0 [-\]\: he'll get some here
+];B[jm];W[ln];B[nm];W[mo];B[mq]C[Welvang [7d\]\: looks pretty good for white already \:x
+AlphaG0 [-\]\: would you n3 welvang?
+Welvang [7d\]\: yes, only move
+Welvang [7d\]\: atari strengthen too much
+]
+;W[km]C[AlphaG0 [-\]\: ic
+Welvang [7d\]\: but white shapes are super flexible, i feel like black will just lack of points
+AlphaG0 [-\]\: ya, f5 just floating
+]
+;B[ok];W[rp];B[rq]C[Petrosian [5k\]\: how does W live here? S8?
+Petrosian [5k\]\: or r9?
+relearning [13k\]\: t3?
+Petrosian [5k\]\: yeah, t3 looks ok to me
+]
+;W[rk];B[jl];W[io];B[hn]C[Petrosian [5k\]\: what a nice shape white has. I think it's a spaceship
+relearning [13k\]\: g5
+Welvang [7d\]\: gotta jump or tenuki
+]
+;W[kl]C[Petrosian [5k\]\: which jump?
+];B[jk]C[Welvang [7d\]\: this jump ^^
+Welvang [7d\]\: i meant keima, because you don't push late
+Petrosian [5k\]\: looks like pushing from behind to me
+relearning [13k\]\: g5 i s a attack
+Petrosian [5k\]\: L8 does, that is
+]
+;W[lj]C[relearning [13k\]\: hardly it is to passive
+Welvang [7d\]\: he does this to prevent the l5 possibilty
+Petrosian [5k\]\: also to attack P10?
+Petrosian [5k\]\: P9 that is?
+Welvang [7d\]\: but there is still some aji
+Welvang [7d\]\: so not sure it's optimal
+Welvang [7d\]\: f17 
+Petrosian [5k\]\: yeah
+Petrosian [5k\]\: So W g5 just strengthens black, right?
+relearning [13k\]\: g5 f6 to get pressure
+]
+;B[fc]C[BrandiLove [2d\]\: w is ahead isnt he?
+Welvang [7d\]\: yes
+Welvang [7d\]\: many things can still happen tho
+Petrosian [5k\]\: he is the reigning champ
+BrandiLove [2d\]\: I guess u r right
+]
+;W[cf]C[BrandiLove [2d\]\: but I dont see how b ca turn the tables
+Welvang [7d\]\: f15 
+Welvang [7d\]\: gotta go all in
+]
+;B[ki]C[Petrosian [5k\]\: yup
+Welvang [7d\]\: good move
+AlphaG0 [-\]\: who was complaining about no walls?
+nerkles\: hello? is walls there? we have no walls here. then what's holding up your house?
+Petrosian [5k\]\: oh dear...
+Petrosian [5k\]\: It's on motherfucking stilts.
+AlphaG0 [-\]\: i smell a troll
+]
+;W[gd]C[GoBaron1 [-\]\: B 41 mins, W 47
+AlphaG0 [-\]\: thx GoB
+Petrosian [5k\]\: F16?
+]
+;B[fd];W[gf]C[relearning [13k\]\: nice
+Petrosian [5k\]\: AlphaGo jump
+AlphaG0 [-\]\: 2 kibitz pts for Petrosian
+Petrosian [5k\]\: G17?
+]
+;B[ge]C[Petrosian [5k\]\: Thanks.
+];W[he];B[fe];W[ig]C[Petrosian [5k\]\: What the heck?
+SIscurge [4d?\]\: Pixlaaaaa power!!! Gogo ! \:)
+]
+;B[dg]C[relearning [13k\]\: f14
+AlphaG0 [-\]\: relearning, soon u will be 12k
+]
+;W[bh];B[ic]C[relearning [13k\]\: probably I was 8 kyu before the injury
+AlphaG0 [-\]\: ah, sorry, yes you seem stronger than 13k qalready
+relearning [13k\]\: h17 is my guess
+]
+;W[id];B[jc]C[JustHrew [1d\]\: Who won 2nd round by the way?
+];W[gi]C[AlphaG0 [-\]\: lukas
+JustHrew [1d\]\: Thanks
+rainmaker [1d\]\: where are crew of w ship? b needs to play l5
+r0n1n [2d\]\: for now white has 6 separate living groups
+JustHrew [1d\]\: Maybe get a bit thicker by attacking h15 before going all ham with l5
+AlphaG0 [-\]\: all ham?
+AlphaG0 [-\]\: full boar?
+rainmaker [1d\]\: little bit of horse too
+AlphaG0 [-\]\: something lost in translation
+GoBaron1 [-\]\: Welvang, still desperately looking for an opponent? \:D
+]
+;B[dm]C[AlphaG0 [-\]\: he's asleep
+relearning [13k\]\: if he wants a time break for himself white should l10 k11
+JustHrew [1d\]\: I dunno, that l10 k11 looks like it helps black more than white
+]
+;W[dn];B[em]C[Meloe [-\]\: please, what"s the result for the p2previous games ?
+dparcoit [3k\]\: Lukas won 
+dparcoit [3k\]\: both games
+Meloe [-\]\: yhx
+Meloe [-\]\: thx
+relearning [13k\]\: g8?
+McMaster [-\]\: Looks like Lucas is gonna win this one too.
+]
+;W[jd];B[kp];W[ko];B[kq]C[GoBaron1 [-\]\: 0 eyes yet, right?
+Veedee\: Jan must rely on the proverb.
+AlphaG0 [-\]\: which one?
+]
+;W[mm]C[Veedee\: If you have 6 groups, one is dead.
+AlphaG0 [-\]\: lol
+GoBaron1 [-\]\: \:D
+comfyditch [1k\]\: and if your opponent has 6?
+AlphaG0 [-\]\: w's six look solid enough
+wolokom [5k\]\: hm
+]
+;B[ml];W[ll];B[nn];W[mk]C[relearning [13k\]\: please o5
+];B[nl]C[comfyditch [1k\]\: they are not taking requests
+AlphaG0 [-\]\: o5 suicidal anyway
+wolokom [5k\]\: n 6?
+GoBaron1 [-\]\: so how is this group?
+]
+;W[mn]C[wolokom [5k\]\: almost dead
+AlphaG0 [-\]\: no
+JustHrew [1d\]\: Ko seems impossible for black
+wolokom [5k\]\: almost
+rainmaker [1d\]\: ko for live where there are numerous threats for live
+]
+;B[rj]C[wolokom [5k\]\: clever
+wolokom [5k\]\: a secod ko
+GoBaron1 [-\]\: B 34, W 38 mins left
+Petrosian [5k\]\: is that a ko?
+JustHrew [1d\]\: Can't see anything for black if white t3
+JustHrew [1d\]\: By anything, I mean white's whole living group
+mafutrct [3d?\]\: t3 should be a happy move
+relearning [13k\]\: p17 after r9
+relearning [13k\]\: sorry for my spam
+mafutrct [3d?\]\: i think w is not alive in sente after t3
+wolokom [5k\]\: s8?
+mafutrct [3d?\]\: s8 does not exist
+Petrosian [5k\]\: is gote life enough?
+]
+;W[rm]C[AlphaG0 [-\]\: not if ur 7d
+AlphaG0 [-\]\: but then ther eit is
+Prometheus [?\]\: only a goat likes gote life
+]
+;B[sp]C[Petrosian [5k\]\: why not t3?
+];W[ro]C[mafutrct [3d?\]\: i guess there was worse yose if w t3, but cannot clearly see how
+mafutrct [3d?\]\: i would have t3 for sure
+JustHrew [1d\]\: Same
+JustHrew [1d\]\: Maybe that's why we're not 7d?
+wolokom [5k\]\: i like w
+Petrosian [5k\]\: W is probably 8-9d
+AlphaG0 [-\]\:  c(~ô,ô~)ɔ
+GoBaron1 [-\]\: is this a ko?
+JustHrew [1d\]\: Doesn't seem like it
+rainmaker [1d\]\: looks just alive
+wolokom [5k\]\: what
+JustHrew [1d\]\: Fully alive
+]
+;B[kd];W[ke];B[ld]C[Zayd [-\]\: alive y
+Welvang [7d\]\: x) maybe not
+comfyditch [1k\]\: i am not sure t3 guaranteed 2 eyes. remeber, there is alresady ko vs n6
+wolokom [5k\]\: d18? 
+JustHrew [1d\]\: Maybe, but even then there's no reason to not play it
+JustHrew [1d\]\: Since it's works as huge yose too
+JustHrew [1d\]\: it*
+wolokom [5k\]\: or is this wrong direction?
+GoBaron1 [-\]\: R9 not ko?
+comfyditch [1k\]\: if u have 2 grups relying on ko for life, u lose 1
+JustHrew [1d\]\: r9 s8 
+JustHrew [1d\]\: Er, no comfyditch
+JustHrew [1d\]\: I meant take t3 first then take gote life
+]
+;W[db]C[AlphaG0 [-\]\: b's still in this
+Petrosian [5k\]\: how on earth is J15 going to live?
+AlphaG0 [-\]\: how's it going to die?
+Petrosian [5k\]\: trapped
+JustHrew [1d\]\: Seems hard to attack
+JustHrew [1d\]\: Looks to have good shape
+]
+;B[jf]C[Petrosian [5k\]\: bha
+JustHrew [1d\]\: Here we go
+Petrosian [5k\]\: now 0 eyes
+Petrosian [5k\]\: blind
+JustHrew [1d\]\: I'd jump to e11
+Petrosian [5k\]\: I guess W plays around E11?
+wolokom [5k\]\: k 13?
+Petrosian [5k\]\: Or maybe G9?
+McMaster [-\]\: W still has some aji
+Petrosian [5k\]\: lotsa aji
+JustHrew [1d\]\: I think white can fare fine if the group is treated lightly
+JustHrew [1d\]\: Even if black cuts of at k15, white can still play something like n12 later
+Petrosian [5k\]\: true
+JustHrew [1d\]\: cuts off*
+Petrosian [5k\]\: but also M10 is not yet alive
+]
+;W[jg];B[kf];W[kg]C[Petrosian [5k\]\: connect to M10?
+];B[lf]C[wolokom [5k\]\: o 12  
+Petrosian [5k\]\: i was thinking M12, but nto sure if it works, I think it does
+Petrosian [5k\]\: bc L11 can be cut
+mafutrct [3d?\]\: yes cut is important
+JustHrew [1d\]\: Doesn't seem like the cut will work due to g11
+Petrosian [5k\]\: g11 is why it works
+JustHrew [1d\]\: Oh, you meant for white
+JustHrew [1d\]\: Then yes
+Petrosian [5k\]\: yes
+wolokom [5k\]\: o 12 the only move to reduce this moyo
+wolokom [5k\]\: i think
+Pulcik [-\]\: time left
+Petrosian [5k\]\: perhaps d18 was greedy/too early
+Pulcik [-\]\: _
+Petrosian [5k\]\: they have like 20 minutes
+Pulcik [-\]\: ?
+GoBaron1 [-\]\: B 32, W 26 mins
+wolokom [5k\]\: d 12  and catch l11
+Petrosian [5k\]\: d12?
+Petrosian [5k\]\: deep reading.
+relearning [13k\]\: j14?
+relearning [13k\]\: sorry
+]
+;W[mh];B[kk];W[lk];B[if];W[hf]C[wolokom [5k\]\: how much does b have?
+];B[hh]C[SIscurge [4d?\]\: As much as he had when he was a student
+GoBaron1 [-\]\: much what?
+wolokom [5k\]\: points
+relearning [13k\]\: m13 and connect to m9 
+wolokom [5k\]\: ust now
+]
+;W[ji]C[wolokom [5k\]\: clever
+relearning [13k\]\: m13 n11
+];B[ii]C[Bouillon [3d\]\: w about 15 pts ahead in cash
+wolokom [5k\]\: l 10?
+Bouillon [3d\]\: b has to kill something or to make a large territory appear around h8 to win
+]
+;W[gh]C[wolokom [5k\]\: oh
+];B[hg]C[GoBaron1 [-\]\: \\o/ Písa, Písa! \\o/
+wolokom [5k\]\: g 13 i think
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:      
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+relearning [13k\]\: awesome move black
+Ivan1236 [3k?\]\:  
+]
+;W[hi]C[Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+]
+;B[ih]C[Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+]
+;W[ij]C[Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+]
+;B[jh]C[Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+]
+;W[jj]C[Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:   
+Ivan1236 [3k?\]\:  
+]
+;B[gg];W[fg];B[kh];W[kj];B[mi];W[li]C[Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+]
+;B[lg]C[Pulcik [-\]\:  
+GoBaron1 [-\]\: ??
+];W[ff]C[wolokom [5k\]\: nett
+];B[hk]
+C[Pulcik [-\]\: time?
+];W[hj]C[wolokom [5k\]\: oh
+];B[gk]C[wolokom [5k\]\: arround d11?
+GoBaron1 [-\]\: B 30 W 17 mins
+Softlips [5k\]\: good ko for w at h17 ?
+]
+;W[ik];B[hl]C[patcher [1d\]\: no ko
+Softlips [5k\]\: how ? h17 h18 g18 ?
+patcher [1d\]\: g17 atari
+patcher [1d\]\: on both stones
+Softlips [5k\]\: oh yea
+JustHrew [1d\]\: What the heck
+JustHrew [1d\]\: Such spam
+Ball [7k\]\: children are allowed to speak as well \:-)
+wolokom [5k\]\: d 10
+]
+;W[gc];B[gb];W[di];B[cm];W[nb]C[wolokom [5k\]\: ah
+GoBaron1 [-\]\: yose time?
+]
+;B[mb];W[nc];B[mc];W[oc];B[eb];W[cc]C[Ball [7k\]\: looks about even to me
+];B[qk]
+;W[rl]C[BattleCrui [3k\]\: br7?
+];B[er];W[cq];B[ni]C[wolokom [5k\]\: i know that c3 or c17 but not why
+]
+;W[lh];B[ng];W[jq]C[Ball [7k\]\: r7 sacrifices a stone, r8 is better for black
+wolokom [5k\]\: so big
+Bouillon [3d\]\: w still 15-20 pts ahead imo
+]
+;B[bm];W[bn];B[an];W[ao];B[am];W[bp];B[dj]C[wolokom [5k\]\: c 11 ? or is that bad?
+]
+;W[ej];B[ci]C[wolokom [5k\]\: oh je
+];W[ch];B[ei];W[dh]C[Pulcik [-\]\: LUKAN MEGA PRASOR
+wolokom [5k\]\: s führt?
+GoBaron1 [-\]\: W around 55, B 52?
+Pulcik [-\]\: BAN ME PLS
+Pulcik [-\]\: see se GUYZ
+Laman [4d\]\: Pulcik?
+Pulcik [-\]\: jj
+Pulcik [-\]\: jj
+Pulcik [-\]\: jj
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:   
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:  
+Pulcik [-\]\:    
+Pulcik [-\]\:  
+GoBaron1 [-\]\: W+R
+wolokom [5k\]\: thx b resignd?
+Laman [4d\]\: Lukan too strong
+Laman [4d\]\: thank you, GoBaron
+Pulcik [-\]\: Lukan the best, enjoy the party
+Meloe [-\]\: thx baro
+Meloe [-\]\: gobaron
+Pulcik [-\]\: Wishfully Saimon, Pulec, Omino etc.
+Nectaris [1d\]\: ?
+Nectaris [1d\]\: ?
+])

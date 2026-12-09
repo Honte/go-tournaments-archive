@@ -1,0 +1,309 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[(w) Kruml - Šimara (b), Go Baron qualification final]PW[Ondřej Kruml]PB[Jan Šimara]WR[6d]BR[6d]DT[2021-11-21]RO[7]PC[Prague]RE[W+Resign]
+;B[pe]
+;W[dp]
+;B[pp]
+;W[dd]
+;B[pc]C[CZBaron1 [-\]: this is the last game of Czech Go Baron 2021 qualification
+]
+;W[fc]C[CZBaron1 [-\]: Jan Šimara won the previous game
+]
+;B[np]
+;W[pf]C[CZBaron1 [-\]: the players had a 15 min rest and went for the final, no holds barred, battle
+]
+;B[of]
+;W[qe]
+;B[oe]
+;W[qd]
+;B[pg]
+;W[qf]
+;B[qc]
+;W[qg]C[CZBaron1 [-\]: before the final, Ondřej played black in all games (and won all)
+Comments1 [-\]: next B r10 ?
+]
+;B[ph]
+;W[qi]
+;B[jd]C[CZBaron1 [-\]: w: "we don't approach the corners a lot, hm?"
+]
+;W[cj]
+;B[fq]
+;W[dn]C[Comments1 [-\]: It's really werid with those AIs. They have a completely difference 'common sense'. Obviously Q12 was the normal human move. But I saw this situation (joseki) before and the AI suggested R10. 
+Comments1 [-\]: It was such a crazy suggestion - i.e. so far out of my range of common sense as a human being' that I remember.
+]
+;B[ip]C[sanyPro [16k\]: с6?
+Comments1 [-\]: no
+]
+;W[kq]C[Comments1 [-\]: But instead of j4, an AI would play e5. If W answers at d5, B d2 is good.
+Comments1 [-\]: But now B can play c3 
+]
+;B[jq]C[Comments1 [-\]: B p10 looks good too
+LuisSousa [1k\]: since w played d6, he doesnt mind c3, i think 
+Comments1 [-\]: I think it's the opposite
+LuisSousa [1k\]: i see
+Comments1 [-\]: well, not 100% the opposite. But a 3-3 invasion after after d6 means it is more difficult for White to block on the outside.
+]
+;W[ko]
+;B[jn]
+;W[jr]
+;B[ir]C[Comments1 [-\]: So it's case by case. But in general, d6 works better with c10 than c6 would.
+]
+;W[mo]C[Comments1 [-\]: l5 and n5 look lukewarm to me
+]
+;B[lm]C[LuisSousa [1k\]: this looks hard for w
+Comments1 [-\]: not really
+Comments1 [-\]: o5 p5 n7 is good enough for W. 
+Comments1 [-\]: He runs away and B is left with cutting points at l6 and k5 
+LuisSousa [1k\]: sure, it just looks heavy to me
+]
+;W[no]C[CZBaron1 [-\]: though mentally, i think b is in the better spot
+]
+;B[nm]C[Comments1 [-\]: p4 p3 p5 o3 q5 r4 r5 s4 look gooed to me
+]
+;W[op]
+;B[oq]
+;W[oo]
+;B[nq]C[Comments1 [-\]: Especially amateurs have a preference for attacking which i caused by a mental bias. When attacked you feel rushed, hunted, and anxious. So you start making irrational moves.
+Comments1 [-\]: In fact, most pros feel more comfortable being attacked than when attacking.
+CZBaron1 [-\]: an interesting insight
+Comments1 [-\]: But that is also because pros are good at 'sabaki'.
+LuisSousa [1k\]: intersting, did you notice this yourself or were you told  this by pros?
+Comments1 [-\]: https://senseis.xmp.net/?Sabaki
+]
+;W[om]C[Comments1 [-\]: I was told by pros in various Youtubes broadcast by the Nihon Kiin. I speak Japanese so I can hear it first hand. But I kind of knew that from my own experience as well. 
+]
+;B[ol]C[olicek [4d\]: Hi, the winner of this game will challenge Lukan in the final?
+Comments1 [-\]: q7 q5 next, I think
+CZBaron1 [-\]: correct
+Comments1 [-\]: Well, that gives Lukan the chance to win a trounament again...
+CZBaron1 [-\]: and eventually they will share the prize - two golden coins for the Go Baron, one for the defeated finalist
+olicek [4d\]: One ounce of gold as of today is 1650€. Not bad at all
+Comments1 [-\]: That's nice
+]
+;W[qp]C[CZBaron1 [-\]: oh yes. a generous prize from a generous sponsor
+olicek [4d\]: P4 nice too
+Comments1 [-\]: Yesterday we won the Dutch Team Championship and we got €60 to be divided among 3 members. Haha
+olicek [4d\]: Haha
+]
+;B[qq]
+;W[po]
+;B[pq]C[Comments1 [-\]: r3 looked very passive. 
+]
+;W[ql]C[wolokom [4k\]: i like both
+CZBaron1 [-\]: they are both likable guys
+]
+;B[pl]C[wolokom [4k\]: no w and b
+CZBaron1 [-\]: just joking :)
+]
+;W[pm]C[Comments1 [-\]: But they are likable guys
+Comments1 [-\]: q7 is weird - I think r7 obviously connects
+Comments1 [-\]: In addition, I think q8 should be at q7 - that threatens a ponnuki. But after the exchange of r8 for q8, B q7 next only threatens to capture a stone (but no with ponnuki shape (so less efficient).
+]
+;B[qk]C[Comments1 [-\]: Now it's difficult to connect for W.
+Comments1 [-\]: Maybe W is thinking of cutting at q9 
+Comments1 [-\]: I should say, maybe he WAS thinking about it...
+]
+;W[rk]C[CZBaron1 [-\]: there are photos from yesterday: https://photos.app.goo.gl/6eCNBYb6GrCLkqzr5
+Comments1 [-\]: hmmm, give me one reason for B not to cut at s8 r7 s10 
+Comments1 [-\]: Nice pix
+]
+;B[rl]
+;W[qm]C[Comments1 [-\]: Probably the game will be decide here already.
+Comments1 [-\]: B must play s10 but he is hesitating... Why?
+]
+;B[rj]
+;W[pk]C[Comments1 [-\]: s10 q9 r10 q10 s11 
+]
+;B[qh]C[Comments1 [-\]: W will atari at o8 during this sequence. But B must resist the temptation to save those 2 stones. Before that, he must first attack W's group in the topr right.
+Comments1 [-\]: hmmm. I didn;t think of that... This is soooo brute!
+Comments1 [-\]: r10 s11 and s4 s3 and invade at m17 
+]
+;W[ri]
+;B[rh]
+;W[qj]C[Comments1 [-\]: s11 made it gote for W
+Comments1 [-\]: Maybe B can secure the top with h17 
+CZBaron1 [-\]: time left: b 23, w 20 min
+]
+;B[hc]C[Comments1 [-\]: And if that is scary, maybe invade at b15 or attach at d7 and see what happens.
+Comments1 [-\]: h17 is a good choice, I think
+Comments1 [-\]: I wanna peep at o13 
+Comments1 [-\]: I also wanna exchange s4 s3 ASAP
+]
+;W[eq]
+;B[fp]C[Comments1 [-\]: Maybe W should still invade at m17 
+]
+;W[lr]C[Comments1 [-\]: Probably B will answer at l17 and then W l15 looks nice
+Comments1 [-\]: m2 looks weird in combi with e3 
+Comments1 [-\]: W m2 is saying: I am gonna peep at h3 - But that makes little sense after the e3 - f4 exchange
+]
+;B[bd]C[Comments1 [-\]: But W is aiming at the cut at l6 l7 k7 I think
+Comments1 [-\]: W MUST play s4 now
+]
+;W[cd]
+;B[be]
+;W[bc]
+;B[bb]
+;W[cc]C[Comments1 [-\]: Locally, W c16 etc are fine
+]
+;B[ch]
+;W[rp]
+;B[rq]C[Comments1 [-\]: W got his move
+Comments1 [-\]: p1 q1 exchange first
+]
+;W[kn]
+;B[km]
+;W[jm]
+;B[in]C[Comments1 [-\]: j6 k8 for sure
+]
+;W[jl]
+;B[lk]
+;W[hm]
+;B[en]
+;W[hn]
+;B[dm]
+;W[do]C[Tyranosaur [1k\]: Kill them all, Onre
+Tyranosaur [1k\]: White stones must ie
+]
+;B[fm]
+;W[ej]
+;B[fk]
+;W[kj]
+;B[mi]
+;W[im]
+;B[dk]
+;W[dj]C[Comments1 [-\]: c7 looks good for B next 
+Comments1 [-\]: But the exchange of d9 for d10 hurt c12 stones...
+Comments1 [-\]: So probably it is wise to defend at c14 or d14 
+Comments1 [-\]: I don;t understand why B played d9 
+]
+;B[cf]
+;W[eg]C[Comments1 [-\]: e13 looks great
+]
+;B[bg]C[Comments1 [-\]: Maybe c14 at d14 was better even though there is a peep at c15 c14 b13 after that
+]
+;W[ke]
+;B[kd]
+;W[me]
+;B[mc]C[Comments1 [-\]: I wanna split with l12 instead of n17 
+]
+;W[nh]C[Betka [1d?\]: what a fight
+]
+;B[ni]C[Comments1 [-\]: hmmm, there may be a problem with the cut at p13 
+]
+;W[oi]
+;B[oh]C[Comments1 [-\]: e.g. o17 n16 q16 p16 p17 or some weird combi like that
+]
+;W[ng]
+;B[og]C[Comments1 [-\]: m12 now?
+]
+;W[lh]C[Comments1 [-\]: hmmm, B will just push thorugh
+]
+;B[oj]C[VIXX [9d?\]: don't pros have a preference for attacking as well?
+SImasakrzz [2d?\]: go scuuurge
+CZBaron1 [-\]: both 10 min left
+]
+;W[kg]
+;B[ok]C[to1al [1k?\]: why not to take? does it live now?
+]
+;W[lj]
+;B[mk]C[kono [12k?\]: looks like last operation was a success for W
+]
+;W[gi]C[SImasakrzz [2d?\]: w behind imho 
+]
+;B[cm]
+;W[bn]C[squid [?\]: hi VIXX
+squid [?\]: hi domie
+]
+;B[fr]
+;W[er]
+;B[es]
+;W[ds]
+;B[fs]
+;W[cr]C[SImasakrzz [2d?\]: a17
+]
+;B[io]C[domie [2d?\]: J14
+]
+;W[sq]
+;B[sr]
+;W[sp]
+;B[rs]C[VIXX [9d?\]: j5?
+SImasakrzz [2d?\]: jjj lol
+VIXX [9d?\]: j5 is almost worse than passing
+VIXX [9d?\]: i don't get it at all
+SImasakrzz [2d?\]: pass, giving chance to w... 
+VIXX [9d?\]: the ko still remains at h2
+]
+;W[hr]C[VIXX [9d?\]: unfortunate, huge blunder
+VIXX [9d?\]: oh hi squid
+squid [?\]: thanks
+SImasakrzz [2d?\]: w many threads
+]
+;B[hq]
+;W[is]C[CZBaron1 [-\]: B 3 min,  W 6 min
+]
+;B[go]C[elsky: w could have G5 before J1 imo
+]
+;W[iq]C[VIXX [9d?\]: makes no difference right?
+VIXX [9d?\]: b makes an eye either way
+VIXX [9d?\]: thanks to j5, at least
+elsky: ok thanks
+VIXX [9d?\]: without j5, g5 first would definitely be better though yeah
+]
+;B[gq]C[SImasakrzz [2d?\]: at least 1 ounce of gold in da game
+VIXX [9d?\]: oh nvm, an eye still then too
+]
+;W[ek]
+;B[el]
+;W[gl]
+;B[fl]
+;W[ck]
+;B[dl]
+;W[hb]
+;B[ib]
+;W[gb]
+;B[if]
+;W[ih]
+;B[ac]
+;W[cb]C[SImasakrzz [2d?\]: b7
+]
+;B[bm]C[SImasakrzz [2d?\]: :/
+]
+;W[jb]
+;B[ic]
+;W[ia]
+;B[lb]
+;W[ld]
+;B[kb]
+;W[nd]
+;B[nc]
+;W[sh]
+;B[sg]
+;W[si]
+;B[rg]
+;W[bi]
+;B[dg]
+;W[eh]
+;B[kk]
+;W[df]C[shadonra [5d\]: !
+]
+;B[bh]
+;W[dh]
+;B[af]
+;W[ad]
+;B[ae]C[shadonra [5d\]: ??
+CZBaron1 [-\]: B resigned
+Betka [1d?\]: ah, black missed some trouble :(
+SIkachnak [?\]: Víš co máš udělat? :D
+Zleon [-\]: :DD
+Betka [1d?\]: Gratuluju, Ondro :)
+Zachmura [1d?\]: Gj scurge
+CZBaron1 [-\]: thanks for watching
+to1al [1k?\]: díky za přenos!
+CZBaron1 [-\]: see you in 3 weeks - final Lukan - Ondra
+tgtghu: wtf?
+SIeracle [?\]: Woohoo!
+SImasakrzz [2d?\]: lucky :D
+SImasakrzz [2d?\]: gg, congrats !!!
+SImasakrzz [2d?\]: diky za prenosy, bylo to vazne napinave sledovat.
+SImasakrzz [2d?\]: uncicka jede do brna
+])

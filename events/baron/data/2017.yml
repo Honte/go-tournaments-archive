@@ -1,0 +1,52 @@
+website:
+  - https://goweb.cz/2017/12/go-baron-finale-2017-podpera-vs-simara/
+  - https://goweb.cz/2017/11/go-baron-kvalifikace-2017/
+top:
+  - Lukas Podpera
+  - Jan Simara
+  - Radek Nechanicky
+name: 6th Go Baron
+stages:
+  - type: tournament
+    file: baron2017.txt
+    dir: 2017/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-2 1:B+1.5 round:6 sgf:2017/baron/6-JanSimara-RadekNechanicky.sgf
+      - 1-2 1:B+R round:3 sgf:2017/baron/3-JanSimara-RadekNechanicky.sgf
+      - 1-3 1:B+R round:5 sgf:2017/baron/5-JanSimara-PetrKouba.sgf
+      - 1-4 1:B+R round:4 sgf:2017/baron/4-JanSimara-VladimirDanek.sgf
+      - 2-4 2:B+4.5 round:5 sgf:2017/baron/5-RadekNechanicky-VladimirDanek.sgf
+      - 2-6 2:B+R round:4 sgf:2017/baron/4-RadekNechanicky-OndrejSilt.sgf
+      - 3-4 4:W+R round:2 sgf:2017/baron/2-PetrKouba-VladimirDanek.sgf
+      - 3-5 3:B+20.5 round:4 sgf:2017/baron/4-PetrKouba-PetrCipra.sgf
+      - 5-9 5:B+R round:3 sgf:2017/baron/3-PetrCipra-TadeasBerkman.sgf
+      - 6-2 2:W+R round:2 sgf:2017/baron/2-OndrejSilt-RadekNechanicky.sgf
+      - 6-8 6:B+R round:3 sgf:2017/baron/3-OndrejSilt-MartinKuzela.sgf
+      - 7-3 3:W+14.5 round:3 sgf:2017/baron/3-OndrejKachyna-PetrKouba.sgf
+      - 7-10 7:B+R round:2 sgf:2017/baron/2-OndrejKachyna-TomasKoranda.sgf
+      - 11-2 2:W+R round:1 sgf:2017/baron/1-PetrNechanicky-RadekNechanicky.sgf
+      - 11-9 9:W+36.5 round:2 sgf:2017/baron/2-PetrNechanicky-TadeasBerkman.sgf
+      - 12-4 4:W+R round:1 sgf:2017/baron/1-MichalTimko-VladimirDanek.sgf
+  - type: tournament
+    name: Final
+    file: baron2017final.txt
+    dir: 2017/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+R round:2 sgf:2017/final/2-LukasPodpera-JanSimara.sgf
+      - 2-1 1:W+R round:1 sgf:2017/final/1-JanSimara-LukasPodpera.sgf
+      - 2-1 1:W+R round:3 sgf:2017/final/3-JanSimara-LukasPodpera.sgf

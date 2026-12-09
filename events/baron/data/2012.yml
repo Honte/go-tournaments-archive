@@ -1,0 +1,56 @@
+website:
+  - http://so-imba.com/egoban/posts/praha-7-9-12-finalovy-zapas-o-titul-go-baron.html
+  - http://so-imba.com/egoban/posts/praha-23-25-11-go-baron-3.html
+top:
+  - Ondrej Silt
+  - Jan Hora
+  - Vladimir Danek
+name: 1st Go Baron
+stages:
+  - type: tournament
+    file: baron2012.txt
+    dir: 2012/baron
+    placeOffset: 0
+    promoted: 2
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-4 1:B+R round:4 sgf:2012/baron/4-OndrejSilt-JanSimara.sgf
+      - 1-7 1:B+R round:3 sgf:2012/baron/3-OndrejSilt-JanProkop.sgf
+      - 2-5 2:B+3.5 round:5 sgf:2012/baron/5-JanHora-MartinJurek.sgf
+      - 2-8 2:B+3.5 round:4 sgf:2012/baron/4-JanHora-OndrejKruml.sgf
+      - 3-2 2:W+R round:6 sgf:2012/baron/6-VladimirDanek-JanHora.sgf
+      - 3-4 3:B+2.5 round:5 sgf:2012/baron/5-VladimirDanek-JanSimara.sgf
+      - 3-9 3:B+3.5 round:3 sgf:2012/baron/3-VladimirDanek-RadekNechanicky.sgf
+      - 4-2 4:B+R round:3 sgf:2012/baron/3-JanSimara-JanHora.sgf
+      - 4-3 4:B+R round:2 sgf:2012/baron/2-JanSimara-VladimirDanek.sgf
+      - 5-7 5:B+1.5 round:4 sgf:2012/baron/4-MartinJurek-JanProkop.sgf
+      - 5-9 5:B+1.5 round:1 sgf:2012/baron/1-MartinJurek-RadekNechanicky.sgf
+      - 6-3 3:W+1.5 round:4 sgf:2012/baron/4-LukasPodpera-VladimirDanek.sgf
+      - 6-10 6:B+R round:3 sgf:2012/baron/3-LukasPodpera-PetrWinkelhoefer.sgf
+      - 6-13 6:B+T round:1 sgf:2012/baron/1-LukasPodpera-RichardKnecht.sgf
+      - 7-6 7:B+3.5 round:2 sgf:2012/baron/2-JanProkop-LukasPodpera.sgf
+      - 10-8 8:W+R round:1 sgf:2012/baron/1-PetrWinkelhoefer-OndrejKruml.sgf
+      - 11-3 3:W+R round:1 sgf:2012/baron/1-TomasKoranda-VladimirDanek.sgf
+      - 12-13 12:B+R round:2 sgf:2012/baron/2-KarelDach-RichardKnecht.sgf
+      - 15-9 9:W+6.5 round:2 sgf:2012/baron/2-ZbynekDach-RadekNechanicky.sgf
+  - type: tournament
+    name: Final
+    file: baron2012final.txt
+    dir: 2012/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+1.5 round:3 sgf:2012/final/3-OndrejSilt-JanHora.sgf
+      - 1-2 1:B+R round:1 sgf:2012/final/1-OndrejSilt-JanHora.sgf
+      - 2-1 1:W+R round:4 sgf:2012/final/4-JanHora-OndrejSilt.sgf
+      - 2-1 2:B+3.5 round:2 sgf:2012/final/2-JanHora-OndrejSilt.sgf

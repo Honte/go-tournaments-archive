@@ -1,0 +1,81 @@
+website:
+  - https://goweb.cz/2023/12/finale-go-barona-2023/
+  - https://goweb.cz/2023/11/go-baron-2023-vyzyvatelsky-turnaj/
+  - https://goweb.cz/2023/11/b-baron-predkolo-turnaje-o-tri-unce-zlata2023/
+top:
+  - Lukas Podpera
+  - Jan Simara
+  - Jan Hora
+name: 12th Go Baron
+stages:
+  - type: tournament
+    file: baron2023q.txt
+    dir: 2023/q
+    name: B-Baron
+    notes: Excluded from overall stats.
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    excluded: true
+    collapsed: true
+    games:
+      - 1-2 1:B+1.5 round:4 sgf:2023/q/4-DanielKonopac-OndrejKachyna.sgf ogs:https://online-go.com/review/1170410
+      - 1-2 1:B+9.5 round:6 sgf:2023/q/6-DanielKonopac-OndrejKachyna.sgf ogs:https://online-go.com/review/1170928
+      - 1-4 1:B+R round:1 sgf:2023/q/1-DanielKonopac-VitBrunner.sgf ogs:https://online-go.com/review/1169815
+      - 2-1 2:B+R round:2 sgf:2023/q/2-OndrejKachyna-DanielKonopac.sgf ogs:https://online-go.com/review/1170174
+      - 2-7 2:B+7.5 round:1 sgf:2023/q/1-OndrejKachyna-IvanKostka.sgf ogs:https://online-go.com/review/1169810
+      - 3-2 2:W+R round:3 sgf:2023/q/3-ZbynekDach-OndrejKachyna.sgf ogs:https://online-go.com/review/1170275
+      - 3-2 2:W+R round:5 sgf:2023/q/5-ZbynekDach-OndrejKachyna.sgf ogs:https://online-go.com/review/1170821
+      - 3-4 3:B+R round:4 sgf:2023/q/4-ZbynekDach-VitBrunner.sgf ogs:https://online-go.com/review/1170404
+      - 3-5 3:B+1.5 round:2 sgf:2023/q/2-ZbynekDach-PetrCipra.sgf ogs:https://online-go.com/review/1170170
+      - 3-8 3:B+R round:1 sgf:2023/q/1-ZbynekDach-JanKomin.sgf ogs:https://online-go.com/review/1169808
+      - 5-4 4:W+14.5 round:3 sgf:2023/q/3-PetrCipra-VitBrunner.sgf ogs:https://online-go.com/review/1170278
+      - 5-6 5:B+3.5 round:1 sgf:2023/q/1-PetrCipra-PetrKouba.sgf ogs:https://online-go.com/review/1169811
+      - 6-1 1:W+R round:3 sgf:2023/q/3-PetrKouba-DanielKonopac.sgf ogs:https://online-go.com/review/1170283
+      - 6-8 6:B+9.5 round:2 sgf:2023/q/2-PetrKouba-JanKomin.sgf ogs:https://online-go.com/review/1170169
+      - 7-4 4:W+13.5 round:2 sgf:2023/q/2-IvanKostka-VitBrunner.sgf ogs:https://online-go.com/review/1170171
+  - type: tournament
+    file: baron2023.txt
+    dir: 2023/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-2 1:B+R round:6 sgf:2023/baron/6-JanSimara-JanHora.sgf ogs:https://online-go.com/review/1178130
+      - 1-3 1:B+1.5 round:3 sgf:2023/baron/3-JanSimara-JanProkop.sgf ogs:https://online-go.com/review/1177558
+      - 2-1 2:B+R round:4 sgf:2023/baron/4-JanHora-JanSimara.sgf ogs:https://online-go.com/review/1177668
+      - 2-3 3:W+R round:2 sgf:2023/baron/2-JanHora-JanProkop.sgf ogs:https://online-go.com/review/1177454
+      - 2-5 2:B+1.5 round:3 sgf:2023/baron/3-JanHora-ZbynekDach.sgf ogs:https://online-go.com/review/1177557
+      - 2-6 2:B+R round:1 sgf:2023/baron/1-JanHora-DanielKonopac.sgf ogs:https://online-go.com/review/1177082
+      - 3-1 1:W+R round:5 sgf:2023/baron/5-JanProkop-JanSimara.sgf ogs:https://online-go.com/review/1178011
+      - 3-4 3:B+R round:4 sgf:2023/baron/4-JanProkop-PetrCipra.sgf ogs:https://online-go.com/review/1177667
+      - 4-1 1:W+26.5 round:2 sgf:2023/baron/2-PetrCipra-JanSimara.sgf ogs:https://online-go.com/review/1177455
+      - 4-5 4:B+T round:1 sgf:2023/baron/1-PetrCipra-ZbynekDach.sgf ogs:https://online-go.com/review/1177081
+      - 6-4 4:W+26.5 round:3 sgf:2023/baron/3-DanielKonopac-PetrCipra.sgf ogs:https://online-go.com/review/1177560
+  - type: tournament
+    name: Final
+    file: baron2023final.txt
+    dir: 2023/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 2:W+0.5 round:1 sgf:2023/final/1-LukasPodpera-JanSimara.sgf ogs:https://online-go.com/review/1184420
+      - 1-2 2:W+4.5 round:3 sgf:2023/final/3-LukasPodpera-JanSimara.sgf ogs:https://online-go.com/review/1184964
+      - 2-1 1:W+? round:5 sgf:2023/final/5-JanSimara-LukasPodpera.sgf ogs:https://online-go.com/review/1185547
+      - 2-1 1:W+R round:2 sgf:2023/final/2-JanSimara-LukasPodpera.sgf ogs:https://online-go.com/review/1184839
+      - 2-1 1:W+R round:4 sgf:2023/final/4-JanSimara-LukasPodpera.sgf ogs:https://online-go.com/review/1185416

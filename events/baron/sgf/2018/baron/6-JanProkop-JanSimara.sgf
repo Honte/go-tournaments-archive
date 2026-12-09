@@ -1,0 +1,302 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+PW[Jan Šimara]PB[Jan Prokop]WR[6d]BR[6d]DT[2018-11-25]EV[Go Baron kvalifikace]RO[6]PC[Praha]RE[W+Resign]
+;B[pd]
+;W[dp]
+;B[qp]
+;W[dd]
+;B[fq]
+;W[cn]
+;B[np]
+;W[qj]
+;B[ql]
+;W[qf]
+;B[qh]
+;W[of]
+;B[nc]
+;W[rd]
+;B[pi]
+;W[qc]
+;B[kc]
+;W[pj]
+;B[ni]
+;W[oj]
+;B[oi]
+;W[pl]
+;B[qm]
+;W[mk]
+;B[li]
+;W[kk]
+;B[ji]
+;W[ik]C[CZBaron1 [-\]: in fact not last, just penultimate round
+]
+;B[hi]
+;W[jp]
+;B[dq]
+;W[cq]C[ngarry [-\]: today )
+]
+;B[cr]
+;W[eq]
+;B[dr]
+;W[ep]
+;B[er]
+;W[bq]
+;B[fp]
+;W[gr]
+;B[hq]
+;W[hr]
+;B[iq]
+;W[fr]
+;B[ir]
+;W[br]
+;B[jn]
+;W[gk]
+;B[cf]
+;W[fc]
+;B[fi]C[CZBaron1 [-\]: winner of this game plays against Jan Hora this evening
+CZBaron1 [-\]: and the overall winner becomes the challenger for the Go Baron title
+]
+;W[ek]
+;B[cc]
+;W[cd]
+;B[bd]
+;W[dc]
+;B[bb]
+;W[cb]
+;B[bc]
+;W[ic]
+;B[pc]
+;W[mp]
+;B[no]
+;W[nq]
+;B[oq]
+;W[or]
+;B[pq]
+;W[mo]
+;B[mn]
+;W[ln]
+;B[lm]C[decros [1d\]: ahoj, ty tam, půlčo? :)
+CZBaron1 [-\]: zde Laman
+]
+;W[mr]
+;B[jl]
+;W[mm]
+;B[nn]
+;W[km]
+;B[lo]
+;W[ll]
+;B[lp]
+;W[mq]
+;B[kn]
+;W[kq]
+;B[lm]
+;W[io]
+;B[gq]
+;W[cs]
+;B[hn]
+;W[in]
+;B[im]
+;W[hm]
+;B[lq]
+;W[lr]
+;B[kr]
+;W[ln]
+;B[cp]C[CZBaron1 [-\]: w in deep thought
+CZBaron1 [-\]: any high level opinion on the position?
+yisetol: white has to resolve the ko, no choice ..
+]
+;W[en]C[MrFofi [3d\]: thats bad after b what?h5
+]
+;B[lm]
+;W[ho]
+;B[gn]
+;W[ln]
+;B[eo]
+;W[do]
+;B[lm]
+;W[go]
+;B[fo]
+;W[fn]
+;B[gm]C[CZBaron1 [-\]: b 30 min, w 16 min
+]
+;W[ln]
+;B[dn]
+;W[dm]
+;B[lm]
+;W[hl]
+;B[jo]
+;W[ip]
+;B[ls]
+;W[ns]
+;B[ks]
+;W[ms]
+;B[ps]
+;W[pr]
+;B[qr]
+;W[ln]C[blackhawk [?\]: ko for game
+]
+;B[jq]
+;W[kp]
+;B[lm]C[blackhawk [?\]: w got j1 threat
+TytanPracy [?\]: K2
+MrFofi [3d\]: c5 w
+eth [-\]: w can k2 and j1 with price of allowing B to live
+blackhawk [?\]: c5 r1?!
+MrFofi [3d\]: b 4 treats with c5
+eth [-\]: but B has also p1 
+eth [-\]: ah no
+]
+;W[jr]
+;B[js]
+;W[ln]
+;B[co]
+;W[dn]
+;B[lm]C[blackhawk [?\]: there is no other way for w to survive c5 threat is one thrwat too much
+]
+;W[is]C[McCormick [1k\]: this is the most peaceful resolution possible
+TytanPracy [?\]: J1 -_-
+blackhawk [?\]: only resolution for w
+Concinnity [1k\]: trade now?
+blackhawk [?\]: rest would be gambling
+eth [-\]: nonpeacefull would end the game
+]
+;B[hs]
+;W[ln]C[Concinnity [1k\]: f1
+]
+;B[fs]
+;W[ko]
+;B[qd]C[Concinnity [1k\]: And black gets sente
+TytanPracy [?\]: Joseki :p
+blackhawk [?\]: it isnt bad for w. b got sente thouh
+]
+;W[rb]
+;B[qb]
+;W[rc]
+;B[rf]C[Concinnity [1k\]: w needs to find points somewhere. Not many options except for the left side
+]
+;W[rg]C[blackhawk [?\]: it is a really close game
+]
+;B[pf]
+;W[qg]
+;B[qe]
+;W[re]
+;B[pg]C[McCormick [1k\]: yose
+]
+;W[kb]
+;B[lb]
+;W[jc]
+;B[kd]
+;W[cg]C[McCormick [1k\]: go baron means go champion of czechoslovakia?
+McCormick [1k\]: i spelled that right?
+CZBaron1 [-\]: yes, but we are Czech republic now. since 1993
+Concinnity [1k\]: That country doesn't exist anymore
+]
+;B[ci]C[McCormick [1k\]: so just czech
+McCormick [1k\]: much easier
+Concinnity [1k\]: Who is the current champion?
+CZBaron1 [-\]: and regarding the champion part, that's debatable. Baron is probably the hardest and definitely the best awarded Czech tournament
+CZBaron1 [-\]: but a Czech championship is a separate event
+Concinnity [1k\]: c13 is a bit mysterious. Was c10 not big enough for white?
+McCormick [1k\]: which tournament do players prefer to win?
+CZBaron1 [-\]: Lukáš Podpěra is holding both titles
+McCormick [1k\]: the iyama yuta of czech
+CZBaron1 [-\]: McCormick: i don't know. probably Baron because of the prizemoney
+]
+;W[df]C[eth [-\]: w propably wanted to finish with corner in sente and enclose whole area
+McCormick [1k\]: is lukas playing in this one?
+]
+;B[bf]
+;W[bg]C[CZBaron1 [-\]: Lukáš is waiting in the final. like the final boss for these guys
+Concinnity [1k\]: w: 68 + komi, b: 68
+McCormick [1k\]: ok, thanks
+McCormick [1k\]: much like iyama yuta
+McCormick [1k\]: m14 area might be too much for w to overcome
+SIscurge [4d\]: three Jans remaining :D
+McCormick [1k\]: w probably aiming for e11/d11 cut
+CZBaron1 [-\]: b 16 min, w 3 min
+Concinnity [1k\]: j15 and b8 are probably enoughf or w win
+Concinnity [1k\]: Should be fine
+decros [1d\]: ah, lol, it's an allJan tournament now :D
+Concinnity [1k\]: It's the czech Janpionship!
+decros [1d\]: :D :D
+]
+;B[dg]
+;W[dh]
+;B[eg]
+;W[ch]
+;B[dj]C[SuperAwe [3k\]: It seems like b is ahead?
+Concinnity [1k\]: I disagree.
+]
+;W[eh]C[blackhawk [?\]: also disagree
+CZBaron1 [-\]: more like w ahead
+McCormick [1k\]: black is falling apart here
+Concinnity [1k\]: I think w could afford to lose c12 stones even, maybe not after e12 though
+McCormick [1k\]: d13 overplay?
+]
+;B[fg]C[SIscurge [4d\]: perhaps game winning overplay
+CZBaron1 [-\]: when it gets serious you have to overplay
+Concinnity [1k\]: Black needed to try something
+Concinnity [1k\]: And now there's time pressure, so who knows!
+rats [1d?\]: looks good for b to me
+CZBaron1 [-\]: w at 2 min
+SuperAwe [3k\]: This game is coming down  to the wire!
+]
+;W[de]
+;B[be]C[SIscurge [4d\]: pity black didnt manage to exchange g16 earlier, but maybe it works anyway
+]
+;W[fh]
+;B[gh]
+;W[gg]
+;B[gf]C[eth [-\]: B seems fine
+Bouton [6d\]: no
+SuperAwe [3k\]: I think b is dead
+]
+;W[hg]
+;B[ff]
+;W[hf]C[wolokom [5k\]: but much smaller
+Concinnity [1k\]: Best black can get now is force to capture and get points down around b9
+Concinnity [1k\]: But it won't be enough
+McCormick [1k\]: i think b needed l14 area to be points
+SuperAwe [3k\]: G16?
+blackhawk [?\]: it is a 4 to 4 capturing race and b starts
+wolokom [5k\]: Sima looks great
+SuperAwe [3k\]: I thought b has 3 liberties?
+eth [-\]: g15 
+Concinnity [1k\]: g16 is interesting
+blackhawk [?\]: b can increase to 4 with g15
+]
+;B[ge]
+;W[gd]
+;B[he]
+;W[ie]C[eth [-\]: h16 j16 h17 h18 g18 g17 j18 h19 
+]
+;B[id]C[wolokom [5k\]: j 13
+McCormick [1k\]: j14
+]
+;W[je]C[gogoplayer [1k\]: J16 hurts
+Jazzman [1d\]: h17 g18 will be hard to handle
+go1d [3d\]: j14 j14 j14 j14 j14 j14 j14 j14 j14 j14 j14 
+]
+;B[hd]
+;W[jd]C[go1d [3d\]: oh wait no it didn't work
+CZBaron1 [-\]: go1d: interesting sequence nevertheless
+wolokom [5k\]: b dead
+go1d [3d\]: yeah b is absolutely dead rip
+]
+;B[gc]
+;W[gb]
+;B[fd]
+;W[hc]C[McCormick [1k\]: i was rooting or edge squeeze
+wolokom [5k\]: sima is ampion
+wolokom [5k\]: jampion
+Concinnity [1k\]: Time for a big ko to decide the game
+eth [-\]: not many for B
+eth [-\]: threats
+McCormick [1k\]: m5 and t13 w can ignore if necessary
+hiphop [-\]: But anyway the easiest for W was to play e11 e10 f10 g11 c10 
+]
+;B[ei]
+;W[ef]C[CZBaron1 [-\]: black resigned, white wins
+CZBaron1 [-\]: thank you for watching. see you in some 90 mins or 2h for the real final final
+CZBaron1 [-\]: Šimara-Hora
+])

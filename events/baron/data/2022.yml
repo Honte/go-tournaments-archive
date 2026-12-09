@@ -1,0 +1,81 @@
+website:
+  - https://goweb.cz/2023/01/finale-go-barona/
+  - https://goweb.cz/2022/11/go-baron-2022/
+  - https://goweb.cz/2022/11/1-rocnik-b-barona/
+top:
+  - Lukas Podpera
+  - Ondrej Kruml
+  - Zbynek Dach
+name: 11th Go Baron
+stages:
+  - type: tournament
+    file: baron2022q.txt
+    dir: 2022/q
+    name: B-Baron
+    notes: Excluded from overall stats.
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    excluded: true
+    collapsed: true
+    games:
+      - 1-2 1:B+R round:3 sgf:2022/q/3-OndrejFidrmuc-ZbynekDach.sgf
+      - 1-4 1:B+R round:2 sgf:2022/q/2-OndrejFidrmuc-PetrKouba.sgf
+      - 2-1 1:W+4.5 round:5 sgf:2022/q/5-ZbynekDach-OndrejFidrmuc.sgf
+      - 2-7 2:B+R round:1 sgf:2022/q/1-ZbynekDach-OndrejKachyna.sgf
+      - 3-1 1:W+15.5 round:4 sgf:2022/q/4-PetrCipra-OndrejFidrmuc.sgf
+      - 3-2 2:W+R round:2 sgf:2022/q/2-PetrCipra-ZbynekDach.sgf
+      - 3-5 3:B+R round:3 sgf:2022/q/3-PetrCipra-JakubMirka.sgf
+      - 3-6 3:B+T round:1 sgf:2022/q/1-PetrCipra-RichardKnecht.sgf
+      - 4-2 2:W+R round:4 sgf:2022/q/4-PetrKouba-ZbynekDach.sgf
+      - 4-6 4:B+R round:3 sgf:2022/q/3-PetrKouba-RichardKnecht.sgf
+      - 4-8 4:B+R round:1 sgf:2022/q/1-PetrKouba-PetrValasek.sgf
+      - 5-1 1:W+2.5 round:1 sgf:2022/q/1-JakubMirka-OndrejFidrmuc.sgf
+      - 7-6 6:W+R round:2 sgf:2022/q/2-OndrejKachyna-RichardKnecht.sgf
+  - type: tournament
+    file: baron2022.txt
+    dir: 2022/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 2-1 1:W+? round:5 sgf:2022/baron/5-ZbynekDach-OndrejKruml.sgf
+      - 2-3 3:W+R round:1 sgf:2022/baron/1-ZbynekDach-JanSimara.sgf
+      - 2-4 2:B+3.5 round:4 sgf:2022/baron/4-ZbynekDach-JanProkop.sgf
+      - 2-5 2:B+R round:3 sgf:2022/baron/3-ZbynekDach-MartinJurek.sgf
+      - 3-1 1:W+6.5 round:4 sgf:2022/baron/4-JanSimara-OndrejKruml.sgf
+      - 3-1 1:W+R round:2 sgf:2022/baron/2-JanSimara-OndrejKruml.sgf
+      - 4-1 1:W+R round:3 sgf:2022/baron/3-JanProkop-OndrejKruml.sgf
+      - 4-5 4:B+R round:2 sgf:2022/baron/2-JanProkop-MartinJurek.sgf
+      - 5-8 5:B+? round:1 sgf:2022/baron/1-MartinJurek-OndrejFidrmuc.sgf
+      - 6-3 3:W+R round:3 sgf:2022/baron/3-PetrCipra-JanSimara.sgf
+      - 6-4 4:W+R round:1 sgf:2022/baron/1-PetrCipra-JanProkop.sgf
+      - 7-1 1:W+R round:1 sgf:2022/baron/1-IvanKostka-OndrejKruml.sgf
+      - 7-2 2:W+6.5 round:2 sgf:2022/baron/2-IvanKostka-ZbynekDach.sgf
+  - type: tournament
+    name: Final
+    file: baron2022final.txt
+    dir: 2022/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+R round:4 sgf:2022/final/4-LukasPodpera-OndrejKruml.sgf
+      - 1-2 1:B+R round:5 sgf:2022/final/5-LukasPodpera-OndrejKruml.sgf
+      - 1-2 2:W+0.5 round:2 sgf:2022/final/2-LukasPodpera-OndrejKruml.sgf
+      - 2-1 1:W+R round:3 sgf:2022/final/3-OndrejKruml-LukasPodpera.sgf
+      - 2-1 2:B+13.5 round:1 sgf:2022/final/1-OndrejKruml-LukasPodpera.sgf

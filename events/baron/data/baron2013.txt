@@ -1,0 +1,23 @@
+; TC[T131122A]
+; CL[A]
+; EV[Go Baron Qualification]
+; PC[CZ, Praha]
+; DT[2013-11-22,2013-11-24]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Podpera Lukas                  5d CZ  APWS   10+/w    4+/w    6+/b    3+/w    4+/w    2-/w    2+/b     6     1 |13201914
+   2 Simara Jan                     6d CZ  KVaS   11+/b    6-/w    8+/w    6+/b    3+/w    1+/b    1-/w     5     2 |10749860
+   3 Hora Jan                       6d CZ  APra   12+/b    5+/b      0+    1-/b    2-/b      0=      0=     3     3 |10401083
+   4 Kruml Ondrej                   5d CZ  Brno    9+/w    1-/b    7+/b    5+/b    1-/b      0=      0=     3     3 |10886524
+   5 Danek Vladimir                 5d CZ  APra    8+/w    3-/w    9+/b    4-/w      0=      0=      0=     2     5 |10213016
+   6 Jurek Martin                   4d CZ  BMik    7+/b    2+/b    1-/w    2-/w      0=      0=      0=     2     5 |10213753
+   7 Prokop Jan                     5d CZ  SRic    6-/w   11+/w    4-/w      0=      0=      0=      0=     1     7 |10433654
+   8 Nechanicky Radek               5d CZ  SNym    5-/b   12+/w    2-/b      0=      0=      0=      0=     1     7 |10250196
+   9 Koranda Tomas                  4d CZ  Plze    4-/b   10+/b    5-/w      0=      0=      0=      0=     1     7 |10233498
+  10 Dach Karel                     4d CZ  Plze    1-/b    9-/w      0=      0=      0=      0=      0=     0    10 |10298508
+  11 Holecek David                  4d CZ  SRev    2-/w    7-/b      0=      0=      0=      0=      0=     0    10 |10250504
+  12 Snidal Bronislav               2d CZ  TOst    3-/w    8-/b      0=      0=      0=      0=      0=     0    10 |10750476

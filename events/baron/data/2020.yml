@@ -1,0 +1,34 @@
+website:
+  - https://goweb.cz/2020/12/finale-go-barona-2020/
+top:
+  - Lukas Podpera
+  - Ondrej Kruml
+  - Radek Nechanicky
+name: 9th Go Baron
+stages:
+  - type: tournament
+    file: baron2020.txt
+    dir: 2020/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+  - type: tournament
+    name: Final
+    file: baron2020final.txt
+    dir: 2020/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+R round:2 sgf:2020/final/2-LukasPodpera-OndrejKruml.sgf
+      - 2-1 1:W+6.5 round:3 sgf:2020/final/3-OndrejKruml-LukasPodpera.sgf
+      - 2-1 1:W+R round:1 sgf:2020/final/1-OndrejKruml-LukasPodpera.sgf

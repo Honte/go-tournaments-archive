@@ -1,0 +1,23 @@
+; TC[T211119A]
+; CL[A]
+; EV[Go Baron]
+; PC[CZ, Praha]
+; DT[2021-11-19,2021-11-21]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Kruml Ondrej                   6d CZ  Imba    8+/b    5+/b      0+    2+/b    4+/b    2-/w    2+/w     6     1 |10886524
+   2 Simara Jan                     6d CZ  xxxx   10+/w    4+/b    6+/b    1-/w    3+/b    1+/b    1-/b     5     2 |10749860
+   3 Danek Vladimir                 5d CZ  APra    7+/w    6-/b    8+/w    6+/w    2-/w      0=      0=     3     3 |10213016
+   4 Nechanicky Radek               5d CZ  SNym    9+/b    2-/w    7+/w    5+/b    1-/w      0=      0=     3     3 |10250196
+   5 Dach Zbynek                    4d CZ  BMik   11+/w    1-/w    9+/w    4-/w      0=      0=      0=     2     5 |10233872
+   6 Prokop Jan                     6d CZ  Imba   12+/w    3+/w    2-/w    3-/b      0=      0=      0=     2     5 |10433654
+   7 Cipra Petr                     3d CZ  CPis    3-/b   12+/b    4-/b      0=      0=      0=      0=     1     7 |10249503
+   8 Tomsu Adriana                  2d CZ  TFMi    1-/w   11+/w    3-/b      0=      0=      0=      0=     1     7 |16225396
+   9 Grosser Tomas                  3d CZ  KVaG    4-/w   10+/b    5-/b      0=      0=      0=      0=     1     7 |10225908
+  10 Timko Michal                   3d CZ  APWS    2-/b    9-/w      0=      0=      0=      0=      0=     0    10 |16462072
+  11 Dach Karel                     4d CZ  Plze    5-/b    8-/b      0=      0=      0=      0=      0=     0    10 |10298508
+  12 Berkman Tadeas                 2d CZ  Usti    6-/b    7-/w      0=      0=      0=      0=      0=     0    10 |15050739

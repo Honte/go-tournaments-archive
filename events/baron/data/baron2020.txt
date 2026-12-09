@@ -1,0 +1,19 @@
+; TC[T201120A]
+; CL[A]
+; EV[Go Baron Challenger]
+; PC[CZ, Praha]
+; DT[2020-11-20,2020-11-22]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Kruml Ondrej                   5d CZ  Imba 7+/b 4+/w   0+ 3+/w   0+ 2-/b 2+/w     6     1 |10886524
+   2 Nechanicky Radek               5d CZ  SNym 5-/b 8+/b 5+/b 4+/b 3+/w 1+/w 1-/b     5     2 |10250196
+   3 Hora Jan                       6d CZ  APra 8+/b 5+/b   0+ 1-/b 2-/b   0=   0=     3     3 |10401083
+   4 Prokop Jan                     6d CZ  Imba 6+/b 1-/b 6+/b 2-/w   0=   0=   0=     2     4 |10433654
+   5 Cipra Petr                     3d CZ  CPis 2+/w 3-/w 2-/w   0=   0=   0=   0=     1     5 |10249503
+   6 Fidrmuc Ondrej                 4d CZ  Brno 4-/w 7+/w 4-/w   0=   0=   0=   0=     1     5 |12501247
+   7 Dach Zbynek                    3d CZ  Zlin 1-/w 6-/b   0=   0=   0=   0=   0=     0     7 |10233872
+   8 Grosser Tomas                  3d CZ  KVaG 3-/w 2-/w   0=   0=   0=   0=   0=     0     7 |10225908

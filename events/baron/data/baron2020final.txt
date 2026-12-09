@@ -1,0 +1,14 @@
+
+; TC[T201204A]
+; CL[A]
+; EV[Go Baron Title Match]
+; PC[CZ, Praha]
+; DT[2020-12-04,2020-12-05]
+; HA[h9]
+; KM[7.5]
+; TM[120]
+; CM[ (submitted by cieply)]
+;.
+;
+1 Podpera Lukas   7d CZ  APWS  3        2+/w   2+/b   2+/w    |13201914
+2 Kruml Ondrej    5d CZ  Imba  0        1-/b   1-/w   1-/b    |10886524

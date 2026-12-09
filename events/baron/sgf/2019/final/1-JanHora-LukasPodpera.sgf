@@ -1,0 +1,693 @@
+(;CA[utf-8]FF[4]ST[2]RU[AGA]OT[5x30 byo-yomi]AP[CGoban:3]SZ[19]GM[1]GN[Go Baron round 1,  Hora-Podpera]
+EV[Czech Go Baron]RO[1]DT[2019-12-20]PC[The KGS Go Server at http\://www.gokgs.com/]
+PB[Jan Hora]BR[6d]PW[Lukas Podpera]WR[7d]KM[7.5]TM[3600]RE[W+R]AN[Veedee]MULTIGOGM[1]
+;B[qd];W[cq];B[dd];W[qp];B[oq];W[pq];B[op];W[qn];B[kq]C[CZBaron1 [-\]\: Hi, welcome all observers
+CZBaron1 [-\]\: Jan Hora is current title holder, Lukas Podpera challenger
+]
+;W[cc];B[dc];W[cd];B[de]C[hvk [-\]\: Hi
+];W[bf]C[hvk [-\]\: Is there another place to broadcast the game?
+CZBaron1 [-\]\: no, just here
+]
+;B[oc]C[CZBaron1 [-\]\: surprise, move 17
+hvk [-\]\: Ok 
+hvk [-\]\: Who is black and who is white
+]
+;W[nd]C[rats [3d?\]\: lukas is w, jan is b
+hvk [-\]\: Tx 
+];B[od];W[nf];B[ne];W[me]
+;B[oe];W[kf];B[jd];W[if];B[hd];W[iq]C[scurge [?\]\: Write it in the game info for phone users please
+liusasori [4d\]\: game already look slightly better for w
+]
+;B[dp];W[dq]C[liusasori [4d\]\: I have the feeling h16 was too slow and also o16 is slightly good for w
+melkhiresa [1d\]\: h16 was kinda slow, but also sort of necessary
+]
+;B[ep];W[bo]C[liusasori [4d\]\: so I guess p17 should be o16 there
+melkhiresa [1d\]\: o16 ai style
+CZBaron1 [-\]\: o16 is seen too often nowadays, better to see a change
+melkhiresa [1d\]\: p17 is surely playable, just perhaps not the best in this particular position
+CZBaron1 [-\]\: many (amateur) players dislike m17 after o16
+]
+;B[dm]C[liusasori [4d\]\: maybe b could pincer at l16 after o16 then
+];W[fq]C[liusasori [4d\]\: anyway, it look like he got a submissive results on top
+KA0S [2d\]\: go sensei!
+miao [5d?\]\: black should be better here
+miao [5d?\]\: p2 looks good
+KA0S [2d\]\: here as in locally at this area (bottom?) or on the whole board?
+measwel [4d\]\: the right side seems urgent
+CZBaron1 [-\]\: I would play p2 now
+]
+;B[pj]C[miao [5d?\]\: q10 is obviously not good direction
+measwel [4d\]\: I disagree
+miao [5d?\]\: ok
+CZBaron1 [-\]\: I agree with miao
+miao [5d?\]\: \:)
+KA0S [2d\]\: should w p2 now to disrupt b shape some now and make a bit territory in corner?
+miao [5d?\]\: w should play n3 i think
+KA0S [2d\]\: ah
+miao [5d?\]\: n3 p7 m4 is a way
+CZBaron1 [-\]\: q10 is "big point" as taught in the past. AI never play that.
+measwel [4d\]\: but r10 might have been better
+miao [5d?\]\: n3 n2 is a small gain
+miao [5d?\]\: r10 seems worse than q10 \:)
+melkhiresa [1d\]\: well
+melkhiresa [1d\]\: leela wanted to r8 instead
+miao [5d?\]\: too flat and after q11 white can profit easyly
+]
+;W[ek]C[miao [5d?\]\: r8 is also interesting. I would play that if not for the o14 stone
+miao [5d?\]\: i guess leela dislikes n3 because of the bad shape or f3 and j3
+melkhiresa [1d\]\: n3 was also considered, just not the top pick
+miao [5d?\]\: why e9...
+melkhiresa [1d\]\: attack d4 group
+CZBaron1 [-\]\: e9 is interesting
+miao [5d?\]\: *with dislikeing n3 i meant that the value decreases slightly due to bad aji around g3 or h3
+miao [5d?\]\: white claims he is attacking, but that is pretty unrealistic
+miao [5d?\]\: not sure what white gets after b f8 or g7g5 or g7
+KA0S [2d\]\: in my fantasy world w is not attacking, he is killing \:p
+miao [5d?\]\: i am doubtful any of these are clear gains for white
+miao [5d?\]\: and also black can easyly tenuki
+CZBaron1 [-\]\: White might want just to cover weaknesses at g3 ...
+measwel [4d\]\: w gets a wall facing l14 then miao
+melkhiresa [1d\]\: f8 f9 g8 g9  and sort of claim on the center
+miao [5d?\]\: both get walls
+miao [5d?\]\: white mainly loses sente
+measwel [4d\]\: it would stablize w in the center
+melkhiresa [1d\]\: yeah, but black doesn't get much space to use that wall
+measwel [4d\]\: y
+measwel [4d\]\: b might m13 or such right away
+measwel [4d\]\: to make w uncertain in center
+miao [5d?\]\: i am not saying it has 0 value. such bad move is rare from a player like lukas
+measwel [4d\]\: but maybe that is too soon
+miao [5d?\]\: he is mainly being unprecise
+measwel [4d\]\: i think letting w build a wall on 9th line would be very valuable for w
+]
+;B[cg]C[miao [5d?\]\: why does the line matter
+miao [5d?\]\: c13 is good direction but very provocative
+measwel [4d\]\: like I said before, becuase it faces j14 stones and stabilizes the center for w
+miao [5d?\]\: and i tried to tell you that that is not enough as black also is stabilising
+miao [5d?\]\: and white will most likely lose sente
+measwel [4d\]\: its just my opinion
+miao [5d?\]\: i know
+]
+;W[cf];B[df];W[dg]C[miao [5d?\]\: yeah white should most likely cut
+measwel [4d\]\: I just dont like the look of moves like m13 for black
+miao [5d?\]\: ah
+miao [5d?\]\: m13 is interesting
+measwel [4d\]\: \:)
+miao [5d?\]\: that is one reason to not play j14 but maybe h16
+miao [5d?\]\: but the aji of m13 doesnt vanish with f8 f9 exchanges
+]
+;B[ch];W[eg]C[miao [5d?\]\: at least not for quite a while
+miao [5d?\]\: d11 e11 d9 is not unthinkable
+]
+;B[ck]C[miao [5d?\]\: e11 with f13 intentions aswell
+KA0S [2d\]\: ofcourse not, I just thought about it
+miao [5d?\]\: this shape
+]
+;W[di]C[miao [5d?\]\: yeah
+melkhiresa [1d\]\: now d11 is so sweet for w
+miao [5d?\]\: also c8 is coming
+miao [5d?\]\: so maybe black needs to play b10
+miao [5d?\]\: which makes c11 b11 d12 sente later and b7 hurtful
+miao [5d?\]\: c9 has to be worse than e11 or d11
+]
+;B[ci]C[miao [5d?\]\: huh
+melkhiresa [1d\]\: it is worse
+miao [5d?\]\: c8 is now obviously hard to answer
+miao [5d?\]\: really?
+miao [5d?\]\: what is blacks plan here?
+measwel [4d\]\: to push through d12 maybe?
+miao [5d?\]\: white can maybe steamroll black here
+melkhiresa [1d\]\: probably, but that just gets messy and d4 probably gets dead
+miao [5d?\]\: yeah d12 is a good try
+CZBaron1 [-\]\: W 42 min, B 35 min, Fischer time
+miao [5d?\]\: g15 of course is sufficient
+miao [5d?\]\: d18 propably too
+melkhiresa [1d\]\: g15 here is almost 10% drop in winning rate \:P
+melkhiresa [1d\]\: still >50 tho, so yeah, technically it is enough
+miao [5d?\]\: 10% is not too much with leela
+miao [5d?\]\: it means it is unprecise
+miao [5d?\]\: compared to other things u can do
+miao [5d?\]\: which i think is c8
+miao [5d?\]\: so no surprise there
+]
+;W[cl]C[melkhiresa [1d\]\: yea, that's what she wants to do
+measwel [4d\]\: oh he did it
+miao [5d?\]\: lukas sometimes chooses easy ways if he thinks he can get a safe good game
+miao [5d?\]\: he is very good at getting the job done
+miao [5d?\]\: now d12 e12 maybe d10 and propably  d8
+measwel [4d\]\: this certainly is a problem for b
+miao [5d?\]\: but f8 is some kind of counterplay
+miao [5d?\]\: so maybe lukas will choose f11 instead of d8 than d8 c7 d9 d18
+measwel [4d\]\: c7 forth a try?
+measwel [4d\]\: worth
+miao [5d?\]\: c7 now?
+measwel [4d\]\: y
+miao [5d?\]\: what id d9?
+melkhiresa [1d\]\: c7 b8
+miao [5d?\]\: c7 b8 is some kind of trade
+Fredda [6d\]\: D12 is gote
+lizart [6k\]\: 8d
+Fredda [6d\]\: but only move
+melkhiresa [1d\]\: I think all leela reads here is some kind of trade
+melkhiresa [1d\]\: mostly based on the premise black gets to push d12 and white gets to connect d8
+miao [5d?\]\: you think d12 d8 is better than d12 e12 d10 f8 Fredda?
+measwel [4d\]\: hmm yes, c7 might not be good
+Fredda [6d\]\: b would d8 if white answers e12
+measwel [4d\]\: what about the clamp at e11?
+miao [5d?\]\: then i cut?
+Fredda [6d\]\: then d120
+Fredda [6d\]\: d10
+melkhiresa [1d\]\: still d8 if e11
+miao [5d?\]\: hm yeah that is worse
+miao [5d?\]\: i lose e13
+measwel [4d\]\: y
+measwel [4d\]\: d10
+measwel [4d\]\: e11 no good
+Fredda [6d\]\: but if white gets d8 its already very good position
+miao [5d?\]\: true \:)
+Fredda [6d\]\: i dont think black will have any chance this game
+miao [5d?\]\: hard to belive black can come back
+miao [5d?\]\: but on the other hand it is hard to ill e4 because of the aji
+miao [5d?\]\: so if white is too stubborn about killing there might be ways to get back in the game for black
+melkhiresa [1d\]\: gain while pushing it around I guess
+Fredda [6d\]\: yeah but its lukan
+Fredda [6d\]\: he will just chill and win
+miao [5d?\]\: i guess \:)
+measwel [4d\]\: he could try b8
+miao [5d?\]\: b8 d9 seems too bad
+measwel [4d\]\: then c7
+measwel [4d\]\: hmm 
+miao [5d?\]\: c10 and gg
+measwel [4d\]\: ok
+]
+;B[ei]C[measwel [4d\]\: hah
+miao [5d?\]\: i wonder if black didnt expect c8 for some weird reason
+Fredda [6d\]\: this is just worse compared to d12
+miao [5d?\]\: yes
+Fredda [6d\]\: anyway w will d8
+Fredda [6d\]\: i guess b just hopes w will get greedy somehow
+measwel [4d\]\: or d9
+measwel [4d\]\: nah
+measwel [4d\]\: just d8 like miao said or maybe d10
+]
+;W[dl]C[measwel [4d\]\: to cut off center
+miao [5d?\]\: d9 just makes white spend more moves around this area so he might lose e13
+miao [5d?\]\: then the situation is a bit less clear
+miao [5d?\]\: at least for humans
+miao [5d?\]\: most propably also just worse
+miao [5d?\]\: e13 still is kinda bigish and there are big moves on the board left
+]
+;B[ej]C[Fredda [6d\]\: playing d12 now almost feels shameful
+miao [5d?\]\: would you go for m4 fred?
+miao [5d?\]\: haha
+Fredda [6d\]\: m4 loosks good
+Muttley [-\]\: heh, ben0 nd fredda are playing \:)
+]
+;W[gj]C[miao [5d?\]\: haha
+miao [5d?\]\: g10 is bad shape
+miao [5d?\]\: big dislike from me
+]
+;B[cb];W[bb];B[db];W[ba]C[miao [5d?\]\: -10 in the miao-AI 
+];B[bg];W[ce]C[melkhiresa [1d\]\: mAIo? ^^
+miao [5d?\]\: XD
+miao [5d?\]\: standing for alternative ideas \:D
+measwel [4d\]\: it will be so hard to save e4 now
+dfr [1k?\]\: why i watch that Oo
+miao [5d?\]\: well
+]
+;B[ho]C[miao [5d?\]\: black can play g6 or h6
+miao [5d?\]\: h5 i dislike again \:(
+miao [5d?\]\: it hurts l3 too much
+melkhiresa [1d\]\: or b11
+miao [5d?\]\: but it kinds threatens g3
+melkhiresa [1d\]\: white can choose where to lean first
+hvk [-\]\: What levels of players? 
+miao [5d?\]\: 7d and 6d in europe
+miao [5d?\]\: b9 f13 is a bit annoying
+melkhiresa [1d\]\: lukas was contending for the pro rank this year, wasn't he?
+hvk [-\]\: Tx 
+miao [5d?\]\: he was every year as far as i know
+miao [5d?\]\: h5 is provoking a fight at least
+CZBaron1 [-\]\: Lukas usually loses in the last round
+CZBaron1 [-\]\: since the first pro qualification
+]
+;W[gh]C[miao [5d?\]\: so he didnt play when ali became pro?
+miao [5d?\]\: i really dislike g12
+measwel [4d\]\: b8
+miao [5d?\]\: it threatens a9 but black can live with some stones
+CZBaron1 [-\]\: he lost with ali the last round
+miao [5d?\]\: so k5 is huuuge
+melkhiresa [1d\]\: it has that advertised "chill and win" vibe someone was speaking of
+CZBaron1 [-\]\: stupidly in endgame, which is his forte
+miao [5d?\]\: ah right
+]
+;B[bl]C[miao [5d?\]\: what
+];W[cm]C[miao [5d?\]\: what
+melkhiresa [1d\]\: oh wow, c7?
+melkhiresa [1d\]\: I guess white wanted some extra pressure on that d7 stone
+miao [5d?\]\: i feel Lukan is too optimistic here
+miao [5d?\]\: d7 is the least important stone
+miao [5d?\]\: black wanted sure life
+measwel [4d\]\: y
+melkhiresa [1d\]\: yeah, why not just b7 if anything there?
+miao [5d?\]\: white wants solid positions everywhere instead of taking big points
+measwel [4d\]\: can b tenuki?
+miao [5d?\]\: b7 makes d10 aji smaller
+miao [5d?\]\: b can and has to tenuki
+CZBaron1 [-\]\: W wants b10, which would disappear if W b7
+melkhiresa [1d\]\: b can tenuki and live, but leela doesn't recommend it
+miao [5d?\]\: not sure about b10
+miao [5d?\]\: ^^
+miao [5d?\]\: but d10 is more annoying without b7 b9 exchanges
+]
+;B[jo]C[cheater [8d\]\: imo c7 was the best move and white doing better so far
+miao [5d?\]\: true
+miao [5d?\]\: but how can g12 be better than j5
+miao [5d?\]\: suddenly black has good connected shapes
+cheater [8d\]\: yeah, g12 was probably slack
+miao [5d?\]\: g12 feels like a dinerstein move
+miao [5d?\]\: r8 also becomes more annoying again
+miao [5d?\]\: would you try to play around n4?
+measwel [4d\]\: I would not. Not now.
+miao [5d?\]\: propably not
+miao [5d?\]\: j3 is too weak
+measwel [4d\]\: y
+miao [5d?\]\: p7 too good of a way out for black if needed
+miao [5d?\]\: the more i think about it the less i like g12
+miao [5d?\]\: and i didnt like it from the start
+measwel [4d\]\: might try m5
+]
+;W[om]C[measwel [4d\]\: hmm
+measwel [4d\]\: not sure w should have tenukied the left side
+miao [5d?\]\: m5 h3 h2 j4 j2 g3 g2 f4
+scurge [?\]\: Not much is happening
+miao [5d?\]\: tenuki what
+miao [5d?\]\: ?
+miao [5d?\]\: b8?
+Fredda [6d\]\: b9 works yeah?
+miao [5d?\]\: yes
+Fredda [6d\]\: white already stopped playing
+measwel [4d\]\: force with d9 then g3
+Fredda [6d\]\: now they will just sit in front of the board for another 2 hours for no reason
+miao [5d?\]\: yeah white is doing nothing anymore
+miao [5d?\]\: but is he that much better on this board?
+CZBaron1 [-\]\: White did not stop playing, he is sitting here all time  ;)
+Jonsoncao [4k\]\: W 37 vs B 48
+CZBaron1 [-\]\: Black is walking out, buying sth., eating,...
+First [2k\]\: h-hi barons and baronesses
+miao [5d?\]\: p11 p10 or q11 are somehow catching my interest
+miao [5d?\]\: but they are not really good
+Fredda [6d\]\: only interesting place for b is g3 i guess
+]
+;B[af];W[ae]C[Fredda [6d\]\: r8 would be normal but feels boring
+miao [5d?\]\: yes
+Fredda [6d\]\: would be cool if white tenuki after this
+miao [5d?\]\: r8 q8 r9 r7 p12 is also something
+Fredda [6d\]\: i guess that makes sense
+Fredda [6d\]\: i think white should cut at l4
+miao [5d?\]\: not sure if r8 q8 r7 q6 q9 is any good
+]
+;B[po];W[qo]C[miao [5d?\]\: dangerous cut at l4
+miao [5d?\]\: after l2 h3 h2 j2 is a problem
+]
+;B[ql]C[Fredda [6d\]\: i think if u play l2 w can just exchange g4 in sente
+Fredda [6d\]\: i wonder if A14 is bait to make white capture and then b can protect b9 cut
+miao [5d?\]\: hm ic
+miao [5d?\]\: haha
+Fredda [6d\]\: or maybe he just realized it might be gote
+Fredda [6d\]\: but i guess lukan would answer
+miao [5d?\]\: i think lukan answers a13 in less than 3 seconds
+miao [5d?\]\: \:)
+Fredda [6d\]\: but 3 moves to kill the corner is kinda slow
+miao [5d?\]\: yeah
+]
+;W[ph]C[Fredda [6d\]\: hmm
+miao [5d?\]\: q12 is a bit ugly
+Fredda [6d\]\: yeah seems quite bad
+miao [5d?\]\: p12?
+miao [5d?\]\: or o10?
+Fredda [6d\]\: o10 seems good
+Fredda [6d\]\: miai of q6 or o12
+miao [5d?\]\: yes
+miao [5d?\]\: simple and good
+]
+;B[nj];W[nh]C[miao [5d?\]\: so much about Lukan chilling and winning \:)
+];B[pn]
+;W[pm];B[qm]C[Fredda [6d\]\: but if we are honest
+];W[ok]C[Fredda [6d\]\: white is still quite good here hehe
+miao [5d?\]\: yes
+miao [5d?\]\: but he made a mess
+Fredda [6d\]\: yeah
+miao [5d?\]\: and worsend the position
+miao [5d?\]\: so idk XD
+Fredda [6d\]\: i guess if white never use L4
+miao [5d?\]\: i can imagine him dying
+Fredda [6d\]\: then it might be interesting
+]
+;B[oj]C[Fredda [6d\]\: but now p2 is sente so its also different there
+miao [5d?\]\: l4 feels like it is a step too far
+measwel [4d\]\: I think this will still be a very interesting game. Might get decided in late middle game.
+KA0S [2d\]\: here n9 feels like move w wants to play, but then there's a cut so probably can't
+]
+;W[lm]C[miao [5d?\]\: n9 is too much propably
+];B[pr];W[qr]C[miao [5d?\]\: q2...
+miao [5d?\]\: really?
+miao [5d?\]\: p2 makes the corner ko at most
+miao [5d?\]\: k7 seems to me to have been the move
+melkhiresa [1d\]\: leela actually wanted p2 first
+miao [5d?\]\: maybe p2 for l4 precautions
+melkhiresa [1d\]\: yeah
+miao [5d?\]\: makes sense
+]
+;B[og];W[oh]C[Fredda [6d\]\: why q2..
+];B[qh]C[melkhiresa [1d\]\: r12 seems weird
+]
+;W[lo]C[KA0S [2d\]\: r12 wants to live.. though what seems strange to me is that p13 p12 trade before playing it
+melkhiresa [1d\]\: yeah
+melkhiresa [1d\]\: if you want it, at least play it directly
+]
+;B[mn]C[melkhiresa [1d\]\: maybe b hoped w would connect the other way
+Fredda [6d\]\: no 
+Fredda [6d\]\: its to make white gote if white answer r13
+]
+;W[ln];B[kp]C[Muttley [-\]\: is b aiming to kill this lower right centre white grou?
+KA0S [2d\]\: I think b was more concerned about not letting lower left b stones die
+Muttley [-\]\: Use playing to save them and erase/attack the white stones at the top to develop strength to attack that group
+KA0S [2d\]\: thing is, how can w develop enough points
+measwel [4d\]\: I like this game
+]
+;W[no]C[CZBaron1 [-\]\: in his free time, W is often focusing on the center top. What to do there?
+]
+;B[mp];W[mo]C[Muttley [-\]\: invade on the second line with j18 and kill everything
+First [2k\]\: j18 is eighteenth line thouogh
+CZBaron1 [-\]\: B 4 min, W 22 min
+domie [2k\]\: meas, phamhien is back
+measwel [4d\]\: yes but murky is not
+domie [2k\]\: ah
+Muttley [-\]\: can b j2 and live in sente?
+domie [2k\]\: B P is probably sente but not sure
+KA0S [2d\]\: wut... I think b is searching where to play elsewhere
+domie [2k\]\: B P2
+domie [2k\]\: how could you know that Kaos ?
+Muttley [-\]\: he has a map
+]
+;B[or]C[measwel [4d\]\: good domie
+Muttley [-\]\: ole!
+KA0S [2d\]\: I thought adding move here would be too slow
+]
+;W[rm]C[domie [2k\]\: actually the whole game is preparing yose, so getting P2 is sente is big
+]
+;B[rl];W[sn];B[qg];W[jr];B[gq];W[gp];B[go];W[gr];B[jm]C[miao [5d?\]\: re
+CZBaron1 [-\]\: B moves in his last seconds always
+Uberdude [5d\]\: m9 seems normal but is there something better
+measwel [4d\]\: still very interesting
+measwel [4d\]\: does anyone have a reading on current win percentages?
+]
+;W[lk]C[miao [5d?\]\: i can imagine m10 to be decent
+miao [5d?\]\: i thought about n10 also
+]
+;B[kl]C[Uberdude [5d\]\: yeah i was wonder if you can m10 with k8 first
+];W[pk]
+C[miao [5d?\]\: but that might be too harmful against o12
+Uberdude [5d\]\: cos m9 seems to make b splitting attack easy to play
+miao [5d?\]\: k8 feels rsiky
+]
+;B[qk]C[miao [5d?\]\: m9 l9 q9 r9 n9
+Uberdude [5d\]\: but here w can jump?
+];W[li]
+C[miao [5d?\]\: oh
+Uberdude [5d\]\: yup so b peep refuted
+miao [5d?\]\: u are right
+]
+;B[kj]C[miao [5d?\]\: or not
+miao [5d?\]\: nah  all connected
+Uberdude [5d\]\: some hassling, but connected
+Uberdude [5d\]\: so i tihnk w happy
+Uberdude [5d\]\: reading n9 n11 n12 m10 ?
+miao [5d?\]\: white can o9 or n9 here
+]
+;W[lj]C[miao [5d?\]\: not sure if it is any good though
+miao [5d?\]\: white is claiming for some time now he is winning
+highhand [5k\]\: b has 2 eyes already?
+]
+;B[bm]C[KA0S [2d\]\: which b?
+k0n0 [?\]\: Jan Hora
+miao [5d?\]\: l4 group i guess
+KA0S [2d\]\: l4 should have possibility to make about 10 eyes
+]
+;W[bk]C[miao [5d?\]\: i think it will live if white starts attacking
+miao [5d?\]\: but there are ajis
+]
+;B[cj]C[miao [5d?\]\: if u start with j6 k6 j7 j5 for example
+highhand [5k\]\: ok, so even if w prevents link up or eye around f6, there are 2 eyes
+]
+;W[in]C[Uberdude [5d\]\: if w can make j11 area territory by attacking that is nice
+miao [5d?\]\: then it depends if the n2 place can be reduced to one eye in white sente or 0 eyes in gote to think about the number of eyes arounf f6 and k9
+]
+;B[io]C[miao [5d?\]\: ha
+miao [5d?\]\: lukan will cut here
+];W[jn]C[highhand [5k\]\: as predicted
+miao [5d?\]\: k5 sente is an issue
+]
+;B[hm];W[ko]C[miao [5d?\]\: in my variation i didnt suggest j5 but k6
+miao [5d?\]\: that should be a difference
+]
+;B[jq]C[miao [5d?\]\: at least k6 h4 is a way t to deal with the issue 
+miao [5d?\]\: h6 gg
+miao [5d?\]\: next game
+]
+;W[kr]C[miao [5d?\]\: l2 too
+miao [5d?\]\: but why
+Uberdude [5d\]\: aims n3
+miao [5d?\]\: not to deal with h13?
+]
+;B[lr]C[miao [5d?\]\: lol
+miao [5d?\]\: black answers
+Warfreak2 [4d\]\: gooooooo lukan!
+miao [5d?\]\: o4?
+miao [5d?\]\: in any case
+miao [5d?\]\: black is in a world or hurt
+KA0S [2d\]\: seems I overestimated b status
+highhand [5k\]\: this is championship match for which country?
+miao [5d?\]\: seems b overestimated b status ^^
+KA0S [2d\]\: haha
+]
+;W[np];B[nq]C[KA0S [2d\]\: czech
+highhand [5k\]\: l4 10 eyes reduced to 2?
+Uberdude [5d\]\: is this actually czech championship or jsut another czech oturnament?
+]
+;W[lp];B[lq]C[CZBaron1 [-\]\: Czech champ. was held in July
+Uberdude [5d\]\: does he want to kill or just take h7 in sente?
+CZBaron1 [-\]\: this is Go Baron
+Uberdude [5d\]\: mm, the one with gold
+miao [5d?\]\: b is considering how to win^^
+highhand [5k\]\: was held in July? not live game?
+miao [5d?\]\: i am confident he will just h6
+miao [5d?\]\: but who knows \:)
+miao [5d?\]\: he can read a kill
+miao [5d?\]\: f6 could kill for example
+]
+;W[im]C[Uberdude [5d\]\: answer g4 on top was admission of moral failure
+miao [5d?\]\: yes
+]
+;B[qs]C[KA0S [2d\]\: j7 is simplifying things and kind of declaration of victory (again)?
+]
+;W[ps]C[highhand [5k\]\: going for kill? big ko
+];B[fp];W[hq]C[miao [5d?\]\: i am not sure about the meaning of j7
+miao [5d?\]\: but it could be like saying if u make life with f7 h8 is too good
+CZBaron1 [-\]\: would you cut with h6?
+]
+;B[cn]C[miao [5d?\]\: if h8 f7 is impossible to live
+miao [5d?\]\: dont \:)
+miao [5d?\]\: threaten ti with f7
+]
+;W[fk];B[hl]C[miao [5d?\]\: hm
+];W[il]C[highhand [5k\]\: so b does need an eye around f6
+]
+;B[hk]C[miao [5d?\]\: j10?
+KA0S [2d\]\: is b6 sente against left side group?
+miao [5d?\]\: b6 is sente and huge
+]
+;W[bn]C[miao [5d?\]\: asap
+];B[bj]C[miao [5d?\]\: then f7 or f6
+highhand [5k\]\: how strong are players?
+KA0S [2d\]\: w 7d, b 6d
+miao [5d?\]\: f7 h6 f6 f5 then maybe d6
+CZBaron1 [-\]\: as pro
+miao [5d?\]\: jan hora is clearly weaker than pro level
+highhand [5k\]\: oh both pro so can give 9d here handicap stones
+CZBaron1 [-\]\: W has 15 min, B 40sec per move
+miao [5d?\]\: Lukan is european pro level
+Jonsoncao [4k\]\: black not alive yet
+miao [5d?\]\: i predict black will die all
+]
+;W[em];B[fn]C[Jonsoncao [4k\]\: oh no
+miao [5d?\]\: just h6
+CZBaron1 [-\]\: Jan Hora looks weaker, but he holds Czech Ch., Go Baron and also KAC 
+KA0S [2d\]\: which would mean my fantasy came true, when w played e9
+miao [5d?\]\: KAC?
+CZBaron1 [-\]\: Korean Ambassador Cup, qualif. for Korea
+miao [5d?\]\: h6 still wins the game easyly
+miao [5d?\]\: ah
+miao [5d?\]\: maybe
+miao [5d?\]\: but he is still playing weaker than Lukan in average
+Uberdude [5d\]\: di lukan play those this year?
+miao [5d?\]\: by a big margin if u ask me
+CZBaron1 [-\]\: Lukan took part in all
+miao [5d?\]\: he is in a bit of a slump^^
+CZBaron1 [-\]\: Lukan had better results abroad than home
+]
+;W[hn]C[Uberdude [5d\]\: i saw he is registered at london open
+];B[fm]C[miao [5d?\]\: f8
+miao [5d?\]\: finishing blow
+]
+;W[fl]C[Uberdude [5d\]\: this shape is quite intereseting that w didnt need to peep to take the eyes
+]
+;B[os];W[rr];B[gn]C[miao [5d?\]\: well
+miao [5d?\]\: it depends
+miao [5d?\]\: \:)
+miao [5d?\]\: if black doesnt give any stones many moves revert to other positions
+]
+;W[en];B[ik]C[miao [5d?\]\: j11 looks save
+yuki [5d\]\: i don't see how to live for b
+miao [5d?\]\: *saf
+yuki [5d\]\: yea
+]
+;W[ii]C[miao [5d?\]\: use threats to kill m11 is the goal
+miao [5d?\]\: not sure how though
+yuki [5d\]\: \:)
+Uberdude [5d\]\: its nice to dream
+]
+;B[ll]C[Uberdude [5d\]\: n9
+Uberdude [5d\]\: there no libshortagem is there?
+Uberdude [5d\]\: ah  yes
+Uberdude [5d\]\: n9 n7 n8 l6 
+yuki [5d\]\: there is but taking n4 should be good enough to remove it
+miao [5d?\]\: n4 is gote
+yuki [5d\]\: actually not that much sente
+]
+;W[jl]C[miao [5d?\]\: k8 works though
+miao [5d?\]\: so m8 was a blunder?
+yuki [5d\]\: you can't tell blunder when you look at black's position 
+]
+;B[kk];W[km]C[Uberdude [5d\]\: just take
+miao [5d?\]\: l6 l7 k8 l6 k11 m8 j12 hm
+miao [5d?\]\: after j10 i am not sure if there is a way
+]
+;B[ij]C[yuki [5d\]\: over ?
+miao [5d?\]\: l11
+miao [5d?\]\: gg
+miao [5d?\]\: or n9 
+miao [5d?\]\: doesnt really matter
+]
+;W[mk]C[highhand [5k\]\: I have a lost rengo game (to 6d/3d opponent) wanting someone to do a review after I missed a critical move. No dans around to help me in KTL for past day or so, any takers here?
+]
+;B[hi]C[Uberdude [5d\]\: what is the worst move that still kills?
+Uberdude [5d\]\: j12?
+]
+;W[hh]C[miao [5d?\]\: possibly j13 still kills
+KA0S [2d\]\: I probably would have played j12 instead of n9
+]
+;B[ml];W[nk]C[miao [5d?\]\: n9 is safest
+KA0S [2d\]\: considering that then I could k9 if b l11
+miao [5d?\]\: it is easy to read how to remove the eyeshape after just connecting with n9
+]
+;B[rs]C[miao [5d?\]\: after j13 there is a small chance for a semiai
+miao [5d?\]\: q4?
+Uberdude [5d\]\: s5 lol
+murkhach [1k?\]\: s5 works
+yuki [5d\]\: everything is working
+miao [5d?\]\: q4 p5 a13
+yuki [5d\]\: lol
+]
+;W[sp];B[ih];W[ji]C[Jonsoncao [4k\]\: what is this
+];B[gi]C[miao [5d?\]\: resign inc
+KA0S [2d\]\: resign sequence is the most dangerous sequence
+murkhach [1k?\]\: h10 - c5 ?
+miao [5d?\]\: f11 h10 f10
+miao [5d?\]\: j13 h14
+]
+;W[fi];B[hj]C[miao [5d?\]\: told u \:)
+];W[fh]C[miao [5d?\]\: ohh
+miao [5d?\]\: cute aswell
+]
+;B[fj]C[miao [5d?\]\: d10
+KA0S [2d\]\: d10 d9 anything for b?
+miao [5d?\]\: d10 g9 e12 g10 d0 d12 e12 c5 c4 d5 d6 gg
+miao [5d?\]\: oh right
+miao [5d?\]\: good points
+]
+;W[dk]C[Uberdude [5d\]\: your move is my move
+miao [5d?\]\: so d9 is better than d10
+Uberdude [5d\]\: funny how w makes 2 minimal centre lifes
+]
+;B[eh];W[gk];B[co]C[Uberdude [5d\]\: k12 l11 h13 g14 w wins by 1 lib
+];W[cp];B[do]
+;W[dn];B[bp];W[bq];B[ki];W[jh];B[kh]C[namtg [1k\]\: is b dead?
+KA0S [2d\]\: Lukan is trying hard for making my fantasy from move 34 come true
+Jonsoncao [4k\]\: almost
+Jonsoncao [4k\]\: if white upper group is unconditionally alive
+murkhach [1k?\]\: is not L13 just enough ?
+AlinB [2d\]\: no
+Uberdude [5d\]\: he's probably looking if move in m13 m14 n13 better
+]
+;W[lf]C[Uberdude [5d\]\: ^^
+];B[mg]C[Uberdude [5d\]\: im not sure it actually is though
+KA0S [2d\]\: m13?
+binx [1d\]\: m12 l13 I think
+]
+;W[gd]C[Jonsoncao [4k\]\: LOL
+binx [1d\]\: Oh sorry, didn't read your move correctly
+]
+;B[he];W[ge]C[KA0S [2d\]\: np binx, that was actually why I would play the empty triangle
+binx [1d\]\: \:)
+]
+;B[gc]C[CZBaron1 [-\]\: Against Jan, nobody is sure of win before end
+Uberdude [5d\]\: looks like l13 was actually clearner
+]
+;W[fc];B[gb]C[Uberdude [5d\]\: w is trying to get move like h14 in sente 2 ways
+Uberdude [5d\]\: but b is no fool
+]
+;W[hc];B[hb];W[ic];B[ib]C[Uberdude [5d\]\: k15 
+];W[lg];B[lh];W[mh];B[ng];W[mi]
+;B[ir];W[hr]C[KA0S [2d\]\: j2 timesuji?
+Jonsoncao [4k\]\: yeah
+Uberdude [5d\]\: w can loses semeai
+]
+;B[pp];W[qq];B[jg];W[ig];B[jj];W[ih]C[Uberdude [5d\]\: i think w trying to make miai to kill top left as way to imprve shape in sente would have been wiser
+]
+;B[kg];W[jf];B[ld]C[Uberdude [5d\]\: h14 vital point
+Uberdude [5d\]\: why didnt b play there
+Jonsoncao [4k\]\: Yeah!!!!
+]
+;W[hf]C[CZBaron1 [-\]\: B has 14 lib, I guess W losing
+KA0S [2d\]\: perhaps something like m17 then gets a lot of liberties?
+]
+;B[jc];W[ff]C[Jonsoncao [4k\]\: wow
+Jonsoncao [4k\]\: now miai
+];B[mm];W[on]C[Uberdude [5d\]\: lucky lukan
+Jonsoncao [4k\]\: why B m16
+]
+;B[ro];W[rp]C[Uberdude [5d\]\: because go is hard
+];B[an];W[ap];B[ef];W[fb]C[KA0S [2d\]\: f15 or f16 now?
+Jonsoncao [4k\]\: XD E14 is not actually a timesuji
+]
+;B[gg];W[fg]C[CZBaron1 [-\]\: B resigned
+KA0S [2d\]\: w made my dream come true... e9 killing move! \:p
+CZBaron1 [-\]\: lucky Lukan, m16 was blunder
+CZBaron1 [-\]\: before\: W e12 should have been e10
+KA0S [2d\]\: f12 at f10 you mean?
+CZBaron1 [-\]\: 2nd round tomorrow 9.30 a.m.
+CZBaron1 [-\]\: Ka0s\: yes
+KA0S [2d\]\: which timezone?
+CZBaron1 [-\]\: gmt+1
+Laman [1d?\]\: should be in CZBaron info
+Laman [1d?\]\: if you can update the profile, CZBaron?
+KA0S [2d\]\: thanks \:)
+CZBaron1 [-\]\: there is 9.00, but players want now 9.30
+First [2k\]\: is this match over yet
+KA0S [2d\]\: yes b resigned
+First [2k\]\: okay
+KA0S [2d\]\: grats to Lukas
+CZBaron1 [-\]\: see you tomorrow
+])

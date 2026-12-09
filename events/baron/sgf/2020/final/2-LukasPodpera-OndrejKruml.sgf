@@ -1,0 +1,248 @@
+(;CA[utf-8]FF[4]ST[2]RU[Japanese]OT[3x30 byo-yomi]C[SImasakrzz [2k\]\: gogogo SIscurge!
+]
+AP[CGoban:3]SZ[19]GM[1]GN[Czech Go Baron final2  O.Kruml (W) - L.Podpera (B)]RO[2]
+DT[2020-12-05]PC[The KGS Go Server at http\://www.gokgs.com/]PB[Lukas Podpera 7 dan]
+PW[Ondrej Kruml 5 dan]KM[6.5]TM[3600]RE[B+R]MULTIGOGM[1]
+;B[dc];W[dp];B[qd];W[pp];B[df];W[od];B[oc];W[nc];B[pc];W[nd];B[qf];W[jd];B[qq];W[pq]
+;B[qp];W[qo];B[ro];W[rn]C[tomason [?\]\: I hope this will be also very balanced game, as yesterday
+]
+;B[qn];W[po];B[rm];W[rp];B[sn];W[rq]C[CZBaron [-\]\: Ondra goes for profit, unusual for him
+Kohana [?\]\: Je vlastně nigiri před každou partií nebo se střídají v barvách? 
+]
+;B[cn];W[cl]C[CZBaron [-\]\: nigiri only for 1st game, alternating colours
+Kohana [?\]\: ok, thanks \:)
+CZBaron [-\]\: and possibly before 5th game
+CZBaron [-\]\: Fischer time 1 hour and 30 sec per move
+tomason [?\]\: what is a standard move for invading the upper left closure?
+]
+;B[cq];W[cp];B[dq];W[ep];B[bp];W[bo];B[bq];W[bn];B[fq]C[PondTurtle [?\]\: C12 is normal I think but it feels cramped here
+PondTurtle [?\]\: P17 and D16 are standard for direct invasion if I remember correctly but I hate to play that \:-D
+]
+;W[ch];B[hd];W[pd];B[qc];W[om]C[elsky\: Does P7 do anything? Is it correct direction?
+]
+;B[ld]C[CZBaron [-\]\: P7 only Ondra can play
+PondTurtle [?\]\: I think it is reducing movepreventing B Q6 and preventing right side getting bigger?
+tomason [?\]\: Maybe later R8
+CZBaron [-\]\: however it has 2 good follow ups, r8 and h3
+tomason [?\]\: For me more strange is Q16, I would never consider this
+elsky\: I think AI plays it occasionally
+PondTurtle [?\]\: it is sente if nothing else, defending the group in gote would be slow I suppose
+cronin [-\]\: black is bringing the fight to white
+cronin [-\]\: i wonder if tenuki and D16 XD
+]
+;W[ql];B[qr];W[rr]C[CZBaron [-\]\: both are playing fast, 58 min, 56 min
+CZBaron [-\]\: It will slow down now, I guess
+elsky\: b can sacrify the four imho
+cronin [-\]\: dead ponnuki? \:(
+PondTurtle [?\]\: doesn¨t this explain Q16? It helps if you plan to tenuki like scourge did
+]
+;B[qk];W[pk];B[rl];W[qj];B[rk];W[hc]C[SIkachnak [2d?\]\: twitch už někde jede?
+CZBaron [-\]\: Q16 is standard. It creates s15 weakness or gives o18 sente
+]
+;B[gc];W[ic];B[lb]C[CZBaron [-\]\: Commentary on twitch will start soon, Jan Hora 6 dan comments
+]
+;W[fc]C[CZBaron [-\]\: twitch.tv/czgobaron    just started
+SImasakrzz [2k\]\: nice move clamp
+]
+;B[gb];W[gd];B[fb];W[ge];B[lf]C[SImasakrzz [2k\]\: fighting spirit 
+];W[dd]C[cronin [-\]\: I would try to mess up the upper left now
+cronin [-\]\: yay!
+]
+;B[ed];W[ee];B[cd]
+(;W[de];B[ce]C[SIkachnak [2d?\]\: i would cut
+leachy [1k\]\: looks great for black
+SImasakrzz [2k\]\: c14;
+SImasakrzz [2k\]\: ?
+]
+;W[ef]C[PondTurtle [?\]\: lot of problems for W, if black also gets to play first on the bottom white has lot of problems
+cronin [-\]\: well, at least white got a corner
+SImasakrzz [2k\]\: the upper right 4 stones sacrifise?
+]
+;B[cf]C[SImasakrzz [2k\]\: this needs a masterplan \:)
+cronin [-\]\: black so strong
+PondTurtle [?\]\: Black has no problems on this board, that is the difficulty for W
+]
+;W[cc];B[db];W[eg];B[ng]C[cronin [-\]\: >SImasakrzz\: the upper right 4 stones sacrifise?   now YES
+SImasakrzz [2k\]\: before running with them would destroy whites potential on the left side 
+]
+;W[go]C[cronin [-\]\: *potential intensifies*
+];B[gq];W[kg];B[lg]C[akinn [3k\]\: wow nice cosmic move like
+]
+;W[ke];B[le];W[kh]C[cronin [-\]\: white has no choice
+CZBaron [-\]\: when you built moyo, you count on getting 30% points of it
+CZBaron [-\]\: W needs 100% now
+SImasakrzz [2k\]\: yop
+SImasakrzz [2k\]\: gl
+Comments1 [-\]\: usually you play a move just on or outside the line between l12 and g5 in order to reduce a moyo
+NoMem [2d\]\: k9 ?
+akinn [3k\]\: j6 appears an option
+Comments1 [-\]\: k9 looks quite dangerous
+]
+;B[gm]C[NoMem [2d\]\: ah
+NoMem [2d\]\: ok
+daniug [2d\]\: wow. even deeper
+cronin [-\]\: black - hold my beer
+]
+;W[io];B[im]C[Comments1 [-\]\: W will certainly attack now
+Comments1 [-\]\: j5 at j6 would be more normal I think
+Brotemkine [1d\]\: Wouldn't it be a weaker shape with less potential to make points on the bottom side?
+Comments1 [-\]\: W just makes another moyo with j3 or k3 but then j5 at j6 would make that moyo bigger
+Comments1 [-\]\: Another way of looking at it is that after j5, B will have no difficulty deciding where to play (at J7) - but if W plays j6 it's much harder for B to find a good move
+Comments1 [-\]\: B has much more space now
+liusasori [5d\]\: w aim to build bottom ?
+liusasori [5d\]\: something like l6 l7 m6 m9 j3 ?
+liusasori [5d\]\: or w is too thin and b can c7 b7 d8 first ?
+liusasori [5d\]\: to settle center before going to j3
+Comments1 [-\]\: Probably B will play c7 quite quickly
+Kohana [?\]\: jak jsou na tom s časem, prosím?
+CZBaron [-\]\: Ondra 26 min, Lukan 36
+akinn [3k\]\: i wouldnt try to read it
+CZBaron [-\]\: nobody can read it.  One can just feel it.
+]
+;W[ko]C[akinn [3k\]\: f8 h8 h9 h10 l6 ?
+];B[dl]C[liusasori [5d\]\: oh d8 directly
+liusasori [5d\]\: this avoid bad c7-b7 exchange
+]
+;W[cm];B[hj]C[Comments1 [-\]\: c7 would be better at d9 
+CZBaron [-\]\: if c7, I would play aggresive, like d8
+]
+;W[iq]C[Comments1 [-\]\: Absolutely
+Comments1 [-\]\: But B started with D8, so you have an even bigger excuse to be aggressive, no?
+Comments1 [-\]\: Or maybe you don't need an excuse to play aggressively...
+]
+;B[dk]C[Comments1 [-\]\: d8 c7 is really kikashi
+liusasori [5d\]\: b seems already more than 10 points ahead
+Comments1 [-\]\: Now W really has to do something - like f9  or f8 f7 f10 or so
+Comments1 [-\]\: But you can see that l5 would be better at l6 
+Comments1 [-\]\: os j5 at j6 
+Comments1 [-\]\: *or*
+liusasori [5d\]\: but now b has sente moves around e11 
+Comments1 [-\]\: sente?
+Comments1 [-\]\: It's not sente unless you answer \:-)
+liusasori [5d\]\: to cut c12 
+liusasori [5d\]\: yes but if w lose c12 and let b lives easily game is over
+CZBaron [-\]\: your supposed keimes (j6 or L6) invite attachments, making shape
+Comments1 [-\]\: well, who is afraid of a cut these days?
+]
+;W[fk];B[fj]C[Comments1 [-\]\: Yes!!!
+Comments1 [-\]\: e10 e9 f8 now
+liusasori [5d\]\: i guess for b the best way to play is to reinforce around e10 to be able to cut c12 later
+Comments1 [-\]\: W cannot win if he defends against the cut
+liusasori [5d\]\: but can he win at all now ?
+Comments1 [-\]\: e10 e9 f8 f7 h9 
+]
+;W[ej]C[liusasori [5d\]\: my main point here is due to c12 weakness, i have the feeling w cannot hope for a severe attack against center
+]
+;B[ek]C[Comments1 [-\]\: I know what your point is but I think W has to do something
+liusasori [5d\]\: I agree w has to find something
+liusasori [5d\]\: but it's almost impossible for me and my weak level to find anything that may work
+]
+;W[fl]C[liusasori [5d\]\: for instance i would not find that f8 move
+liusasori [5d\]\: but here it look very annoying
+CZBaron [-\]\: W 13 min, B 30 min
+]
+;B[fi]C[Comments1 [-\]\: d10 surely
+];W[hk];B[ik];W[hl]C[liusasori [5d\]\: ?
+liusasori [5d\]\: w is losing liberties here ?
+SImasakrzz [2k\]\: geta?
+]
+;B[jj];W[ii];B[ij]C[coconut [2k\]\: d10 ?
+];W[dj]C[CZBaron [-\]\: W 10,  B 20 min
+]
+;B[fm]C[Comments1 [-\]\: e7 no need to think
+Comments1 [-\]\: e7 d7 e6 
+Comments1 [-\]\: h7 h6 j6 doesn't work
+CZBaron [-\]\: e7 e6 ?
+Comments1 [-\]\: fine for W
+Comments1 [-\]\: e7 e6 d7 and all probalems are gone
+SImasakrzz [2k\]\: jjj go W!!!
+]
+;W[em];B[lj];W[ig]C[Comments1 [-\]\: j13 is -25%
+CZBaron [-\]\: losing move
+Comments1 [-\]\: there is no way W can win with moves like that
+CZBaron [-\]\: n11 or q12 better?
+Comments1 [-\]\: yes
+SImasakrzz [2k\]\: vlada so strict \:D
+Kohana [?\]\: \:D
+SImasakrzz [2k\]\: hezi says its ok
+Comments1 [-\]\: n11 would be nice fighting style
+]
+;B[mi];W[pj];B[on]C[Comments1 [-\]\: is also slightly passive I'd say
+];W[pn];B[pm]
+;W[nm];B[ln]C[Comments1 [-\]\: r13 now?
+];W[mo]C[coconut [2k\]\: what if B c10 ?
+]
+;B[bg]C[Comments1 [-\]\: B13 is minus 40%
+Comments1 [-\]\: Because B could have played d7 e6 c10 d11 c9 e8 and then a great combination\: b12 b13 d12 
+SIkachnak [2d?\]\: -10% by my engine
+mikki62 [2k\]\: what was recommended?
+]
+;W[bh];B[hr]C[Comments1 [-\]\: There will be a lib race and B wins by 1 liberty
+Comments1 [-\]\: d7 e6 c10 was recommended
+]
+;W[ir]C[mikki62 [2k\]\: I guess lukas counted
+Comments1 [-\]\: Soon W will play h7 h6 g9 
+Comments1 [-\]\: Counting is just so unfair
+mikki62 [2k\]\: so b h7 is big now?
+]
+;B[ah];W[ai];B[ag]C[Comments1 [-\]\: I guess that's what I am saying
+];W[qh]C[CZBaron [-\]\: again\: d7 was better than e7 I believe
+Comments1 [-\]\: aha
+]
+;B[ck]C[Comments1 [-\]\: But then B can play c9 c10 g9 g8 e7 
+];W[cj]C[CZBaron [-\]\: W in last seconds
+Comments1 [-\]\: r12 looked bad
+liusasori [5d\]\: last second of main time or byoyomi ?
+Comments1 [-\]\: Of course, I would play b10 or at h7 h6 g6 
+CZBaron [-\]\: Fischer time - so equal
+liusasori [5d\]\: how much is the time increment ?
+CZBaron [-\]\: 30 sec
+liusasori [5d\]\: ok thanks
+Comments1 [-\]\: b9 b10 d7 and W is in trouble
+]
+;B[bk];W[bj]C[Comments1 [-\]\: B can still make reading mistakes
+];B[dm]C[Comments1 [-\]\: game over...
+]
+;W[en]C[Comments1 [-\]\: e6 e8 and finito
+];B[bm]C[Comments1 [-\]\: over
+Comments1 [-\]\: b7 is fine too
+Comments1 [-\]\: miai of e8 and c5 
+]
+;W[gk];B[co];W[dn];B[bl];W[cm];B[cl];W[do];B[cm];W[il];B[jl];W[jm]C[liusasori [5d\]\: h7 ?
+]
+;B[km];W[jn]C[liusasori [5d\]\: no need to take risk there i guess
+Comments1 [-\]\: h7 l8 k9 e8 
+liusasori [5d\]\: or maybe not working
+Comments1 [-\]\: not working is an even bigger factor
+]
+;B[qg];W[bc];B[bd]C[liusasori [5d\]\: is it a best of 3 or a best of 5 ?
+Kohana [?\]\: 3
+CZBaron [-\]\: best of 5
+liusasori [5d\]\: ok thanks both \:D
+Kohana [?\]\: oh you mean like this \:D
+Kohana [?\]\: sorry
+Comments1 [-\]\: lol
+CZBaron [-\]\: one needs 3 wins to take the title
+CZBaron [-\]\: and gold  
+Comments1 [-\]\: it's hard to know what people mean when they merely use words.
+liusasori [5d\]\: when the merely knows english, it's also hard for them to ask properly though ;(
+]
+;W[ki]C[Comments1 [-\]\: I am thinking of developing a course\: "How to ask questions?"
+liusasori [5d\]\: 1st lesson \: learn english \:D
+]
+;B[nk];W[pl];B[qm];W[nj]C[Comments1 [-\]\: hmmm, I think you can apply it universally
+Comments1 [-\]\: any language is fine
+]
+;B[ni];W[oi];B[mk];W[ol]C[Comments1 [-\]\: p11 seems questionale
+Comments1 [-\]\: questionable
+Comments1 [-\]\: p11 at n9 looked like more complications
+]
+;B[sp]C[Comments1 [-\]\: t4 is huuuuge
+];W[og];B[of];W[oh];B[nf]C[Comments1 [-\]\: l8 
+CZBaron [-\]\: W resigned
+Comments1 [-\]\: yes...
+Comments1 [-\]\: r12 was the losing move
+CZBaron [-\]\: Next round  3.30  CET
+Comments1 [-\]\: not at 16\:00?
+CZBaron [-\]\: art to ask questions?
+]))

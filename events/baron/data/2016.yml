@@ -1,0 +1,51 @@
+website: https://goweb.cz/go-baron-2016/
+top:
+  - Lukas Podpera
+  - Vladimir Danek
+  - Jan Hora
+name: 5th Go Baron
+stages:
+  - type: tournament
+    file: baron2016.txt
+    dir: 2016/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 2-1 1:W+2.5 round:5 sgf:2016/baron/5-JanHora-VladimirDanek.sgf
+      - 2-1 1:W+R round:7 sgf:2016/baron/7-JanHora-VladimirDanek.sgf
+      - 2-3 2:B+9.5 round:3 sgf:2016/baron/3-JanHora-OndrejKruml.sgf
+      - 2-3 2:B+R round:6 sgf:2016/baron/6-JanHora-OndrejKruml.sgf
+      - 2-9 2:B+R round:1 sgf:2016/baron/1-JanHora-JitkaBartova.sgf
+      - 3-4 3:B+R round:5 sgf:2016/baron/5-OndrejKruml-JanProkop.sgf
+      - 3-7 3:B+R round:1 sgf:2016/baron/1-OndrejKruml-PetrCipra.sgf
+      - 4-1 4:B+3.5 round:2 sgf:2016/baron/2-JanProkop-VladimirDanek.sgf
+      - 4-2 2:W+R round:4 sgf:2016/baron/4-JanProkop-JanHora.sgf
+      - 5-3 3:W+2.5 round:4 sgf:2016/baron/4-PetrKouba-OndrejKruml.sgf
+      - 6-1 1:W+R round:3 sgf:2016/baron/3-MartinJurek-VladimirDanek.sgf
+      - 6-10 6:B+T round:1 sgf:2016/baron/1-MartinJurek-MartinKuzela.sgf
+      - 7-5 5:W+R round:3 sgf:2016/baron/3-PetrCipra-PetrKouba.sgf
+      - 7-9 7:B+T round:2 sgf:2016/baron/2-PetrCipra-JitkaBartova.sgf
+      - 8-1 1:W+R round:1 sgf:2016/baron/1-RadekNechanicky-VladimirDanek.sgf
+      - 8-2 2:W+R round:2 sgf:2016/baron/2-RadekNechanicky-JanHora.sgf
+      - 10-5 5:W+R round:2 sgf:2016/baron/2-MartinKuzela-PetrKouba.sgf
+  - type: tournament
+    name: Final
+    file: baron2016final.txt
+    dir: 2016/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+7.5 round:1 sgf:2016/final/1-LukasPodpera-VladimirDanek.sgf
+      - 1-2 1:B+12.5 round:3 sgf:2016/final/3-LukasPodpera-VladimirDanek.sgf
+      - 2-1 1:W+R round:2 sgf:2016/final/2-VladimirDanek-LukasPodpera.sgf

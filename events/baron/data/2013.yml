@@ -1,0 +1,55 @@
+website:
+  - http://so-imba.com/egoban/posts/praha-6-8-12-go-baron-2013-finale.html
+  - http://so-imba.com/egoban/posts/praha-22-24-11-go-baron-2013.html
+top:
+  - Ondrej Silt
+  - Lukas Podpera
+  - Jan Simara
+name: 2nd Go Baron
+stages:
+  - type: tournament
+    file: baron2013.txt
+    dir: 2013/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-2 1:B+T round:7 sgf:2013/baron/7-LukasPodpera-JanSimara.sgf
+      - 1-6 1:B+9.5 round:3 sgf:2013/baron/3-LukasPodpera-MartinJurek.sgf
+      - 2-1 2:B+12.5 round:6 sgf:2013/baron/6-JanSimara-LukasPodpera.sgf
+      - 2-6 2:B+7.5 round:4 sgf:2013/baron/4-JanSimara-MartinJurek.sgf
+      - 2-11 2:B+R round:1 sgf:2013/baron/1-JanSimara-DavidHolecek.sgf
+      - 3-1 1:W+R round:4 sgf:2013/baron/4-JanHora-LukasPodpera.sgf
+      - 3-2 2:W+6.5 round:5 sgf:2013/baron/5-JanHora-JanSimara.sgf
+      - 4-1 1:W+16.5 round:5 sgf:2013/baron/5-OndrejKruml-LukasPodpera.sgf
+      - 4-1 1:W+R round:2 sgf:2013/baron/2-OndrejKruml-LukasPodpera.sgf
+      - 4-5 4:B+R round:4 sgf:2013/baron/4-OndrejKruml-VladimirDanek.sgf
+      - 4-7 4:B+3.5 round:3 sgf:2013/baron/3-OndrejKruml-JanProkop.sgf
+      - 5-9 5:B+R round:3 sgf:2013/baron/3-VladimirDanek-TomasKoranda.sgf
+      - 8-2 2:W+R round:3 sgf:2013/baron/3-RadekNechanicky-JanSimara.sgf
+      - 8-5 5:W+2.5 round:1 sgf:2013/baron/1-RadekNechanicky-VladimirDanek.sgf
+      - 9-4 4:W+R round:1 sgf:2013/baron/1-TomasKoranda-OndrejKruml.sgf
+      - 9-10 9:B+19.5 round:2 sgf:2013/baron/2-TomasKoranda-KarelDach.sgf
+      - 10-1 1:W+R round:1 sgf:2013/baron/1-KarelDach-LukasPodpera.sgf
+      - 11-7 7:W+R round:2 sgf:2013/baron/2-DavidHolecek-JanProkop.sgf
+      - 12-8 8:W+6.5 round:2 sgf:2013/baron/2-BronislavSnidal-RadekNechanicky.sgf
+  - type: tournament
+    name: Final
+    file: baron2013final.txt
+    dir: 2013/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+5.5 round:1 sgf:2013/final/1-OndrejSilt-LukasPodpera.sgf
+      - 1-2 1:B+R round:3 sgf:2013/final/3-OndrejSilt-LukasPodpera.sgf
+      - 2-1 1:W+R round:2 sgf:2013/final/2-LukasPodpera-OndrejSilt.sgf

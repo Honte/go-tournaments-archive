@@ -1,0 +1,55 @@
+website:
+  - https://goweb.cz/2021/12/finale-go-barona-a-mistrovstvi-republiky-zen/
+  - https://goweb.cz/2021/11/go-baron-2021-kvalifikace/
+top:
+  - Lukas Podpera
+  - Ondrej Kruml
+  - Jan Simara
+name: 10th Go Baron
+stages:
+  - type: tournament
+    file: baron2021.txt
+    dir: 2021/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-2 1:B+3.5 round:4 sgf:2021/baron/4-OndrejKruml-JanSimara.sgf
+      - 1-4 1:B+5.5 round:5 sgf:2021/baron/5-OndrejKruml-RadekNechanicky.sgf
+      - 1-5 1:B+19.5 round:2 sgf:2021/baron/2-OndrejKruml-ZbynekDach.sgf
+      - 2-1 1:W+R round:7 sgf:2021/baron/7-JanSimara-OndrejKruml.sgf
+      - 2-1 2:B+R round:6 sgf:2021/baron/6-JanSimara-OndrejKruml.sgf
+      - 2-3 2:B+R round:5 sgf:2021/baron/5-JanSimara-VladimirDanek.sgf
+      - 2-6 2:B+R round:3 sgf:2021/baron/3-JanSimara-JanProkop.sgf
+      - 3-6 6:W+R round:2 sgf:2021/baron/2-VladimirDanek-JanProkop.sgf
+      - 4-5 4:B+2.5 round:4 sgf:2021/baron/4-RadekNechanicky-ZbynekDach.sgf
+      - 6-3 3:W+6.5 round:4 sgf:2021/baron/4-JanProkop-VladimirDanek.sgf
+      - 7-4 4:W+T round:3 sgf:2021/baron/3-PetrCipra-RadekNechanicky.sgf
+      - 7-12 7:B+R round:2 sgf:2021/baron/2-PetrCipra-TadeasBerkman.sgf
+      - 8-3 3:W+R round:3 sgf:2021/baron/3-AdrianaTomsu-VladimirDanek.sgf
+      - 9-5 5:W+R round:3 sgf:2021/baron/3-TomasGrosser-ZbynekDach.sgf
+      - 9-10 9:B+R round:2 sgf:2021/baron/2-TomasGrosser-MichalTimko.sgf
+      - 10-2 2:W+R round:1 sgf:2021/baron/1-MichalTimko-JanSimara.sgf
+      - 11-5 5:W+T round:1 sgf:2021/baron/1-KarelDach-ZbynekDach.sgf
+      - 12-6 6:W+R round:1 sgf:2021/baron/1-TadeasBerkman-JanProkop.sgf
+  - type: tournament
+    name: Final
+    file: baron2021final.txt
+    dir: 2021/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+15.5 round:2 sgf:2021/final/2-LukasPodpera-OndrejKruml.sgf
+      - 1-2 1:B+R round:4 sgf:2021/final/4-LukasPodpera-OndrejKruml.sgf
+      - 2-1 1:W+6.5 round:1 sgf:2021/final/1-OndrejKruml-LukasPodpera.sgf
+      - 2-1 2:B+1.5 round:3 sgf:2021/final/3-OndrejKruml-LukasPodpera.sgf

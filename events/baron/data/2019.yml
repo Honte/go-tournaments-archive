@@ -1,0 +1,55 @@
+website:
+  - https://goweb.cz/2019/12/finale-go-barona-2019/
+  - https://goweb.cz/2019/11/praha-22-24-11-go-baron-2019-kvalifikace/
+top:
+  - Lukas Podpera
+  - Jan Hora
+  - Jan Prokop
+name: 8th Go Baron
+stages:
+  - type: tournament
+    file: baron2019.txt
+    dir: 2019/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-2 1:B+R round:6 sgf:2019/baron/6-LukasPodpera-JanProkop.sgf
+      - 1-9 1:B+R round:1 sgf:2019/baron/1-LukasPodpera-OndrejKachyna.sgf
+      - 2-1 1:W+R round:7 sgf:2019/baron/7-JanProkop-LukasPodpera.sgf
+      - 2-1 2:B+11.5 round:4 sgf:2019/baron/4-JanProkop-LukasPodpera.sgf
+      - 2-4 2:B+R round:5 sgf:2019/baron/5-JanProkop-VladimirDanek.sgf
+      - 3-1 1:W+R round:5 sgf:2019/baron/5-JanSimara-LukasPodpera.sgf
+      - 3-2 2:W+R round:3 sgf:2019/baron/3-JanSimara-JanProkop.sgf
+      - 3-8 3:B+R round:2 sgf:2019/baron/2-JanSimara-OndrejKruml.sgf
+      - 3-11 3:B+R round:1 sgf:2019/baron/1-JanSimara-JakubMirka.sgf
+      - 4-1 1:W+4.5 round:2 sgf:2019/baron/2-VladimirDanek-LukasPodpera.sgf
+      - 4-10 4:B+R round:1 sgf:2019/baron/1-VladimirDanek-PetrKouba.sgf
+      - 5-2 2:W+R round:2 sgf:2019/baron/2-RadekNechanicky-JanProkop.sgf
+      - 5-3 3:W+R round:4 sgf:2019/baron/4-RadekNechanicky-JanSimara.sgf
+      - 6-4 4:W+R round:4 sgf:2019/baron/4-ZbynekDach-VladimirDanek.sgf
+      - 6-5 5:W+R round:1 sgf:2019/baron/1-ZbynekDach-RadekNechanicky.sgf
+      - 6-8 6:B+R round:3 sgf:2019/baron/3-ZbynekDach-OndrejKruml.sgf
+      - 7-4 4:W+24.5 round:3 sgf:2019/baron/3-PetrCipra-VladimirDanek.sgf
+      - 9-5 5:W+R round:3 sgf:2019/baron/3-OndrejKachyna-RadekNechanicky.sgf
+      - 10-9 9:W+22.5 round:2 sgf:2019/baron/2-PetrKouba-OndrejKachyna.sgf
+  - type: tournament
+    name: Final
+    file: baron2019final.txt
+    dir: 2019/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+R round:2 sgf:2019/final/2-LukasPodpera-JanHora.sgf
+      - 2-1 1:W+R round:1 sgf:2019/final/1-JanHora-LukasPodpera.sgf
+      - 2-1 1:W+R round:3 sgf:2019/final/3-JanHora-LukasPodpera.sgf

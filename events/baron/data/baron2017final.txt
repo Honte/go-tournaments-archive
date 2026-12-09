@@ -1,0 +1,13 @@
+; TC[T171208A]
+; CL[A]
+; EV[Go Baron Title Match]
+; PC[CZ, Praha]
+; DT[2017-12-08,2017-12-09]
+; HA[h9]
+; KM[7.5]
+; TM[120]
+; CM[ (submitted by cieply)]
+;.
+;
+1 Podpera Lukas   7d CZ  APWS  3        2+/w   2+/b   2+/w    |13201914
+2 Simara Jan      6d CZ  KVaS  0        1-/b   1-/w   1-/b    |10749860

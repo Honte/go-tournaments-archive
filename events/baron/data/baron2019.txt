@@ -1,0 +1,22 @@
+; TC[T191122D]
+; CL[A]
+; EV[Go Baron Challenger 2019]
+; PC[CZ, Praha]
+; DT[2019-11-22,2019-11-24]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[Fisher time 45 min +20sec/move,AGA rules (submitted by tymak)]
+;.
+   1 Podpera Lukas                  7d CZ  APWS    9+/b    4+/w      0+    2-/w    3+/w    2+/b    2+/w     6     1 |13201914
+   2 Prokop Jan                     6d CZ  IMBA   12+/w    5+/w    3+/w    1+/b    4+/b    1-/w    1-/b     5     2 |10433654
+   3 Simara Jan                     6d CZ  KVaS   11+/b    8+/b    2-/b    5+/w    1-/b      0=      0=     3     3 |10749860
+   4 Danek Vladimir                 5d CZ  APra   10+/b    1-/b    7+/w    6+/w    2-/w      0=      0=     3     3 |10213016
+   5 Nechanicky Radek               5d CZ  SNym    6+/w    2-/b    9+/w    3-/b      0=      0=      0=     2     5 |10250196
+   6 Dach Zbynek                    4d CZ  Plze    5-/b   12+/b    8+/b    4-/b      0=      0=      0=     2     5 |10233872
+   7 Cipra Petr                     3d CZ  CPis    8-/b   11+/b    4-/b      0=      0=      0=      0=     1     7 |10249503
+   8 Kruml Ondrej                   5d CZ  Imba    7+/w    3-/w    6-/w      0=      0=      0=      0=     1     7 |10886524
+   9 Kachyna Ondrej                 3d CZ  Brno    1-/w   10+/w    5-/b      0=      0=      0=      0=     1     7 |14725876
+  10 Kouba Petr                     4d CZ  APWS    4-/w    9-/b      0=      0=      0=      0=      0=     0    10 |14533926
+  11 Mirka Jakub                    3d CZ  Plze    3-/w    7-/w      0=      0=      0=      0=      0=     0    10 |10262934
+  12 Grosser Tomas                  3d CZ  KVaG    2-/b    6-/w      0=      0=      0=      0=      0=     0    10 |10225908

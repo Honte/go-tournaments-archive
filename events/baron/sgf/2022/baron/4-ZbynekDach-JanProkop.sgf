@@ -1,0 +1,404 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[Dach 4d (B) - Prokop 6d (W)]PW[Jan Prokop]PB[Zbyněk Dach]WR[6d]BR[4d]DT[2022-11-19]EV[Go Baron ]RO[4.]PC[Prague]AN[Kotowski]RE[B+3.50]
+;B[pp]
+;W[dd]
+;B[cp]
+;W[qd]
+;B[oc]
+;W[pc]
+;B[od]
+;W[qf]
+;B[fc]C[CZBaron2 [-\]: Zdravím vas u 4. kola Go barona, přenáší Tereza Kotowski :)
+]
+;W[cf]
+;B[dc]
+;W[cc]
+;B[cb]
+;W[ec]
+;B[db]
+;W[eb]
+;B[ed]
+;W[fb]
+;B[cd]
+;W[de]
+;B[bd]
+;W[gc]C[tvojemama [?\]: zdravíme z diváckých křesílek a děkujeme za přenos!
+]
+;B[pe]C[tvojemama [?\]: ještě teda prosíme o zápis barev do "Informace o hře"
+]
+;W[qe]
+;B[jc]
+;W[hf]C[SImasakrzz [?\]: Zdar prenasecko, diky za super job :)
+]
+;B[jf]C[CZBaron2 [-\]: Není zač :) Hraji go už 13 let, ale nikdy jsem ještě na turnaji nepřenášela :)
+]
+;W[eq]C[SImasakrzz [?\]: To bude chtit oslavit poradne vecer ;)
+]
+;B[do]
+;W[hq]C[SImasakrzz [?\]: Jen jsou prohozene tridy hracu fyi
+CZBaron2 [-\]: Už jsem to opravila, díky :)
+]
+;B[ck]
+;W[qq]
+;B[pq]
+;W[qp]
+;B[po]
+;W[qo]
+;B[qn]
+;W[rn]
+;B[qm]
+;W[rm]
+;B[ql]
+;W[kq]
+(;B[kp])
+(;B[hp]
+;W[gq]
+;B[iq]
+;W[ir]
+;B[ip]
+;W[jr]
+;B[kp]
+;W[lp]
+;B[lo]
+;W[ko]
+;B[jp]
+;W[mo]
+;B[ln]
+;W[mq]
+;B[mn]
+;W[no]
+;B[nn]
+;W[fo]C[CZBaron2 [-\]: W 39min, B 42min
+]
+;B[fp]
+;W[ep]
+;B[hn]
+;W[gn]
+;B[hm]
+;W[pi]
+;B[oi]
+;W[oh]
+;B[nh]
+;W[oj]
+;B[ni]
+;W[qj]
+;B[og]
+;W[nl]
+;B[nk]
+;W[ok]
+;B[mk]
+;W[on]
+;B[om]
+;W[oo]
+;B[pn]
+;W[ol]
+;B[nm]
+;W[ml]
+;B[rl]
+;W[ph]
+;B[qr]
+;W[rr]
+;B[rq]
+;W[rp]
+;B[sr]
+;W[sq]
+;B[rs]
+;W[ss]
+;B[pg]
+;W[qg]
+;B[sr]
+;W[ng]
+;B[rq]
+;W[mg]
+;B[sp]
+;W[lc]
+;B[md]
+;W[ld]
+;B[le]
+;W[jd]
+;B[mc]
+;W[ic]
+;B[ke]
+;W[jb]
+;B[lh]C[CZBaron2 [-\]: W 19min, B 33min
+]
+;W[ci]C[SIkachnak [?\]: kinda unsatisfactory trade for w this bottom right
+]
+;B[di]
+;W[dj]
+;B[cj]
+;W[ei]
+;B[dh]
+;W[ch]
+;B[eh]
+;W[ej]
+;B[fh]
+;W[dl]C[siskin5: P15 funguje, že?
+]
+;B[cl]
+;W[gi]
+;B[gh]
+;W[hh]C[tymak [2d?\]: P15 - O14?
+]
+;B[hg]C[siskin5: atari...
+]
+;W[cm]
+;B[bm]
+;W[hi]
+;B[gg]
+;W[ig]
+;B[if]C[siskin5: J11?
+siskin5: Aha, asi ne.
+]
+;W[jh]
+;B[he]
+;W[fe]
+;B[jg]
+;W[ih]
+;B[ff]
+;W[mh]
+;B[mi]
+;W[li]
+;B[ki]
+;W[lj]
+;B[lk]
+;W[kj]
+;B[kh]
+;W[lg]
+;B[kg]C[CZBaron2 [-\]: W 6min, B 15min
+]
+;W[ge]
+;B[gf]C[alka [?\]: p15
+]
+;W[jl]
+;B[kk]C[tomason [2d?\]: Zbynek is doing great
+]
+;W[jk]
+;B[jj]
+;W[ij]
+;B[ji]
+;W[dm]
+;B[cn]
+;W[jn]
+;B[kn]
+;W[gl]
+;B[gp]
+;W[dr]
+;B[eo]
+;W[hl]
+;B[fi]
+;W[fj]
+;B[dk]
+;W[el]
+;B[fn]
+;W[fm]
+;B[en]
+;W[gm]
+;B[cr]
+;W[go]
+;B[jo]
+;W[cq]
+;B[bq]
+;W[dq]
+;B[br]
+;W[oe]
+;B[pd]
+;W[pf]
+;B[qc]
+;W[rc]
+;B[pb]
+;W[rb]C[CZBaron2 [-\]: W 30s, B 4min
+Pig [4d?\]: nee, to je skody
+]
+;B[ne]
+;W[of]C[Pig [4d?\]: ale furt asi jeste aspon tesne
+]
+;B[sj]
+;W[si]
+;B[sk]
+;W[rj]
+;B[qb]
+;W[ra]
+;B[nr]
+;W[mr]
+;B[ds]
+;W[fr]
+;B[jm]
+;W[bl]
+;B[bn]
+;W[ek]
+;B[bk]
+;W[bj]
+;B[al]
+;W[be]
+;B[bc]
+;W[ef]
+;B[bg]
+;W[cg]
+;B[bf]
+;W[ce]
+;B[ae]
+;W[nq]
+;B[or]
+;W[lb]
+;B[mb]
+;W[hd]C[tomason [2d?\]: Mně se zdá, že Zbynďa je na tom líp?
+Wulfiii [?\]: programu taky
+Pig [4d?\]: ja to vidim na pulbodak a bojim se, ze Janek zvladne koncovku lip
+]
+;B[es]C[Pig [4d?\]: je to skoda, vypadalo to moc dobre dlouho
+]
+;W[fs]
+;B[kd]
+;W[kc]
+;B[ri]
+;W[sh]
+;B[ie]C[Pig [4d?\]: ale jeste neni nic ztraceno :)
+]
+;W[rk]
+;B[sl]
+;W[bh]
+;B[af]C[Pig [4d?\]: furt mam pocit, ze je to zatim tesne pro Zbyndu
+Bartolomej [1k?\]: go Zbynek go!
+]
+;W[ho]
+;B[in]
+;W[mf]
+;B[me]
+;W[fq]
+;B[pk]
+;W[pl]
+;B[qk]
+;W[pj]
+;B[kl]C[Pig [4d?\]: Wulfiii: o kolik to ten program pocital?
+]
+;W[ii]C[tvojemama [?\]: jaj, tohle bylo velky
+Wulfiii [?\]: o 2 body jestli tomu dobře rozumím
+]
+;B[op]
+;W[np]C[Pig [4d?\]: jo, to by mohlo byt, tak to hlavne udrzet
+]
+;B[rh]
+;W[sg]
+;B[eg]
+;W[dg]
+;B[lf]
+;W[nj]
+;B[mj]
+;W[ns]
+;B[os]
+;W[ms]
+;B[aj]C[moyoman [?\]: Velmi napinave.
+tomason [2d?\]: chce to Radkovo ko
+]
+;W[bi]
+;B[la]
+;W[ka]
+;B[ma]
+;W[nf]C[tvojemama [?\]: ty tempa tomu cernemu utikaji
+]
+;B[id]
+;W[lm]C[moyoman [?\]: R19 je taky sente, ne?
+tvojemama [?\]: uz ztratildva body
+tvojemama [?\]: jj
+tvojemama [?\]: uz je na nej cas
+]
+;B[il]
+;W[ik]
+;B[im]C[tvojemama [?\]: R19, vhodit J8 a pak e19
+]
+;W[qa]
+;B[pa]
+;W[rg]
+;B[je]
+;W[jc]
+;B[ll]
+;W[mm]C[tvojemama [?\]: K3?
+]
+;B[em]C[tvojemama [?\]: ne, to nic neni
+]
+;W[ea]C[tomason [2d?\]: E7 cool
+tvojemama [?\]: 1 bod gote, nahore byly dva
+tvojemama [?\]: ne?
+olicek [?\]: Hore byli 2/3
+]
+;B[ca]C[Pig [4d?\]: nahore je figl
+Pig [4d?\]: ano, musel takto
+tvojemama [?\]: hh, aha :-D
+sheery [?\]: Hodne hezky :)
+]
+;W[jq]C[Pig [4d?\]: ale nejbolestivejsi jsou ta neodehrana tempa :(
+]
+;B[io]
+(;W[er])
+(;W[cs]
+;B[bs]C[tvojemama [?\]: 3 body :-(
+]
+;W[gk]
+(;B[dn])
+(;B[dp]
+;W[dn]
+(;B[ah]
+;W[ai]
+;B[ak])
+(;B[ai]
+;W[ah]
+;B[ak]
+;W[bp]
+;B[co]
+;W[er]
+;B[cs]
+;W[da]
+;B[ad]
+;W[ag]
+;B[km]
+;W[oq]
+;B[pm]
+;W[]
+;B[]C[CZBaron2 [-\]: B + 3,5
+Bartolomej [1k?\]: wow
+moyoman [?\]: Parada.
+tvojemama [?\]: wow! super
+Pig [4d?\]: b je black?
+decros [3d\]: wow
+decros [3d\]: gg
+tomason [2d?\]: b je bílý?
+Bartolomej [1k?\]: black?
+tvojemama [?\]: ugh
+tymak [2d?\]: nevyhrál tím náhodou i čeného koně?
+CZBaron2 [-\]: Vyhrál Zbyněk
+sheery [?\]: Zbynek
+Wulfiii [?\]: černý :D
+Pig [4d?\]: joooooooo
+moyoman [?\]: Parada.
+Pig [4d?\]: Zbynek je korec
+moyoman [?\]: :D
+tomason [2d?\]: gratuluju
+tvojemama [?\]: hej, to byl moment posledniho napeti :-D
+sheery [?\]: Ccz od tahu 216 si drzel 2-3 body naskok pote co trochu ztratil
+Bartolomej [1k?\]: koně už Zbyněk měl předtím
+tomason [2d?\]: korec, to je po plzeňsky?
+Bartolomej [1k?\]: to bylo napínavý teda!
+tvojemama [?\]: ted ma double koně
+decros [3d\]: co koně, jede si hezky pro zlato :)
+Wulfiii [?\]: to zase nepřehánějme :P
+tvojemama [?\]: :-)
+tvojemama [?\]: skvely hry dneska
+Bartolomej [1k?\]: gratulace tátovi! Bártík
+tvojemama [?\]: diky za prenos!!
+CZBaron2 [-\]: Děkujeme za pozornost :)
+Wulfiii [?\]: díky za přenos!
+CZBaron2 [-\]: :)
+Pig [4d?\]: tomason: to je asi 20 let stara historie, hrali jsme tichou postu, Zbynek poslal Zbynek je borec a nakonec vylezlo, Zbynek je korec, nebo spise Korec :)
+Bartolomej [1k?\]: když vyhraje zlato, může mít zároveň i koně? :-D
+Pig [4d?\]: Joaskim Korec byl tehdy jeden zajimavy hrac
+tvojemama [?\]: :-))
+Bartolomej [1k?\]: :D
+tvojemama [?\]: kun je podle rozdilu ratingu, takze muze byt cim dal vetsi kun
+Pig [4d?\]: jasne, muze shrabnout oboji ;)
+sheery [?\]: Pig ... hrac ktery imho stale dluzi knihy cajovne
+Pig [4d?\]: :DDD
+sheery [?\]: teda knihovne - aspon naposledy kdyz jsem koukal, ale knihovna ma dluzniku hodne
+]
+;W[]TW[fa][ga][ha][ia][ja][sa][gb][hb][ib][kb][sb][fc][hc][sc][ed][fd][gd][rd][sd][ee][re][se][df][rf][sf][og][pg][qh][rh][qi][ri][gj][hj][fk][hk][fl][mp][lq][gr][hr][kr][lr][gs][hs][is][js][ks][ls]TB[aa][ba][na][oa][ab][bb][nb][ob][ac][cc][nc][pc][nd][hf][kf][fg][li][kj][lj][bl][am][rm][sm][an][jn][rn][sn][ao][bo][ko][qo][ro][so][ap][bp][qp][rp][aq][qq][sq][ar][pr][rr][as][ps][qs][ss])))))

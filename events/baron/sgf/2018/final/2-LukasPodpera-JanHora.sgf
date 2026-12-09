@@ -1,0 +1,425 @@
+(;CA[utf-8]FF[4]ST[2]RU[AGA]OT[1x30 byo-yomi]C[Dominikaa\: Ahoj, oba střízliví?
+CZBaron1 [-\]\: Lukáš na místě, Honza ještě ne
+CZBaron1 [-\]\: a Lukáš vypadá střízlivý
+]
+AP[CGoban:3]SZ[19]GM[1]GN[Podpěra (b) - Hora, Czech Go Baron title match]RO[2]
+DT[2018-12-15]PC[The KGS Go Server at http\://www.gokgs.com/]PB[Lukáš Podpěra]
+BR[7d]PW[Jan Hora]WR[6d]KM[7.5]TM[3600]RE[W+16.5]MULTIGOGM[1]
+;B[qd];W[dc];B[pq];W[dp];B[nd];W[po];B[qo];W[qn];B[qp];W[pm];B[cq];W[cp];B[dq];W[ep]
+;B[fq]C[human [6d\]\: this one?
+CZBaron1 [-\]\: i think so, yes
+Veedee [-\]\: Bots with their early sansan invasions have terrible influence
+Veedee [-\]\: But Lukas liked corners even before
+human [6d\]\: sure, the ladder is good for b, but...
+human [6d\]\: maybe w can just extend to g2
+human [6d\]\: unfortunately its like midnight here, but i'm at least going to see how w handles this
+]
+;W[cf];B[ic];W[qf]C[human [6d\]\: this move also aims at e3
+human [6d\]\: in addition to being the usual move to set up r17
+Veedee [-\]\: how about q11 ladder breaker?
+human [6d\]\: q11 actually doesn't break the ladder, but yes b could think about something like that
+]
+;B[pi]C[human [6d\]\: theres no guarantee that w will even want to capture the f3 stone in exchange for giving b an extra move
+Veedee [-\]\: human\: it is important to learn ladder ;)
+CZBaron1 [-\]\: today b also brought some chocolate for himself
+human [6d\]\: i must have looked at r11 instead
+]
+;W[qc];B[pd];W[rd];B[re];W[rc];B[qe];W[ob];B[nb];W[oc];B[nc];W[rf];B[se];W[pc];B[nf]
+C[to1al [7k?\]\: Ahoj!
+CZBaron1 [-\]\: ahoj
+human [6d\]\: i don't like leaving stones behind, so i would yolo it and run out. pretty sure that real players don't do that though
+sloth [4d\]\: leela would play o13 now
+human [6d\]\: maybe leela finally learned what a ladder is
+sloth [4d\]\: its not about the ladder \:)
+sloth [4d\]\: r11 afterwards if black extends, the exchange leaves terrible aji
+Veedee [-\]\: to try and save r14 stones seems unreasonable, so sacrifice them with aji is necessary.
+]
+;W[qj];B[qi];W[ri];B[pj];W[rj];B[ql];W[rl]C[Veedee [-\]\: sá
+Veedee [-\]\: 8
+Veedee [-\]\: s8 very quickly, so Jan must have expected this
+]
+;B[rm]C[sloth [4d\]\: black is preparing s12
+];W[rn]C[sloth [4d\]\: but it loses a lot locally .. and sente.
+]
+;B[qk];W[rk];B[qm];W[sm];B[ol];W[pf]C[to1al [7k?\]\: Do w have chocolate as well?
+scurge [?\]\: Looking good for w \:O
+]
+;B[oe]C[CZBaron1 [-\]\: to1al\: yes, w has a leftover table from yesterday
+scurge [?\]\: Q4
+]
+;W[pp];B[qq];W[np]C[CZBaron1 [-\]\: clock\: w 36 min, b 46 min
+];B[nr];W[dk];B[bq]
+;W[gc]C[elsky\: invasion on the left?
+];B[he]C[Veedee [-\]\: We were afraid that the match could end 3-0 as last 2 years, after first game we got released, now we could be afraid again  ;)
+Veedee [-\]\: White is good
+]
+;W[ib]C[elsky\: \:-)
+];B[jb]C[lvt [5d\]\: even without the left side white is ahead
+]
+;W[ig]C[lvt [5d\]\: oh
+lvt [5d\]\: timing?
+lvt [5d\]\: aims at j16
+];B[dd]C[Omicron [2d\]\: Ah you probe me? I'll probe you!
+lvt [5d\]\: hard to respond
+Omicron [2d\]\: E17?
+lvt [5d\]\: B can turn the tables now and eat chocolate
+]
+;W[cd];B[ec]C[ctdogpdf\: b has a good game
+];W[de];B[ed];W[db];B[ee];W[eb];B[eg]
+;W[ef];B[ff];W[df];B[fh]C[ctdogpdf\: oh
+Veedee [-\]\: w has many interesting ways now. E.g. g15 to capture 4 stones
+ctdogpdf\: b decided to let the 4 stones
+]
+;W[jc]C[ctdogpdf\: he can sac in sente to attack j13
+Veedee [-\]\: Saving the middle stone is probably more important
+ctdogpdf\: w sabaki
+]
+;B[jd];W[kc];B[hb]C[CZBaron1 [-\]\: sorry for delay, w was writing an email on my computer
+ctdogpdf\: "i forgot my ai, can you solve this for me ?"
+]
+;W[ge]C[CZBaron1 [-\]\: well, he accidentally drowned his phone this morning, so there's that
+ctdogpdf\: he put it on vibrate ^^
+Veedee [-\]\: ctd... is experienced  ;)
+ctdogpdf\: i prefer gerbils
+scurge [?\]\: W is playing very well
+ctdogpdf\: this is pretty complicated
+]
+;B[gd];W[hd];B[gf]C[YZ1509 [4d\]\: youngsters, realy stop taking your phone to all places especially the bathtub
+]
+;W[ie];B[fe];W[id];B[hc];W[gb];B[ia]C[sloth [4d\]\: generation digital addicts
+ctdogpdf\: how do you film your sextape otherwise ?
+]
+;W[kb];B[ka]C[ctdogpdf\: w got a ko, looks like a success
+YZ1509 [4d\]\: yes white is ahead
+ctdogpdf\: but b has threats ?
+]
+;W[ga]C[sloth [4d\]\: w doesnt need much compensaion
+JustRollin\: what about m18 ?
+Mukti [3d\]\: Very expensive ko to lose for white, he must be very careful.
+sloth [4d\]\: this ko is in black's only meaningful framework
+]
+;B[ha];W[la];B[if];W[je];B[jf]C[ctdogpdf\: oh
+];W[ke]C[ctdogpdf\: all in
+];B[lb]
+;W[ja]C[YZ1509 [4d\]\: t8?
+ctdogpdf\: p6 ?
+YZ1509 [4d\]\: yes p6 is biggest
+];B[sl]
+C[ctdogpdf\: bigger so save it for later ? \:)
+];W[sk];B[ka];W[kf]C[ctdogpdf\: take
+]
+;B[ma];W[jg];B[hf]C[ctdogpdf\: at leat b has sente
+CZBaron1 [-\]\: clock\: w 9 min, b 23 min
+sloth [4d\]\: this whole black area turned into less than 10 points ...
+elsky\: looks líke w's success anyway
+YZ1509 [4d\]\: nice keshi by white
+Veedee [-\]\: B has 25 points altogether
+]
+;W[lh]C[YZ1509 [4d\]\: but topright and rightside are still very small, barely alive
+ctdogpdf\: time to mess with left side ?
+YZ1509 [4d\]\: white 34 points made 
+sloth [4d\]\: but they live
+]
+;B[nh]C[ctdogpdf\: so calm
+YZ1509 [4d\]\: se says everything dead now
+Veedee [-\]\: p19 s19 ?
+ctdogpdf\: yeah i heard se last rehab didnt go well
+sloth [4d\]\: yes, p19 s19 lives
+]
+;W[ji]C[ctdogpdf\: q11 is safe now
+ctdogpdf\: o5 ?
+];B[cg];W[dg];B[dh];W[ch];B[ci]
+;W[bg];B[bh];W[di];B[cg];W[eq];B[er];W[ch];B[lg];W[mg]C[ctdogpdf\: hm
+];B[cg];W[fr]
+C[Dino9 [-\]\: Who is ahead?
+ctdogpdf\: w has komi
+];B[gr];W[ch];B[lf];W[mf];B[cg]
+;W[fp]C[Veedee [-\]\: B destroyed his right side connection
+];B[ch];W[gq];B[fs]
+;W[ng];B[og]C[ctdogpdf\: and bottom left in trouble too
+];W[of];B[mh]C[hvk [-\]\: o15 m11 p16 l12 n15 o14 
+ctdogpdf\: b had a really nice position 50 moves ago
+hvk [-\]\: o15 m11 l12 p16 
+]
+;W[me];B[ne];W[le]C[Dino9 [-\]\: Why not extend? Now he can't kill
+];B[rh];W[oh]
+C[Veedee [-\]\: I always prefered white. Now it is unclear.
+];B[pg];W[ni]C[sloth [4d\]\: i dont understand why white didnt just extend at b14 when b attached there
+Veedee [-\]\: I understand. W is fighter
+sloth [4d\]\: black can destroy everything up to a18 in sente
+]
+;B[ph];W[bf]C[ctdogpdf\: lol
+Veedee [-\]\: can not ;)
+sloth [4d\]\: well, white came back
+sloth [4d\]\: but this black ponnuki shape is powerful
+ctdogpdf\: d2 still there
+]
+;B[bk]C[sloth [4d\]\: the white f4 ponnuki might not do anything
+Veedee [-\]\: with tis ko at d2 w can later do a lot, e.g. save q14.
+]
+;W[hr];B[fq];W[ei];B[eh];W[fr]C[sloth [4d\]\: q14 died in the process of this ko trade ..
+ctdogpdf\: and q14 is only 15 points
+ctdogpdf\: corner much bigger
+]
+;B[cc];W[cb];B[fq]C[sloth [4d\]\: even if white gets f2 g1 b4 this corner is still not dead
+]
+;W[mq]C[CZBaron1 [-\]\: clock\: w 2 min, b 17 min
+CZBaron1 [-\]\: (Fischer time, +30s bonus per move)
+mwyy [2d?\]\: n8 is big to w ?
+cheater [7d\]\: w seems still ahead, but not too much
+]
+;B[hq];W[fr]C[miao [8d\]\: where did Lukas go wrong?
+trifon [8k\]\: k10 
+sloth [4d\]\: adding more stones to r8
+]
+;B[bd]C[cheater [7d\]\: on top for sure
+];W[bc];B[fq]C[miao [8d\]\: at r8 and d16?
+scurge [?\]\: Last 50 moves went pretty badly for w
+Veedee [-\]\: yes
+]
+;W[sq]C[cheater [7d\]\: what
+miao [8d\]\: haha
+cheater [7d\]\: g4 in 1s
+Veedee [-\]\: so should w have played that passive b14 ?
+miao [8d\]\: t3 is a funny one
+miao [8d\]\: but honestly white has not brilliant threat left
+]
+;B[gp];W[rr];B[mr];W[kq]C[ctdogpdf\: left side is in a ditch
+trifon [8k\]\: q9 q8 p9 o9 p10 p11 n11 
+]
+;B[lr]C[cheater [7d\]\: n15 was bad for white, should have played o15, and white used the ko on bottom bad now
+]
+;W[jq]C[miao [8d\]\: yes
+cheater [7d\]\: d11 combination was fine imo
+miao [8d\]\: k3 lol
+cheater [7d\]\: black can just live with r2
+miao [8d\]\: yes
+trifon [8k\]\: h7 d7 h11 
+ctdogpdf\: so w has sente ?
+]
+;B[qr]C[miao [8d\]\: whites shape is a mess
+sloth [4d\]\: there is a difference between "can live" and "is alive"
+]
+;W[cl]C[miao [8d\]\: it is alive^^
+ctdogpdf\: the difference is the first word ?
+cheater [7d\]\: n11 biggest
+]
+;B[mo];W[lq]C[sloth [4d\]\: for a moment i wanted to cut at l4
+sloth [4d\]\: then i remembered ladders are a thing
+miao [8d\]\: o5?
+]
+;B[no]C[Tyranosaur [22k?\]\: not for sloths they're not
+];W[om]C[ctdogpdf\: w is in trouble
+miao [8d\]\: but black is giving white a chance like this
+miao [8d\]\: o11 was much safer i think
+ctdogpdf\: theres a stone at o11
+miao [8d\]\: also the shapeweakness would have stayed a burden
+hopeful [-\]\: n11
+miao [8d\]\: n11
+trifon [8k\]\: n7 l8 
+cheater [7d\]\: somehow, the game is still turnable for white 
+]
+;B[nm];W[nl]C[hopeful [-\]\: danger! r8
+ctdogpdf\: lol
+];B[pl];W[op];B[mm]C[miao [8d\]\: o11<ß
+miao [8d\]\: *n11
+ctdogpdf\: lol
+]
+;W[nk]C[ctdogpdf\: w has a plan
+miao [8d\]\: oh yes
+cheater [7d\]\: this was not good for black
+miao [8d\]\: this is big trouhbe
+miao [8d\]\: *trouble
+sloth [4d\]\: doesnt look possible to surround white
+ctdogpdf\: but looks possible to surround b
+cheater [7d\]\: i guess black is still over 50%, but definitely not 90% as a few moves ago
+]
+;B[oi]C[lvt [5d\]\: but n5 group's gonna pay
+trifon [8k\]\: n11 
+AWPH [2d\]\: k6
+]
+;W[jn]C[cheater [7d\]\: K6
+trifon [8k\]\: k9 
+trifon [8k\]\: m10 
+];B[li]C[trifon [8k\]\: m9 
+miao [8d\]\: suddenly black is ok
+]
+;W[kh]C[ctdogpdf\: iz ?
+];B[mj]C[lvt [5d\]\: w is captured
+sloth [4d\]\: i didnt see n10 \:/
+sloth [4d\]\: i guess k6 will make less points than n10 
+ctdogpdf\: still work to do
+lvt [5d\]\: I feel bad for W
+]
+;W[sh]C[hopeful [-\]\: t12 looks crazy timing
+ctdogpdf\: sente eye for w ?
+];B[rg]
+C[hopeful [-\]\: or not
+ctdogpdf\: ornot
+cheater [7d\]\: hmm black could have thrown in
+AWPH [2d\]\: yes \:)
+cheater [7d\]\: now w can connect in sente
+cheater [7d\]\: sente in order to save R14 stones
+cheater [7d\]\: which is not a big sente \:)
+]
+;W[bl];B[fc]C[profan [5k\]\: could you click the sequence with shift+click ?
+];W[gn]
+;B[bo];W[gj]C[luffa [7k\]\: what about the time please ?
+];B[cn]C[CZBaron1 [-\]\: w 1 min, b 9 min
+luffa [7k\]\: thx
+miao [8d\]\: white´s boy is huuuge
+miao [8d\]\: not
+ctdogpdf\: time is running out, every breath you take just brings you closer to death
+]
+;W[en];B[dm]C[miao [8d\]\: msiclick?
+profan [5k\]\: so dont breath ^^
+sloth [4d\]\: t11 tenuki t13 t14 r13 r12 o10 n11 q9 p9 p10 
+]
+;W[el]C[miao [8d\]\: lol
+];B[hn]C[ctdogpdf\: cant you just p10 directly ?
+sloth [4d\]\: works in any order
+]
+;W[hm];B[gm]C[ctdogpdf\: w should know theres no point in the center
+];W[fm];B[im]
+C[AWPH [2d\]\: I guess he was aiming at closing the center using m8 aji
+profan [5k\]\: w is making 2 eyes in centre ^^
+]
+;W[ho];B[hl];W[kl];B[lk]C[ctdogpdf\: this is troublesome
+hopeful [-\]\: play the ko?
+ctdogpdf\: no ko
+hopeful [-\]\: oh
+]
+;W[go]C[profan [5k\]\: how many eyes for s10?
+ctdogpdf\: groupe borgne
+];B[jk]C[profan [5k\]\: dans le pays des aveugles, tous les borgnes sont roi ^^
+]
+;W[jl]C[ctdogpdf\: isnt that a dcd song ?
+AWPH [2d\]\: h10
+profan [5k\]\: Balzac quote je crois
+]
+;B[hj];W[ik]C[ctdogpdf\: proverb comes from antic greece
+ctdogpdf\: apparently
+profan [5k\]\: proberbs are older than antic greece i bet ^^
+]
+;B[hk];W[gi];B[jj];W[ij]C[ctdogpdf\: probably
+];B[il];W[ii]C[luffa [7k\]\: "sauf dans le noir"
+]
+;B[jm];W[km];B[kn];W[ln]C[hopeful [-\]\: res?
+YZ1509 [4d\]\: The fact that Rutger Hauer could do that in blind fury doesn't mean that the french can do the same
+]
+;B[ko]C[ctdogpdf\: french can do anything
+];W[lo]C[ctdogpdf\: we are just too lazy to do it
+]
+;B[io];W[nj]C[YZ1509 [4d\]\: so black wins?
+];B[mi];W[ml];B[ll];W[lm]C[liusasori [5d\]\: Dans le royaume des cyclopes, les borgnes sont aveugles.
+AWPH [2d\]\: o6
+miao [8d\]\: f7
+to1al [7k?\]\: Ahoj, prvni kolo vyhrala Ada proto Dite a Anezka porazila Janu
+ctdogpdf\: flip the board
+profan [5k\]\: a cyclope peut pas etre borgne ou aveugle?
+]
+;B[fl];W[fk];B[gl]C[ctdogpdf\: il peut etre ce qu'il veut apparement
+];W[hp];B[em]
+;W[gq];B[fn]C[SImasakrzz\: heh?
+];W[mp]C[hopeful [-\]\: heh = when you have to realize there are languages other than english
+ctdogpdf\: this game is just crazy
+]
+;B[gp]C[profan [5k\]\: crazy good or crazy bad?
+Veedee [-\]\: d4 or d9 will die
+]
+;W[fo]C[hopeful [-\]\: can crazy be bad?
+CZBaron1 [-\]\: w clock beeped for the first time
+ctdogpdf\: when it involves murder, crazy is always good
+CZBaron1 [-\]\: w 39s, b 1 min
+]
+;B[hi];W[gh]C[Dino9 [-\]\: So it's gonna be a time festival
+];B[hh]C[ctdogpdf\: ?
+]
+;W[bj];B[cj];W[ck];B[hg]C[SImasakrzz\: @Veedee or both \:D
+AWPH [2d\]\: h13 should have been in j2, imho
+CZBaron1 [-\]\: w acting quite stressed, b looks calm
+liusasori [5d\]\: how much is byoyomi ?
+CZBaron1 [-\]\: 30s bonus, added each move
+liusasori [5d\]\: ok fisher clock
+]
+;W[fi];B[ip];W[gq];B[aj]C[ctdogpdf\: so if you play enough moves fast enough you can go back to the original time ?
+Veedee [-\]\: f11 was blunder
+liusasori [5d\]\: yes
+Dino9 [-\]\: It's a ko
+Veedee [-\]\: a11 should be first
+]
+;W[ak];B[gp]C[Dino9 [-\]\: It would have been same imo with a11
+];W[or];B[oq];W[gq]
+;B[ai];W[bp];B[ap];W[bn]C[ctdogpdf\: ?
+liusasori [5d\]\: desperate
+Dino9 [-\]\: Just a new heavier ko
+]
+;B[co]C[Dino9 [-\]\: Or that
+];W[cm];B[dn];W[an];B[gp];W[ao]C[ctdogpdf\: all in
+]
+;B[aq];W[gq]C[Dino9 [-\]\: W might be winning or its very close
+];B[am];W[bm];B[gp]
+C[ctdogpdf\: w has double ko
+Veedee [-\]\: not depending on this 40 points ko ?  ;)
+liusasori [5d\]\: b has big threats
+]
+;W[gg]C[liusasori [5d\]\: like p6
+Veedee [-\]\: no double ko
+Dino9 [-\]\: Of course but it's not a single ko
+liusasori [5d\]\: simple ko
+Dino9 [-\]\: Something like 1,33 step \:)
+]
+;B[fg];W[gq]C[ctdogpdf\: but w wins g3 then f7 is painful
+];B[on]C[ctdogpdf\: w f2 then d2 f7 miai ?
+]
+;W[pn];B[gp];W[qg];B[qh];W[gq]C[emilescu [4k\]\: t14?
+liusasori [5d\]\: i don't see next b big threats now..
+ptitlou [2d\]\: c15 ?
+ctdogpdf\: b15
+liusasori [5d\]\: small and not even killing directly
+ctdogpdf\: nothing kills
+]
+;B[fr]C[liusasori [5d\]\: now w can play f7
+];W[iq];B[oa]C[liusasori [5d\]\: but he rather being safe
+ctdogpdf\: can someone clean up ? there's blood all over the board...
+]
+;W[qa]C[Veedee [-\]\: w is ahead
+ctdogpdf\: f7 so big
+ctdogpdf\: no ketchup now
+]
+;B[ro];W[so];B[eo];W[kr];B[os];W[jo];B[fb];W[jp];B[lc];W[kd];B[rb];W[sb]C[liusasori [5d\]\: kill ?
+liusasori [5d\]\: no impossible
+ctdogpdf\: doesnt work does it ?
+]
+;B[sd]C[liusasori [5d\]\: just sente yose
+];W[ra]C[cheater [7d\]\: w leading 10+
+]
+;B[sc]C[ctdogpdf\: thats huge
+];W[qb];B[in];W[ea];B[fa];W[kk];B[kj];W[ki];B[lj]
+;W[ls];B[ms];W[ks];B[ok];W[mn];B[si]C[liusasori [5d\]\: w around 74.5 b around 60 in my count
+]
+;W[nq];B[pr];W[ag];B[dl];W[ek];B[dj];W[ej];B[do];W[qs];B[rq];W[sp];B[sg];W[ih]C[luffa [7k\]\: yes around that
+ctdogpdf\: lol
+]
+;B[hs];W[is];B[md];W[pa];B[cr];W[gs];B[ps];W[sr];B[rs]C[cheater [7d\]\: they play too fast?
+]
+;W[hs];B[na]C[liusasori [5d\]\: 30s fisher time
+cheater [7d\]\: some strange moves
+ctdogpdf\: wont change the result anyway
+]
+;W[od]C[cheater [7d\]\: i wonder if scribe is managing to put the correct order
+]
+;B[sh];W[sn];B[oj];W[nn];B[bi];W[bk];B[sj];W[sl];B[gk];W[mk];B[oh]C[CZBaron1 [-\]\: i hope so
+]
+;W[ss];B[qs];W[rp]C[Veedee [-\]\: he is very u
+];B[ah];W[ld];B[];W[]TB[br][ib][ga]
+[ja][la][gb][mb][gc][mc][fd][ge][pe][of][pf][qf][rf][sf][qg][pk][fm][hm][en][ar]
+[dr][or][as][bs][cs][ds][es][ns]TW[no][oo][gp][kp][rb][hq][ir][jr][js][aa][ba][ca]
+[da][lp][sa][ab][bb][pb][ac][cc][ad][bd][jd][ae][be][ce][af][lf][kg][lg][jh][nm]
+[fj][al][am][mm][kn][on][ko][mo]C[Veedee [-\]\: superb scribe
+CZBaron1 [-\]\: W+16.5
+luffa [7k\]\: thx Baron
+CZBaron1 [-\]\: 2-0 for Hora, most unexpected
+CZBaron1 [-\]\: next game scheduled in 2 hours
+to1al [7k?\]\: Thx
+])

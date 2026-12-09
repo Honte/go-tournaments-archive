@@ -1,0 +1,13 @@
+; TC[T121207A]
+; CL[A]
+; EV[Go Baron Title Match]
+; PC[CZ, Praha]
+; DT[2012-12-07,2012-12-09]
+; HA[h9]
+; KM[7.5]
+; TM[100]
+; CM[ (submitted by cieply)]
+;.
+;
+1 Silt Ondrej   6d CZ  AKun  3       2+/b   2-/w   2+/b   2+/w    |10337481
+2 Hora Jan      6d CZ  APra  1       1-/w   1+/b   1-/w   1-/b    |10401083

@@ -1,0 +1,523 @@
+(;CA[utf-8]FF[4]ST[2]RU[AGA]OT[1x30 byo-yomi]AP[CGoban:3]SZ[19]GM[1]GN[Czech Go Baron Title match (Podpera 7d (w) - Hora 6d (b))]
+EV[Czech Go Baron Title match (Hora 6d - Podpera 7d )]RO[3]DT[2019-12-21]PC[The KGS Go Server at http\://www.gokgs.com/]
+PB[Jan Hora]BR[6d]PW[Lukas Podpera]WR[7d]KM[7.5]TM[3600]RE[W+R]US[sheeryjay]MULTIGOGM[1]
+;B[pq];W[dd];B[pc];W[dp];B[fc];W[qe];B[nd]C[CZBaron1 [-\]\: Welcome to the 3rd round of Czech Baron tournament where players compete who wins 2 or 1 ounces of gold.
+]
+;W[ec];B[fd];W[df]C[CZBaron1 [-\]\: It is best of 5 with 3rd game already being a match point with Lukas having won previous 2 games.
+]
+;B[cq];W[cp];B[dq];W[ep];B[fr];W[qo];B[qj]C[CZBaron1 [-\]\: Lukas is in business attire, Jan in a blue shirt. Both in deep concentration.
+to1al [?\]\: Maybe some photos on FB?
+CZBaron1 [-\]\: which page should I use?
+KA0S [2d\]\: I feel a bit conflicted for this game, I want Lukas to perform well as he is NGD teacher, but then again I want to see more games from him \:D
+CZBaron1 [-\]\: I made photos during the morning game with my smartphone.
+]
+;W[ql]C[Muttley [-\]\: Is there a live stream of the game?
+];B[qd]C[CZBaron1 [-\]\: This is the live stream ;-).
+to1al [?\]\: Go group, but the players names should be tagged as well
+CZBaron1 [-\]\: There is no camera afaik. Unlike some of the previous years.
+to1al [?\]\: https\://www.facebook.com/groups/385201764892090/
+]
+;W[rq];B[dk]C[CZBaron1 [-\]\: welp \:-(
+CZBaron1 [-\]\: I hate branches in transcriptions >_<
+]
+;W[ci]C[Shamash [?\]\: just cut it
+CZBaron1 [-\]\: Not possible in a demonstration game, only offline
+CZBaron1 [-\]\: That's what's so disturbing about it - it should be possible, but is not
+]
+;B[gq];W[jd]C[KA0S [2d\]\: is WMS still in charge of developing kgs? maybe could send that as developement idea.. though I guess it has been mentioned about million times already and kgs isn't under active developement anymore
+ben0 [7d\]\: KGS didnt get a serious update in 12 years
+KA0S [2d\]\: yeah
+Tarkus [6k\]\: read kgs news at aga website - usgo.org
+Tarkus [6k\]\: or at senseis library - senseis.xmp.net
+CZBaron1 [-\]\: Actually KGS the client did get some neat updates, just not available to download ... ahem
+CZBaron1 [-\]\: Being unofficial and everything - colors in chat are cool though.
+Tarkus [6k\]\: cgoban3 is the new version download from kgs website
+CZBaron1 [-\]\: Ok, I uploaded 3 photos to the FB group that to1al mentioned in move 19 - I believe it is visible even for those who are not members of the group
+]
+;B[pm];W[op]C[KA0S [2d\]\: no love for us who don't have facebook \:S still needs to log in there
+CZBaron1 [-\]\: wait a sec, I'll PM you direct links
+KA0S [2d\]\: thanks \:)
+]
+;B[nq];W[np];B[mq];W[mp];B[lp];W[lo]
+(;B[ko]C[CZBaron1 [-\]\: Players think this double hane was too much
+];W[oq];B[kp]
+C[CZBaron1 [-\]\: white has 47 minutes left, black 36 minutes left
+];W[or]C[Shamash [?\]\: yummy corner
+KA0S [2d\]\: yeah I feel l5 might have been overplay
+liusasori [4d\]\: p2 cannot be acceptable for b
+Shamash [?\]\: q7 was naive ?
+liusasori [4d\]\: l5 very look like an overplay
+]
+(;B[cn]C[KA0S [2d\]\: if b didn't think w will resist q7, then that was pretty low level mistake as even for me resisting was the first impulse
+]
+;W[dn]C[liusasori [4d\]\: with l4 p2 exchange b locally lost 16 points or so
+liusasori [4d\]\: ( w has now a sente monkey jump at m1 for the yose
+]
+;B[dm];W[em];B[en];W[fn];B[do];W[eo];B[dn]C[Tarkus [6k\]\: g5?
+KA0S [2d\]\: that would be the normal way to protect cut, w might consider something faster though
+]
+;W[go]C[r0n1n [?\]\: AI is funny, suggests the biggest mistake so far was d6 
+measwel [4d\]\: what should it be instead?
+KA0S [2d\]\: o_O
+r0n1n [?\]\: e8 
+]
+;B[el]C[measwel [4d\]\: shows now why \:)
+Muttley [-\]\: lol
+];W[gl]C[Tarkus [6k\]\: W can play g8 now
+sprouts [3d\]\: Hello
+measwel [4d\]\: hi sprouts
+]
+;B[gk]C[sprouts [3d\]\: Do you want to play another bot rengo?
+];W[hl]C[KA0S [2d\]\: doesn't g9 break proverb "don't touch stones you are attacking" (or something like that)
+]
+;B[hk]C[measwel [4d\]\: dont attach to weak stones
+melkhiresa [1d\]\: is black really attacking or is he seeking to settle his own stones?
+measwel [4d\]\: he is surrounding
+measwel [4d\]\: as he should
+melkhiresa [1d\]\: 'cause attaching is a common technique for settling your stones
+Tarkus [6k\]\: both things
+Tarkus [6k\]\: L7 could good for W?
+Tarkus [6k\]\: be*
+KA0S [2d\]\: seems quite sparse shape to me
+measwel [4d\]\: this outside thickness will come in handy for b k16 and r15 look unhappy as is
+]
+;W[jl];B[ik];W[il]C[measwel [4d\]\: crucial moce
+measwel [4d\]\: move now
+Shamash [?\]\: blak needs to invade uperleft now
+]
+;B[jk];W[ln];B[kl];W[kn]C[melkhiresa [1d\]\: it would be nice if black won this game so we get more games tomorrow
+melkhiresa [1d\]\: although I imagine w wouldn't agree
+yuki [4d\]\: it did not start well
+Muttley [-\]\: \]
+CZBaron1 [-\]\: It would also be slightly hard to find transcribers, most people are leaving to see family (e.g. transcriber of 1st & 2nd round), I would love to have time to shop for gifts ...
+]
+;B[io]C[Shamash [?\]\: Lukas Podpera will win 3-0
+CZBaron1 [-\]\: Jan Hora unpacking chocolate - loudly.
+domie [2k\]\: loudly lol
+Tarkus [6k\]\: distracting the opponent
+]
+;W[hp];B[iq]C[Tarkus [6k\]\: k6 or what?
+];W[ip];B[jp]C[melkhiresa [1d\]\: k6 seems extremely dangerous
+]
+;W[hq];B[hr];W[jq];B[ir]C[CZBaron1 [-\]\: Players sure have picked up pace
+KA0S [2d\]\: closing in on byo I suppose
+melkhiresa [1d\]\: they aren't using byo-yomi time I think
+Shamash [?\]\: Fisher time
+]
+;W[jn]C[Shamash [?\]\: connection in sente, great
+KA0S [2d\]\: sente?
+CZBaron1 [-\]\: yep, Fisher time - w has 34m, b 25m left
+KA0S [2d\]\: ah
+]
+(;B[hd];W[jf]
+(;B[ld]C[Tarkus [6k\]\: W f9 looks nice
+CZBaron1 [-\]\: Jan Hora went to kitchen
+Shamash [?\]\: q7 look's insignifiant now ahah, nobody plays there anymore 
+sinsai [4d\]\: is he cooking now?
+OneIDragon [-\]\: This requires a sandwhich...
+]
+;W[gg]C[CZBaron1 [-\]\: just went for some drink
+measwel [4d\]\: how strong a drink?
+Tarkus [6k\]\: this requires a vodka
+CZBaron1 [-\]\: Looks bubbly - probably wanted to increase CO2 in blood ;-)
+melkhiresa [1d\]\: sand witches are dangerous
+Tarkus [6k\]\: all witches are dangerous
+OneIDragon [-\]\: That great Japanese movie...Woman in the Dunes
+McCormick [?\]\: m16 was the wrong direction?
+]
+;B[jc];W[rd];B[rc];W[pd];B[qc]C[KA0S [2d\]\: wow, did my connection lag or did they take a boost there
+OneIDragon [-\]\: Can W cut at F9, E10?
+]
+;W[ic];B[id];W[kc];B[je];W[jb]C[OneIDragon [-\]\: or live on top!
+OneIDragon [-\]\: yes!
+OneIDragon [-\]\: yay
+CZBaron1 [-\]\: yep, they play in a way "thinking for several minutes, then flurry of moves"
+Shamash [?\]\: no points for black..
+OneIDragon [-\]\: right?
+Shamash [?\]\: the point's gap steel getting biger
+OneIDragon [-\]\: yep
+KA0S [2d\]\: well this might hurt top left corner some though
+Shamash [?\]\: yes but not that much if black lose all the points at the north side 
+OneIDragon [-\]\: W isn't necessarily counting a lot of points either, though
+OneIDragon [-\]\: C17 is still open, right?
+KA0S [2d\]\: true
+Shamash [?\]\: yes but black's territory at the south is nothing except the corner, and he as only the right corner too
+melkhiresa [1d\]\: but black doesn't have time to c17 atm
+KA0S [2d\]\: though I had impression that with c11, the corner isn't unconditionally alive atleast
+Shamash [?\]\: W has the big corner at q3 and somes points at b15 + komi
+KA0S [2d\]\: but I don't know the sequences
+melkhiresa [1d\]\: allowing white to play l15 would be a disaster even if he takes the corner
+OneIDragon [-\]\: seems difficult for b
+]
+;B[ke]C[triplezero [5k\]\: L15 seems thé beSt
+to1al [?\]\: Pitty
+OneIDragon [-\]\: W F18 sequence now?
+Tarkus [6k\]\: n18
+OneIDragon [-\]\: N17
+OneIDragon [-\]\: cut at J15?
+]
+;W[hb]C[OneIDragon [-\]\: or that
+OneIDragon [-\]\: just live baby
+Shamash [?\]\: live and keep the corner
+OneIDragon [-\]\: Merry Christmas!
+Shamash [?\]\: then live in r11 area too ahah
+OneIDragon [-\]\: next
+OneIDragon [-\]\: W seems to have this under control, right?
+Shamash [?\]\: it should not be permitted to take every thing like that in a final game xD
+OneIDragon [-\]\: collusion
+McCormick [?\]\: j15 is bugging black
+Shamash [?\]\: and the cut at j15 is still there
+Shamash [?\]\: YES
+KA0S [2d\]\: yeah, but allowing w to f18 would be huge ammount of points
+Shamash [?\]\: black will be in trouble if W cuts 
+KA0S [2d\]\: b could j14 and go for huge moyo plan?
+Shamash [?\]\: j14 f18 q8 ? 
+Darkhan [6k\]\: h14 if w cuts ?
+Shamash [?\]\: W connects and black is stimm in trouble Darkhan =)
+KA0S [2d\]\: perhaps w could respond with r12 or something like that if b j14
+]
+;B[fb]C[Shamash [?\]\: yeah, W is already alive so f18 is not that urgent
+];W[nb]
+C[OneIDragon [-\]\: jeez
+Shamash [?\]\: oh jeez
+Shamash [?\]\: We should not call him Lukas Podpera but Territorial Podpera lol
+KA0S [2d\]\: haha
+OneIDragon [-\]\: J15 cut is real, right?
+Shamash [?\]\: i guess so
+CZBaron1 [-\]\: Lukas is quite known for his territorial style
+]
+;B[eg]C[Shamash [?\]\: that's why i love his style
+Shamash [?\]\: an active way to protect the cut for sure
+OneIDragon [-\]\: yes
+OneIDragon [-\]\: moyo threatening, aji eyeing in the corner
+melkhiresa [1d\]\: nice move
+OneIDragon [-\]\: ear reddening
+Shamash [?\]\: O18 was a little bit too much ?
+OneIDragon [-\]\: N18 instead?
+KA0S [2d\]\: I guess he thought tenuki instead
+OneIDragon [-\]\: oh
+KA0S [2d\]\: but that would be rather dangerous after f18
+OneIDragon [-\]\: well the group needs a move, right?
+OneIDragon [-\]\: yes\\
+]
+;W[ef];B[ff];W[fg]C[Shamash [?\]\: but W is not alive he tenuki 
+Shamash [?\]\: yes
+Darkhan [6k\]\: wow
+Shamash [?\]\: fighting to the edge
+OneIDragon [-\]\: The empire fights back
+Shamash [?\]\: yes btu rebelion are sneaky 
+OneIDragon [-\]\: "I am your father...
+Shamash [?\]\: ahah
+]
+;B[eh]C[Shamash [?\]\: great power lies in the third line of the board...
+OneIDragon [-\]\: use the forcing moves
+CZBaron1 [-\]\: With great power comes great responsibility ... well no, that is another franchise
+Shamash [?\]\: There is no influence, no center. Only points, young Podpera
+OneIDragon [-\]\: lol
+Darkhan [6k\]\: if black kill moyo stone's he is nice
+Shamash [?\]\: The is no kill, only peace
+Shamash [?\]\: There is no Moyo, only territory. 
+]
+;W[fi];B[di]C[OneIDragon [-\]\: buckle up
+Darkhan [6k\]\: wow it sound like a proverb
+Tarkus [6k\]\: f9
+Shamash [?\]\: There is no defeat, only Knowledge ;)
+OneIDragon [-\]\: I learn a lot!
+Darkhan [6k\]\: shamash, can you gives me lesson please ? \:o
+CZBaron1 [-\]\: Btw, how is the situation on the board?
+Shamash [?\]\: ahah tomorow, my padawan
+OneIDragon [-\]\: W J14?
+OneIDragon [-\]\: Then K11?
+OneIDragon [-\]\: make shape
+Shamash [?\]\: W will keep his points and live in the center like Handol
+Darkhan [6k\]\: youpii
+Darkhan [6k\]\: ooh y a ronin ! hello de montpellier \:D
+]
+;W[ch]C[Shamash [?\]\: quel lècheur
+];B[cj]C[Shamash [?\]\: The cut is still effective, right ?
+leachy [1k\]\: it gives up sente for 2 stones
+leachy [1k\]\: i think q9 is better
+]
+;W[if]C[leachy [1k\]\: this is sente i guess
+OneIDragon [-\]\: called it
+Comments1 [?\]\: g14 h13 j15 m13 ?
+]
+;B[gf]C[leachy [1k\]\: the 4 stones at j9 are a weakness white can use maybe
+Comments1 [?\]\: The 4 stones at J9 are a strength B can use maybe
+OneIDragon [-\]\: thickness is a double-edged sword
+Shamash [?\]\: Should'nt Lukas just leave the center and play sabaki around q10 ?  T
+leachy [1k\]\: well yes but it can help w run...either peep l10 or cuts
+Comments1 [?\]\: I'd say, it's at least triple-edged
+leachy [1k\]\: lol
+]
+;W[lg]C[Shamash [?\]\: OnelDragon, great proverb maker you are
+OneIDragon [-\]\: thanks
+Comments1 [?\]\: So I wanna play h13 immediately now - TNP - take no prisoners
+OneIDragon [-\]\: right
+OneIDragon [-\]\: does it work?
+Comments1 [?\]\: Who cares?
+Shamash [?\]\: When the dragon flyes over the mountain, The Hunters smiles
+OneIDragon [-\]\: make some moves, see what happens
+Comments1 [?\]\: I can't see how h13 would get captured
+OneIDragon [-\]\: seems fun
+OneIDragon [-\]\: kill all the w stones
+]
+;B[hg]C[OneIDragon [-\]\: yay
+leachy [1k\]\: b  h13 h12 g12 f12 g11 g10 h11 h10 j11 f9 is interesting
+OneIDragon [-\]\: good one
+Comments1 [?\]\: Just defending at j15 would be too passive
+leachy [1k\]\: white can then play j12
+leachy [1k\]\: looks good for white
+Comments1 [?\]\: No
+Comments1 [?\]\: Looks horrible
+Shamash [?\]\: yeah W is baseless
+yuki [4d\]\: problem is c17 still open
+Comments1 [?\]\: That is not a problem for B
+leachy [1k\]\: black has to block f8
+leachy [1k\]\: to prevent white escaping there
+Shamash [?\]\: When the black sword cuts the white dragon skin, Death may come later
+Comments1 [?\]\: For the moment, cut off a leg.
+Shamash [?\]\: it's still hurt to lose a leg
+Comments1 [?\]\: See how many legs the beast has.
+]
+;W[ph]C[Shamash [?\]\: it makes the aji cut at j15 useless 
+OneIDragon [-\]\: D11 worked great for B here
+rats [3d?\]\: questions questions
+]
+(;B[oj]C[Comments1 [?\]\: B wants to play p10 but that looks a little loose
+Shamash [?\]\: Let see what tresor the white dragon will pay to survive
+OneIDragon [-\]\: simple, b will simply kill all of the w stones
+]
+;W[nh]C[Comments1 [?\]\: Well, trying to kill everything is usually not a good idea.
+OneIDragon [-\]\: yes
+]
+(;B[rh]C[OneIDragon [-\]\: but tempting here, right?
+Shamash [?\]\: Cut legs by legs is easier thant slaying the beast at once
+Comments1 [?\]\: I had expected o12 at r11 
+OneIDragon [-\]\: grab a base
+OneIDragon [-\]\: well black just took his chair
+]
+;W[od];B[oc]C[Shamash [?\]\: When you look at the abyss, the abyss looks at you too
+]
+;W[nc]C[Darkhan [6k\]\: j15
+];B[ne];W[of]C[Shamash [?\]\: shapy shapy to live 
+Shamash [?\]\: in sente ahah
+Darkhan [6k\]\: who attack who ? that is the question
+Shamash [?\]\: I told you that the cut was still there
+]
+;B[qg]C[Shamash [?\]\: k12
+Darkhan [6k\]\: i don't really understant black last move \:(
+OneIDragon [-\]\: Threatens to push and cut
+OneIDragon [-\]\: also punches out eye potential here
+Darkhan [6k\]\: oh yes, simply, thanks !
+KA0S [2d\]\: taking away eyeshape from w group while making miai of j15 and p15 (push and cut) to protect his own group
+OneIDragon [-\]\: yes
+CZBaron1 [-\]\: black holding his head in his hands
+Darkhan [6k\]\: excelent ! thanks a lot \:D
+Shamash [?\]\: should not be that hard to live here
+KA0S [2d\]\: I wouldn't be confident at all, even though situation now looks a lot better than just few moves ago
+]
+;W[pg]C[Shamash [?\]\: for Lukas I mean, if it was me, I would die already ahah
+KA0S [2d\]\: but then again I'm weak
+OneIDragon [-\]\: difficult for me too
+OneIDragon [-\]\: looks heavy and cramped
+OneIDragon [-\]\: bad things in Go
+Shamash [?\]\: Lukas is the strongest european amateur so it's should be okay
+Comments1 [?\]\: I really wanna play l14 l13 k13 now - but that looks like an overplay
+Comments1 [?\]\: Probably I would play it
+OneIDragon [-\]\: R14?
+Comments1 [?\]\: no
+Comments1 [?\]\: r14 p15 is sente and B lost a liberty
+OneIDragon [-\]\: oh
+Darkhan [6k\]\: n18 ?
+Comments1 [?\]\: so B needs to defend at j15 then and W will play s14 anyway
+Comments1 [?\]\: In that case the exchange r14 for p15 was bad.
+liusasori [4d\]\: Don't forget the Mitic brothers, shamash
+Comments1 [?\]\: Are they playing?
+Darkhan [6k\]\: oops forgot my moove aha
+Shamash [?\]\: Yes but i just recall the last european championship results =)
+liusasori [4d\]\: ok ^^
+Shamash [?\]\: Dusan is pretty strong tho but i still believe Lukas is stronger. 
+CZBaron1 [-\]\: Comments1, I may have fallen asleep .... or they are thinking
+Comments1 [?\]\: Yes, they are
+ben0 [7d\]\: Dusan is the strongest in Europe, only second to Motoki
+]
+;B[jh]C[leachy [1k\]\: too many weaknesses and too large a space
+CZBaron1 [-\]\: well, seems I missed K12 \:-)
+Shamash [?\]\: ahah What about you, Ben ?
+]
+;W[rf];B[sd]C[ben0 [7d\]\: I suck, but with style
+Comments1 [?\]\: Motoki? He is not that strong, I think. There are some Koreans who are much stronger.
+ben0 [7d\]\: Motoki is god
+Shamash [?\]\: You beat God Ben, remember =p
+OneIDragon [-\]\: Motoki sounds like a god name
+Comments1 [?\]\: k12 is nice - better than my suggestion, probably
+]
+;W[re];B[ob]C[leachy [1k\]\: k12 effectively kills the aji of the g13 stones
+];W[mj]
+C[Shamash [?\]\: I dont count koreans in my statement 
+Shamash [?\]\: they are stronger than our pros lol
+CZBaron1 [-\]\: After playing P18, Hora again taking chocolate - loudly (not that the packaging would allow any other way). 
+]
+;B[qm]C[Comments1 [?\]\: Ah, well then Motoki is still not that strong, what do you think @ben0?
+CZBaron1 [-\]\: Vladimir Danek encircles the table/players
+OneIDragon [-\]\: is that legal
+Shamash [?\]\: Motoki is the strongest teacher =) 
+ben0 [7d\]\: You are not familiar with the legend of Motoki, Rob
+CZBaron1 [-\]\: Hora seems kind of reinvigorated
+ben0 [7d\]\: he is, ofc, weaker than the korean monsters that pop up now and then, but still, he is god
+Shamash [?\]\: Jan Hora was European champion once right ? Or was it Jan Simara ? around 2007...
+ben0 [7d\]\: Simara, in Bonn 2012
+Shamash [?\]\: AH yes
+Shamash [?\]\: thanks
+]
+;W[rm]C[CZBaron1 [-\]\: Legend of Darth Motoki the Wise? I thought not. It's not a story the Jedi would tell you.
+ben0 [7d\]\: Motoki wasnt killed by his apprentice (yet)
+Shamash [?\]\: You did it this year
+Shamash [?\]\: Darth0
+ben0 [7d\]\: I didnt kill him
+]
+(;B[mk];W[lk]C[Shamash [?\]\: oh litterally not, but you killed his chances to be french open champion
+Comments1 [?\]\: I probably played him a few times but it must have been a long time ago. I did get weaker, that is true.
+Shamash [?\]\: symbolic kill
+Comments1 [?\]\: Sure, you should be stronger ben0
+Shamash [?\]\: The dragon struggle to escape over the net
+ben0 [7d\]\: Surely
+]
+;B[rn]C[Shamash [?\]\: With Ben we will have 2 french european pros in a row =D
+]
+(;W[rk];B[sm]C[Comments1 [?\]\: hahaha, not yet.
+ben0 [7d\]\: not really my wish but it could be funny
+ben0 [7d\]\: as a troll
+Darkhan [6k\]\: when are pro qualification ???
+liusasori [4d\]\: 2021
+Comments1 [?\]\: Yes, not for a while.
+CZBaron1 [-\]\: Only 1 player will be promoted then?
+Comments1 [?\]\: t7 what is the story here?
+Shamash [?\]\: it would be a very big troll against Podpera, Ben
+Darkhan [6k\]\: wow in a very long time
+Comments1 [?\]\: Yes, and I think that will be the last Europro
+]
+;W[rl]C[liusasori [4d\]\: the last sponsored by china/cego you mean ?
+melkhiresa [1d\]\: why?
+Shamash [?\]\: Like\: ahah, you failed again
+Comments1 [?\]\: no more financial room
+Comments1 [?\]\: t7 s8 exchange - I wonder...
+Shamash [?\]\: damn the last pro...
+Shamash [?\]\: so it has to be Cornel
+CZBaron1 [-\]\: financial room - as in active playerbase willing to pay for pro lessons?
+]
+;B[ml]C[Comments1 [?\]\: There is little reason to start thinking now
+Comments1 [?\]\: t7 s8 exchange is almost always bad.
+]
+;W[nj]C[CZBaron1 [-\]\: Both players have 6 minutes left.
+Comments1 [?\]\: ... unless B is planning to connect at r6 
+Tarkus [6k\]\: p8
+]
+;B[oi]C[ben0 [7d\]\: p9 and byebye ?
+Shamash [?\]\: come on lukas, dont die here
+Shamash [?\]\: pretty please
+Comments1 [?\]\: p9 looks pretty much over
+CZBaron1 [-\]\: Lukas loudly exhaled, sounding somewhat frustrated.
+ben0 [7d\]\: ah maybe not
+ben0 [7d\]\: p9 q8
+CZBaron1 [-\]\: Jan came from wc, bumped into table, apologized and started eating chocolate.
+ben0 [7d\]\: so w cannot cut
+]
+;W[qn]C[ben0 [7d\]\: yup
+ben0 [7d\]\: too bad
+CZBaron1 [-\]\: R6 kind of an angry/unsatisfied move.
+Comments1 [?\]\: r6 is a good solid move - and typical for Lukas who is not very good at attacking anyway.
+Comments1 [?\]\: Maybe Lukas was frustrated with his move, but it is his style.
+leachy [1k\]\: i feel like turning to chocolate is psychological....when it's gone, black can resign
+]
+;B[nk]
+(;W[ll]C[CZBaron1 [-\]\: Hora 37 seconds left, Podpera 3 minutes left
+];B[lj]C[Comments1 [?\]\: I disagree. chocolat is replacement therapy for love.
+]
+;W[li]C[Comments1 [?\]\: the end of the line
+liusasori [4d\]\: w will cut next at p9 ?
+]
+;B[ni]C[Comments1 [?\]\: not in a hurry.
+CZBaron1 [-\]\: previous 3 black moves were all played when he had 9 seconds left (after the clock made their first anxious beep)
+liusasori [4d\]\: fischer time ?
+CZBaron1 [-\]\: yep
+Comments1 [?\]\: nerves of steel
+liusasori [4d\]\: how much ?
+CZBaron1 [-\]\: AGA rules, Fischer (bonus) time 60min + 30s.
+liusasori [4d\]\: ok, thanks
+]
+;W[mi];B[lm];W[kj];B[kk]C[McCormick [?\]\: europe plays with AGA rules? or just this tournament?
+CZBaron1 [-\]\: Just this tournament.
+CZBaron1 [-\]\: Same with Fischer time
+fugurac [3k\]\: BGA championship recently played with the same rules and Fischer time I think
+CZBaron1 [-\]\: Lukas pondering, few times raised hand above board with stone and then returned back ..
+]
+;W[ok]C[CZBaron1 [-\]\: Honestly Fischer seems like a great time system. One can plan usage of time, good also for tournament organizers.
+]
+(;B[pk];W[ol]C[Comments1 [?\]\: Yes, I like the system
+ben0 [7d\]\: why not q8 ?
+ben0 [7d\]\: ah
+CZBaron1 [-\]\: Hora had to play Q8 at 4 seconds left, still not having properly read the position
+ben0 [7d\]\: didnt work
+ben0 [7d\]\: too bad
+]
+;B[pl]C[ben0 [7d\]\: then looks tough for b
+];W[nm]C[Comments1 [?\]\: Yes, this is too big
+]
+;B[oh];W[ng]C[Comments1 [?\]\: B wants a semeai with the center group?
+leachy [1k\]\: game over really
+]
+;B[pf]C[Comments1 [?\]\: first m10 I guess
+CZBaron1 [-\]\: I don't know about Hora, but I'm starting to hate the clock.
+Comments1 [?\]\: Yes, I am gonna go shopping. Cheers guys!
+CZBaron1 [-\]\: Hora shaking his head
+CZBaron1 [-\]\: Thanks for the comments
+]
+;W[qf];B[og];W[pi];B[pj];W[nf];B[rg];W[rj]C[CZBaron1 [-\]\: S10 forcefully played
+]
+;B[qi];W[pe]C[rats [3d?\]\: use the force
+];B[lj];W[om];B[be]C[CZBaron1 [-\]\: Upon seeing B15, Lukas nodded his head
+]
+;W[bd]C[Tarkus [6k\]\: parachuting
+sinsai [4d\]\: congrats to Lukas!
+];B[ce];W[cd]
+;B[bg];W[cg];B[mn];W[nn];B[in];W[jo];B[lr];W[jm]C[CZBaron1 [-\]\: Jan Hora resigned.
+CZBaron1 [-\]\: Lukas Podpera won.
+CZBaron1 [-\]\: W+R
+CZBaron1 [-\]\: Hora\: "How did that happen?"
+CZBaron1 [-\]\: Lukas Podpera is the champion
+SIkachnak [?\]\: No drama this year 😞
+SIkachnak [?\]\: Congratz to Lukas
+Milos [6k\]\: \\o/ \\o/
+CZBaron1 [-\]\: Well, see you someday in the future
+CZBaron1 [-\]\: Players finished debating variations
+measwel [4d\]\: my gosh
+measwel [4d\]\: what happened here
+])
+(;B[pl];W[pk];B[qk];W[ol];B[om];W[nm]C[CZBaron1 [-\]\: black did not see this
+])
+(;B[mn];W[pk]))
+(;W[lj]))
+(;W[ll];B[nk];W[rk];B[sm];W[rl];B[qn];W[pk];B[pj];W[rj];B[qi];W[ri];B[qh]
+(;W[pl];B[om];W[nl];B[ol];W[ok];B[nj];W[nm])
+(;W[ok];B[ol])))
+(;B[pl];W[rl]C[CZBaron1 [-\]\: players discussing variations
+leachy [1k\]\: congrats to Lukas and thanks for the relay, CZBaron1 \:)
+]
+;B[mk];W[lk]C[CZBaron1 [-\]\: Lukas thinks that if situations ends with a compromise that he loses
+]))
+(;B[mj];W[rh];B[cc]))
+(;B[ie];W[rh]C[KA0S [2d\]\: Grats to Lukas and thanks for great effort for scribe \:)
+]
+;B[oj];W[nh];B[mj];W[pe];B[oc]))
+(;B[gg]
+(;W[ld];B[qg];W[mf])
+(;W[mf])
+(;W[pi];B[ke]C[CZBaron1 [-\]\: Lukas thinks Q11 would be dangerous
+])))
+(;B[jf]C[CZBaron1 [-\]\: Lukas pondered for a while that Hora could play like this handicap strategy
+CZBaron1 [-\]\: Hora thinks that he was too optimistic with the J9 wall
+]))
+(;B[dm];W[gp];B[gm];W[bq];B[br];W[bm]))
+(;B[kp];W[ko];B[jp];W[pl]))

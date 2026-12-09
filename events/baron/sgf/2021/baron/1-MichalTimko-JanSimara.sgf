@@ -1,0 +1,195 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[B:Timko Michal W:Simara Jan , CZ Go Baron, round 1]PW[Jan Šimara]PB[Michal Timko]WR[6d]BR[3d]DT[2021-11-19]EV[CZ Go Baron]RO[1]PC[Praha]RE[W+Resign]
+;B[cp]
+;W[pd]
+;B[dc]
+;W[pq]
+;B[ep]
+;W[ce]
+;B[ci]
+;W[ed]
+;B[ec]
+;W[fd]
+;B[gb]C[SImasakrzz [2d?\]: ziskal uz pisa nekdy uncicku?
+]
+;W[pn]
+;B[qc]C[Lukan [7d\]: presne jednu
+]
+;W[qd]
+;B[pc]
+;W[od]
+;B[nb]
+;W[fp]
+;B[fo]
+;W[eq]
+;B[eo]
+;W[dq]
+;B[gp]
+;W[fq]
+;B[cq]
+;W[hq]
+;B[ef]
+;W[dd]
+;B[cc]
+;W[dg]
+;B[ei]
+;W[ch]
+;B[bi]
+;W[fh]C[CZBaron2 [-\]: by mohlo byt na wiki
+]
+;B[fi]
+;W[gh]
+;B[hd]
+;W[gi]
+;B[gf]C[miao [6d\]: black is not bad here
+gisel [?\]: but is making unnecesary complicated fight here? W can cut at h15
+]
+;W[he]C[miao [6d\]: hm i don´t think the h15 fight is an issue for black
+]
+;B[ge]C[miao [6d\]:  also if black doesn´t play g14 right away he might not get it at all anymore
+]
+;W[gd]C[miao [6d\]: j16 
+miao [6d\]: an important point might be that g10 is a hotspot though
+miao [6d\]: so black is running a slight risk of ending up with gote and aji to use and white playing g9
+miao [6d\]: like j16 g9
+miao [6d\]: h9 can be an alternative though
+miao [6d\]: h14 sorry
+erikvr [?\]: Isn't H14 a litle slow?  Over concentrated?
+miao [6d\]: h14 h17 j16 f18 is an issue though
+miao [6d\]: h14 emphazises the e12 cut
+erikvr [?\]: Oh, you mean B H14
+miao [6d\]: yes :)
+miao [6d\]: hm h14 h17 j15 is interesting
+miao [6d\]: maybe not good though
+miao [6d\]: hard to play this ko
+miao [6d\]: h14 h17 j16 f18 h18 f17j17 creates a tsumego in the corner
+miao [6d\]: pretty dangerous, but if white cannot do big damage there it could be a more than decent variation
+miao [6d\]: hm
+miao [6d\]: i wonder  how h14 h17 j15 j16 k16 h15 k15 is to be evaluated
+]
+;B[hg]C[rainmaker [4d\]: oh
+rainmaker [4d\]: bit unexpected
+bert [?\]: looks ok to me
+r0n1n [2d?\]: this looks like it makes the e12 cut less powerful
+]
+;W[hc]
+;B[id]
+;W[ie]
+;B[je]
+;W[jd]
+;B[ic]
+;W[jf]
+;B[ke]
+;W[if]
+;B[ih]C[SImasakrzz [2d?\]: https://en.wikipedia.org/wiki/Jan_%C5%A0imara
+SImasakrzz [2d?\]: o uncicce se tu nepise... 
+SImasakrzz [2d?\]: jen o pokru :D
+CZBaron2 [-\]: https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%A1_asociace_go
+]
+;W[fb]C[SImasakrzz [2d?\]: celkem dobre zpracovane nektere medailonky hracu + info o cago na wiki... cool, kdo spachal? 
+SImasakrzz [2d?\]: *medailonky nekterych hracu
+]
+;B[ib]
+;W[hb]
+;B[eb]
+;W[kf]
+;B[le]
+;W[ga]
+;B[kh]
+;W[kc]C[SImasakrzz [2d?\]: wow, L17 dobre reseni
+]
+;B[ja]
+;W[lf]
+;B[me]
+;W[lb]C[CZBaron2 [-\]: co je spatneho na nekterych medailonkach?
+]
+;B[kb]
+;W[lc]
+;B[la]
+;W[jc]
+;B[ma]
+;W[jb]C[rainmaker [4d\]: gg
+]
+;B[ia]
+;W[ka]
+;B[df]
+;W[cf]
+;B[kb]
+;W[ha]
+;B[ka]
+;W[mb]
+;B[na]
+;W[nc]
+;B[ob]
+;W[mf]
+;B[bg]
+;W[cg]
+;B[bh]
+;W[hj]
+;B[jk]
+;W[jj]
+;B[kj]
+;W[ji]
+;B[jh]
+;W[ki]
+;B[li]
+;W[hi]
+;B[ii]
+;W[ij]
+;B[mh]
+;W[lj]
+;B[kk]
+;W[mj]
+;B[oh]
+;W[rd]
+;B[rc]
+;W[il]
+;B[oj]
+;W[ml]
+;B[of]
+;W[nf]
+;B[km]
+;W[in]
+;B[ko]C[SImasakrzz [2d?\]: Nic spatneho, jen treba medveda jsem na wiki nenasel, takto mysleno
+]
+;W[ip]C[CZBaron2 [-\]: neco si musim nechat do knizky, az bude knizka, tak se snazeji budou psat ostatni
+]
+;B[om]
+;W[mn]
+;B[on]
+;W[mp]
+;B[mo]
+;W[no]
+;B[ll]
+;W[lm]
+;B[ln]
+;W[mm]
+;B[lp]
+;W[lo]
+;B[oe]
+;W[ne]
+;B[mo]
+;W[nn]
+;B[np]C[bert [?\]: poor b
+]
+;W[mq]
+;B[lq]
+;W[lo]
+;B[di]
+;W[eg]
+;B[mo]
+;W[nq]C[Pig [?\]: Ale v tom Pisovi je docela dost chyb, myslim pravopisnych nebo stylistickych, i vynechane slovo jsem nasel
+]
+;B[jq]C[Pig [?\]: Je to super, ale chtelo by to kontrolu
+Pig [?\]: Ani jsem nevedel, ze to je, ted to ctu poprve :)
+]
+;W[ir]
+;B[kr]
+;W[mr]C[SImasakrzz [2d?\]: Jj presne, taky me to mile prekvapilo, pred par lety jsme se o tom bavili, ale nevedel sem ze uz to je
+]
+;B[eh]
+;W[gg]C[CZBaron3 [-\]: black resigned
+SImasakrzz [2d?\]: Gg thx za prenos
+Pig [?\]: Taky diky
+])

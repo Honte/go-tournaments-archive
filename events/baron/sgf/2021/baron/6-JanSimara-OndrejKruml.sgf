@@ -1,0 +1,185 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[(b) Šimara - Kruml (w), Go Baron qualification final]PW[Ondřej Kruml]PB[Jan Šimara]WR[6d]BR[6d]DT[2021-11-21]RO[6]PC[Praha]RE[B+Resign]
+;B[pd]
+;W[dc]
+;B[pp]
+;W[dq]
+;B[de]
+;W[ce]
+;B[cf]
+;W[cd]
+;B[df]
+;W[fc]
+;B[dj]
+;W[cn]
+;B[pj]
+;W[nq]
+;B[pn]
+;W[oo]C[CZBaron1 [-\]: this is Czech Go Baron qualification final
+]
+;B[po]
+;W[pr]C[CZBaron1 [-\]: Ondřej Kruml is undefeated so far, Jan Šimara has one loss
+CZBaron1 [-\]: which means that b has to win twice in order to qualify, w has to win just once
+]
+;B[pf]
+;W[kd]
+;B[iq]
+;W[kq]
+;B[fq]
+;W[nc]C[SImasakrzz [2d?\]: gl
+]
+;B[me]
+;W[md]
+;B[le]
+;W[pb]
+;B[ke]
+;W[jd]C[SImasakrzz [2d?\]: j14
+]
+;B[mo]
+;W[oj]
+;B[ok]
+;W[nj]
+;B[pi]
+;W[nk]
+;B[kk]
+;W[lm]C[martin97 [-\]: m7 is interesting
+]
+;B[ol]
+;W[nl]C[SIeracle [?\]: Go scurge!
+Zleon [-\]: scurge! scurge!
+SIkachnak [?\]: Go scurge
+CZBaron2 [-\]: are you completely stupid? this way we would see only one game!
+]
+;B[kp]
+;W[lq]
+;B[oq]
+;W[or]
+;B[np]C[kono [12k?\]: czbaron2, mluv slusne, nebo te vyloucime z cago
+]
+;W[mq]C[CZBaron1 [-\]: thx kono
+]
+;B[km]C[kono [12k?\]: scurge ma ty prikladacky evidentne rad
+]
+;W[ln]C[CZBaron1 [-\]: přikládají pod kotel
+kono [12k?\]: co bylo spatne na keime misto prilozeni? osobne jsem opatrny delat tahy na ktere ma souper jedinou odpoved
+]
+;B[ll]
+;W[mm]C[kono [12k?\]: diky za vysvetleni, piso
+]
+;B[jp]
+;W[om]
+;B[pm]C[CZBaron1 [-\]: time left: b 19, w 32 min
+]
+;W[kn]
+;B[jm]
+;W[io]
+;B[jn]
+;W[jo]
+;B[ko]
+;W[lo]
+;B[do]
+;W[co]C[elsky: nějak nevidím odpověď bílého na m4, pomůžete?
+SIkachnak [?\]: Heh, taky nevidím definitivní sekvenci proč by to černý nemohl zahrát :D
+]
+;B[dr]C[elsky: možná P4?
+gisel [?\]: After m4 N4 O5 bileho can play H3 H2 J2 , black is captured probably? 
+CZBaron1 [-\]: M4 P4 P6
+elsky: jasně :-)
+CZBaron1 [-\]: i can't see black captured neither on the bottom, neither the cutting stones
+kono [12k?\]: ... H3 J4 schico
+domie [2d?\]: is it the finale ?
+kono [12k?\]: yes, 1st final
+]
+;W[cq]C[CZBaron1 [-\]: there will be another game if b wins
+kono [12k?\]: if W wins then last final; B must win 2 games
+]
+;B[lp]
+;W[mp]
+;B[no]C[CZBaron1 [-\]: now we get to see
+]
+;W[oh]C[elsky: nothing happened :-)
+]
+;B[li]C[CZBaron1 [-\]: if w is simply cut off, then his group can't be too happy
+CZBaron1 [-\]: b left to have a cigarette
+kono [12k?\]: W wants to activate Q9
+]
+;W[mh]
+;B[lh]
+;W[ph]C[kono [12k?\]: maybe W should have ignored D2
+]
+;B[qf]C[CZBaron1 [-\]: b is running low on time, 4 min to w's 25 min
+]
+;W[qh]
+;B[ri]C[Lonpos [1k\]: is it fisher time? 
+CZBaron1 [-\]: yes, 45 min + 20s per move
+Lonpos [1k\]: thx
+KrtekHonza [2k\]: What about H3?
+CZBaron1 [-\]: do you see a path for w?
+]
+;W[rj]C[CZBaron1 [-\]: H3 J4
+]
+;B[rk]
+;W[rh]
+;B[sj]
+;W[ne]
+;B[nf]
+;W[mg]
+;B[lg]C[CZBaron1 [-\]: hm, obviously b has to live with his corner
+]
+;W[lj]C[CZBaron1 [-\]: w ran out of tea, opened an energy drink
+Zleon [-\]: imba potion
+]
+;B[kj]C[miao [6d\]: the former european champion showing how it is done huh
+]
+;W[qj]C[CZBaron1 [-\]: the eternal european champion :)
+miao [6d\]: this move looks like there will be ko
+]
+;B[qi]
+;W[sg]
+;B[rf]
+;W[rc]
+;B[qc]
+;W[rb]
+;B[qb]C[miao [6d\]: white managed to avoid it  wow
+CZBaron1 [-\]: b S16 would die?
+miao [6d\]: S14 at p15 should have been ko still though right?
+miao [6d\]: It depends on liberties CZ. At least it is a seki for white.
+]
+;W[sf]
+;B[rd]C[miao [6d\]: what a move order :)
+]
+;W[sd]
+;B[ra]C[miao [6d\]: huh
+CZBaron1 [-\]: the fun is not over
+miao [6d\]: maybe it is
+miao [6d\]: i don´t see how white can handle this situation
+miao [6d\]: was r19 instead of t14 not possible?
+miao [6d\]: p18 can answered with q17 at least
+]
+;W[re]
+;B[qd]C[CZBaron1 [-\]: the atmosphere feels like it might be over
+miao [6d\]: yeah :(
+]
+;W[mf]
+;B[oe]
+;W[nd]C[miao [6d\]: maybe i missed something but it feels t14 was an unforced error
+]
+;B[sb]
+;W[lk]
+;B[mj]
+;W[mk]
+;B[mi]
+;W[og]
+;B[of]C[kono [12k?\]: W's eyes decreased to 0, and B's inreased to 2.5
+]
+;W[kh]
+;B[kg]
+;W[ki]
+;B[ih]
+;W[il]
+;B[jq]
+;W[in]
+;B[ik]C[CZBaron1 [-\]: w resigned
+CZBaron1 [-\]: see you soon for the final qualification final
+])

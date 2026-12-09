@@ -1,0 +1,23 @@
+; TC[T261113A]
+; CL[A]
+; EV[Go Baron, Challenger B]
+; PC[CZ, Praha]
+; DT[2026-11-13,2026-11-15]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Caha Frantisek                 3d CZ  APWS   12+/w    8+/w      0=    2+/b    4+/b    2+/w     5     1 |15686935
+   2 Mirka Jakub                    3d CZ  Plze    4+/b    7+/b    3+/b    1-/w    3+/w    1-/b     4     2 |10262934
+   3 Cipra Petr                     3d CZ  CPis    5+/w    9+/w    2-/w    6+/b    2-/b      0=     3     3 |10249503
+   4 Salom Ludek                    3d CZ  APra    2-/w   10+/b    9+/w      0+    1-/w      0=     3     3 |10586103
+   5 Timko Michal                   3d CZ  APWS    3-/b   11+/b    8+/b      0-      0=      0=     2     5 |16462072
+   6 Berkman Tadeas                 2d CZ  Usti    8-/b      0+    7+/w    3-/w      0=      0=     2     5 |15050739
+   7 Kachyna Ondrej                 4d CZ  Brno   10+/b    2-/w    6-/b      0=      0=      0=     1     7 |14725876
+   8 Sebela Jan                     4d CZ  Brno    6+/w    1-/b    5-/w      0=      0=      0=     1     7 |15462359
+   9 Javurek Jaromir                3d CZ  APra   11+/b    3-/b    4-/b      0=      0=      0=     1     7 |10474189
+  10 Defer Leon                     3d CZ  Imba    7-/w    4-/w      0=      0=      0=      0=     0    10 |16413650
+  11 Holecek David                  3d CZ  SRev    9-/w    5-/w      0=      0=      0=      0=     0    10 |10250504
+  12 Kovarik Michal                 3d CZ  APra    1-/b      0-      0=      0=      0=      0=     0    10 |13050378

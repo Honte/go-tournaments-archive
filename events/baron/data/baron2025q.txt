@@ -1,0 +1,22 @@
+; TC[T251114A]
+; CL[A]
+; EV[Go Baron Qualification]
+; PC[CZ, Brno]
+; DT[2025-11-14,2025-11-16]
+; HA[h9]
+; KM[6.5]
+; TM[85]
+; CM[ (submitted by Lukan)]
+;.
+   1 Dach Bartik                    4d CZ  BMik   10+/b    7+/w      0+    2+/w    3-/w      0+    2+/w     6     1 |19574280
+   2 Dach Zbynek                    4d CZ  BMik    6+/w    5+/b    4+/w    1-/b    4+/b    3+/w    1-/b     5     2 |10233872
+   3 Kachyna Ondrej                 4d CZ  Brno    8-/w   12+/b    7+/w    6+/w    1+/b    2-/b      0=     4     3 |14725876
+   4 Brunner Vit                    4d CZ  Imba   12+/b    8+/b    2-/b    5+/b    2-/w      0=      0=     3     4 |12513842
+   5 Cipra Petr                     4d CZ  CPis   11+/w    2-/w    9+/b    4-/w      0=      0=      0=     2     5 |10249503
+   6 Bartova Jitka                  3d CZ  APra    2-/b   11+/b    8+/b    3-/b      0=      0=      0=     2     5 |13849748
+   7 Caha Frantisek                 3d CZ  APWS    9+/w    1-/b    3-/b      0=      0=      0=      0=     1     7 |15686935
+   8 Mirka Jakub                    3d CZ  Plze    3+/b    4-/w    6-/w      0=      0=      0=      0=     1     7 |10262934
+   9 Sebela Jan                     3d CZ  Brno    7-/b   10+/b    5-/w      0=      0=      0=      0=     1     7 |15462359
+  10 Defer Leon                     3d CZ  Imba    1-/w    9-/w      0=      0=      0=      0=      0=     0    10 |16413650
+  11 Snidal Bronislav               3d CZ  Imba    5-/b    6-/w      0=      0=      0=      0=      0=     0    10 |10750476
+  12 Timko Michal                   3d CZ  APWS    4-/w    3-/w      0=      0=      0=      0=      0=     0    10 |16462072

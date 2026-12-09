@@ -1,0 +1,353 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[Go Baron 2022 - r4, Kruml 6d (W) vs. Šimara 6d (B)]PW[Ondřej Kruml]PB[Jan Šimara]WR[6d]BR[6d]DT[2022-11-19]RO[4]PC[Praha]RE[W+6.50]
+;B[pd]
+;W[dp]
+;B[pp]
+;W[dd]
+;B[cc]
+;W[dc]
+;B[cd]
+;W[de]
+;B[ce]
+;W[cg]
+;B[cf]
+;W[df]C[SImasakrzz [?\]: Tohle bude řežba, citim v kostech
+]
+;B[bg]
+;W[ch]
+;B[bh]
+;W[nc]C[CZBaron1 [-\]: cau Miki, tady Pů :) jj, taky si myslim
+]
+;B[lc]C[Wulfiii [?\]: pojďme si pro dva životy do finále!
+CZBaron1 [-\]: akorat teda Scurge jede na Ibalginu, boli ho hlava a ma ucpane dutiny (furt bojuje s nejakou chripkou)
+CZBaron1 [-\]: mensi handicap, ale proti Omimu to zvladl skvele
+SImasakrzz [?\]: Cau Pů, nejzkusenejsi prenasec na spravnem miste koukam :)
+SImasakrzz [?\]: @Wulfii yes!
+SImasakrzz [?\]: Cerny kun jde zatim Zbynkovi?
+]
+;W[qc]
+;B[pc]
+;W[qd]
+;B[pe]
+;W[pb]
+;B[ob]
+;W[qb]
+;B[nb]
+;W[qf]C[CZBaron1 [-\]: jj, Zbynek vyhral konika, uz ho nemuze nikdo prekonat, pouze on sam sebe ;)
+]
+;B[ic]
+;W[nq]
+;B[qn]
+;W[pq]
+;B[qq]
+;W[qr]
+;B[oq]
+;W[pr]C[tomason [2d?\]: hrajou nějak rychle :)
+CZBaron1 [-\]: joseki..
+]
+;B[op]
+;W[or]
+;B[rq]
+;W[np]C[wolokom [4k\]: very ai
+]
+;B[mr]
+;W[lq]
+;B[lr]
+;W[jq]
+;B[mq]
+;W[qp]
+;B[rp]C[SIeracle [?\]: the type of moves you learn in the so imba go club :)
+]
+;W[po]C[SImasakrzz [?\]: You mean table football moves right
+]
+;B[oo]
+;W[lp]
+;B[nr]
+;W[kr]C[SImasakrzz [?\]: Still joseki? :D
+]
+;B[ci]
+;W[eh]C[tvojemama [?\]: to nevim jestli dopadlo moc imba
+]
+;B[rr]
+;W[mp]
+;B[qs]C[SIeracle [?\]: ne ono koukam na shin kgs na telefonu a zobrazilo mi to spatnou variantu, mb
+]
+;W[cn]
+;B[ff]C[tvojemama [?\]: ten O14 skok? to jsem taky koukal :-D
+CZBaron1 [-\]: Jarda mi tu hrabl do mysi, zadna imba ;)
+]
+;W[hd]
+;B[fd]
+;W[fc]
+;B[gd]C[SImasakrzz [?\]: Jardo nehrab tam Pulcikovi, divaci z toho maji arytmie
+]
+;W[hc]
+;B[gc]
+;W[gb]C[CZBaron1 [-\]: :D
+]
+;B[fb]
+;W[ib]
+;B[ga]
+;W[ha]
+;B[hb]
+;W[on]C[wolokom [4k\]: r 5
+wolokom [4k\]: always ugly
+]
+;B[ia]
+;W[no]
+;B[fi]
+;W[di]
+;B[dg]C[siskin5: Podle Ka train bylo dohrání ko opravdu velká chyba.
+iceweasel [-\]: shouldn't white play f13 before d11?
+]
+;W[dh]C[Pig [4d?\]: siskin: ale zase to bylo efektni :)
+siskin5: No, to jo... :)
+]
+;B[dj]
+;W[cj]
+;B[bi]
+;W[ej]
+;B[dk]
+;W[ei]
+;B[eg]
+;W[fh]
+;B[fg]C[Pig [4d?\]: klasicka zlinskahokejka, to se nezapomina :)
+]
+;W[ek]
+;B[dl]
+;W[el]
+;B[dm]
+;W[em]
+;B[dn]
+;W[en]C[CZBaron1 [-\]: kluci se ted zasmali
+]
+;B[do]
+;W[eo]C[Pig [4d?\]: to je super partie, borci se neboji prekvapivych variant
+]
+;B[co]
+;W[cp]C[iceweasel [-\]: i'd prefer black f13 at e8
+]
+;B[gh]
+;W[ii]
+;B[gj]
+;W[hk]
+;B[ql]
+;W[hh]
+;B[hg]
+;W[ig]
+;B[bp]
+;W[bq]
+;B[bo]
+;W[id]
+;B[jc]
+;W[hf]
+;B[gg]
+;W[pm]
+;B[rk]
+;W[mi]
+;B[br]
+;W[cr]
+;B[aq]
+;W[cq]
+;B[ep]
+;W[fp]
+;B[eq]
+;W[fq]
+;B[gk]
+;W[hl]
+;B[gl]
+;W[gm]
+;B[mj]
+;W[nj]
+;B[li]
+;W[lh]
+;B[ni]
+;W[mh]
+;B[nk]
+;W[oj]
+;B[ok]
+;W[mk]
+;B[ml]
+;W[lk]
+;B[pj]
+;W[lj]
+;B[nm]
+;W[lm]
+;B[qh]C[moyoman [?\]: What's the situation in bottom left? Can black do something there?
+]
+;W[qg]
+;B[er]
+;W[fr]
+;B[es]
+;W[bs]
+;B[ar]
+;W[ds]
+;B[rh]
+;W[oc]
+;B[mc]C[CZBaron1 [-\]: W 27 min., B 7 min. left
+]
+;W[pi]
+;B[oi]
+;W[mj]
+;B[qj]
+;W[ph]
+;B[og]C[Pig [4d?\]: to nakonec muze byt tesne, ne?
+]
+;W[rg]C[CZBaron1 [-\]: nema uz bily vic? jestli to Scurge vyhraje, tak je fakt demon, v jakem stylu :)
+Pig [4d?\]: pockat, Scurge mel prece porad vic : D
+Pig [4d?\]: ja jsem spis prekvapen, jak to Pisa stahnul
+tvojemama [?\]: ja ted spocital B+3
+Pig [4d?\]: a B je black nebo bily? :)
+]
+;B[ng]C[tvojemama [?\]: cerny
+tvojemama [?\]: :-)
+]
+;W[qo]C[CZBaron1 [-\]: aha, me prislo, ze to jde jasne za Pisou, kdyz tam Scurge lital na 5. lince :)
+]
+;B[ro]
+;W[pg]C[Pig [4d?\]: tak ty neuznavas vlivy, to vime :)
+Pig [4d?\]: ale mozna jsem Scurgovi pocital moc, jednu chvili jsem mysle ze ma o 10+ vice
+]
+;B[of]C[Pig [4d?\]: ale ja moc dobry v pocitani uzemi nejsem :)
+]
+;W[qm]
+;B[rm]C[CZBaron1 [-\]: ja vlivy obdivuji, jen s nimi neumim moc hrat... urcite ne takhle :D 
+tvojemama [?\]: ted M14, nebo muze bily jeste neco lepsiho?
+Pig [4d?\]: ja bych se taky bal, ale Scurgovi jsem veril, ze vi, co dela :)
+tomason [2d?\]: toPig - takový věci bys neměl dělat :)
+]
+;W[lf]C[Pig [4d?\]: hehe
+]
+;B[je]
+;W[if]
+;B[le]
+;W[me]
+;B[mf]
+;W[mg]
+;B[nf]C[SIkachnak [?\]: bílý to může na pohodu dojet
+]
+;W[ke]
+;B[ld]C[SIkachnak [?\]: ěk16
+SIkachnak [?\]: k16
+]
+;W[jd]
+;B[kf]
+;W[kd]
+;B[lg]
+;W[kc]
+;B[jb]
+;W[kb]C[tvojemama [?\]: co tahle vymena? mi prijde ze cerny ztratil 2 body cca?
+]
+;B[kh]
+;W[ki]
+;B[jh]
+;W[ih]
+;B[sg]
+;W[sf]
+;B[sh]
+;W[qe]C[tvojemama [?\]: ted tyjo H10 & L13?
+]
+;B[jf]
+;W[lb]
+;B[se]
+;W[rf]
+;B[ji]
+;W[jj]
+;B[jg]
+;W[mb]
+;B[nd]
+;W[na]
+;B[od]
+;W[oa]
+;B[hj]
+;W[ij]
+;B[mn]
+;W[ln]C[Pig [4d?\]: mne prijde, ze vydelal, ale v koncovce jsem jeste horsi nez v pocitani uzemi :D
+tvojemama [?\]: sakra, to H10 prece moh bily zahrat jako prvni, ne?
+decros [3d\]: jj
+]
+;B[fl]
+;W[fm]C[moyoman [?\]: Scurge ma jenom jednu skupinu.
+SImasakrzz [?\]: So imba!
+tvojemama [?\]: :-D
+]
+;B[ll]
+;W[kl]
+;B[nl]
+;W[pl]
+;B[pk]C[Pig [4d?\]: ve starych cinskych pravidlech by mel 4 body navic, tam se odevzdavaly souperi 2 sutry za kazdou skupinu :)
+]
+;W[mo]
+;B[ka]
+;W[la]
+;B[ja]
+;W[ps]
+;B[rs]C[tvojemama [?\]: omg, ted mel hrat zase imo R11
+]
+;W[qi]
+;B[ri]
+;W[ge]
+;B[fe]C[tvojemama [?\]: aha, nvm
+]
+;W[fs]
+;B[ap]
+;W[dr]
+;B[as]
+;W[dq]
+;B[cs]
+;W[pn]
+;B[rn]
+;W[bs]
+;B[ie]
+;W[he]
+;B[cs]
+;W[rl]
+;B[sl]
+;W[bs]
+;B[kj]
+;W[kk]
+;B[cs]
+;W[nh]
+;B[oh]
+;W[bs]
+;B[pa]
+;W[qa]
+;B[cs]
+;W[nn]
+;B[mm]
+;W[bs]
+;B[gi]C[tvojemama [?\]: to je napeti :-)
+tomason [2d?\]: Ano, nenapínej nás Půlčo :)
+CZBaron1 [-\]: AGA pravidla, tak spekuluje, jestli neni lepsi to ko jeste nespojovat :)
+]
+;W[cs]
+;B[pf]
+;W[gf]C[tomason [2d?\]: v těch aga pravidlech je, že poslední tah musí zahrát bílý, ale co když poslední neutrál zahraje černý? Tak si bílý musí plácnout do území? 
+]
+;B[hi]
+;W[fj]
+;B[fk]
+;W[ol]
+;B[om]C[tymak [2d?\]: pokud máš dost ko hrozeb, tak je urcite lepší vzít neutrál a bojovat dál...co se stane, kdybys to ko prohrál nemám spočítané
+]
+;W[]
+;B[]C[CZBaron1 [-\]: prislo mu, ze nema dost hrozeb
+moyoman [?\]: Bily v tom pripade pasuje dvakrat.
+tvojemama [?\]: ale potrebujes vic hrozeb nez je neutralu, je to tak?
+CZBaron1 [-\]: W+6,5
+CZBaron1 [-\]: thx for watching
+decros [3d\]: gg
+tvojemama [?\]: huh, tak to jsem pocital hodne mimo
+tvojemama [?\]: super hra
+tvojemama [?\]: moc diky za prenos!
+tymak [2d?\]: jezis, tak co spekuluje nad posledním ko, když vede o komi :-)..jinak super hra
+Pig [4d?\]: jj, super, diky moc za prenos
+tomason [2d?\]: díky za přenos
+CZBaron1 [-\]: tymak: mel furu casu 
+SIeracle [?\]: juchu! diky za prenos :)
+CZBaron1 [-\]: Zitra se pokracuje v 9:30, ale to uz bude prenaset nekdo jiny. Mejte se
+SImasakrzz [?\]: Gggg!!! Eo scurga
+SImasakrzz [?\]: Cau Pu
+]
+;W[]TW[ma][pa][ra][sa][rb][sb][rc][sc][rd][sd][re][se][li][kj][ik][jk][il][jl][hm][im][jm][km][fn][gn][hn][in][jn][kn][fo][go][ho][io][jo][ko][lo][oo][ep][gp][hp][ip][jp][kp][op][pp][eq][gq][hq][iq][kq][mq][oq][er][gr][hr][ir][jr][lr][mr][nr][es][gs][hs][is][js][ks][ls][ms][ns][os]TB[aa][ba][ca][da][ea][fa][ha][ab][bb][cb][db][eb][gb][ib][ac][bc][dc][ec][fc][nc][oc][ad][bd][dd][ed][md][ae][be][de][ee][me][ne][oe][af][bf][df][ef][lf][ag][kg][ah][ai][si][aj][bj][cj][rj][sj][ak][bk][ck][qk][sk][al][bl][cl][rl][am][bm][cm][sm][an][bn][cn][sn][ao][so][sp][sq][sr][ss])

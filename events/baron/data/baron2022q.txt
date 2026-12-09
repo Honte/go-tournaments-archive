@@ -1,0 +1,19 @@
+; TC[T221111C]
+; CL[A]
+; EV[Go Baron Preliminary]
+; PC[CZ, Praha]
+; DT[2022-11-11,2022-11-13]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Fidrmuc Ondrej                 4d CZ  Imba 5+/w 4+/b 2+/b 3+/w 2+/w     5     1 |12501247
+   2 Dach Zbynek                    4d CZ  BMik 7+/b 3+/w 1-/w 4+/w 1-/b     3     2 |10233872
+   3 Cipra Petr                     3d CZ  CPis 6+/b 2-/b 5+/b 1-/b   0=     2     3 |10249503
+   4 Kouba Petr                     4d CZ  APWS 8+/b 1-/w 6+/b 2-/b   0=     2     3 |14533926
+   5 Mirka Jakub                    3d CZ  Plze 1-/b   0+ 3-/w   0=   0=     1     5 |10262934
+   6 Knecht Richard                 4d CZ  Brno 3-/w 7+/w 4-/w   0=   0=     1     5 |10462650
+   7 Kachyna Ondrej                 3d CZ  Brno 2-/w 6-/b   0=   0=   0=     0     7 |14725876
+   8 Valasek Petr                   3d CZ  TFMi 4-/w   0-   0=   0=   0=     0     7 |10333653

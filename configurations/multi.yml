@@ -43,6 +43,8 @@ events:
     prefix: czwgc
   - id: czjgc
     prefix: czjgc
+  - id: baron
+    prefix: baron
   - id: skgc
     prefix: skgc
   - id: iegc

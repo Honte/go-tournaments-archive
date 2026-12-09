@@ -1,0 +1,283 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[Go Baron: Kouba (w) - Kužela (b)]PW[Petr Kouba]PB[Martin Kužela]WR[3d]BR[4d]DT[2016-11-18]EV[Go Baron]RO[2]PC[Prague]RE[W+Resign]
+;B[dp]
+;W[pd]
+;B[dd]
+;W[pq]
+;B[qo]
+;W[op]
+;B[qj]
+;W[fq]
+;B[jp]
+;W[cm]
+;B[eq]
+;W[fp]
+;B[dn]
+;W[co]
+;B[do]
+;W[hp]C[
+
+-- chat --
+Tarqeq: that is the position so far
+
+]
+;B[pm]C[
+
+-- chat --
+Tarqeq: both opponents are spending a lot of time on the opening
+
+]
+;W[bp]
+;B[cq]
+;W[dm]
+;B[fn]
+;W[em]
+;B[fo]
+;W[hn]
+;B[fm]
+;W[hl]
+;B[fk]
+;W[di]
+;B[cf]
+;W[ch]
+;B[gj]
+;W[kn]C[
+
+-- chat --
+Tarqeq: black has 20 minutes left, white has 28 minutes left
+Tarqeq: looking on my left, Jitka BÃ¡rtovÃ¡ and Petr Cipra seem to be playing much more volatile game
+
+]
+;B[lo]
+;W[ln]
+;B[no]C[
+
+-- chat --
+Tarqeq: any guesses for the next moves? :-)
+Tarqeq: both players have taken a short recess, apparently, with 15 minutes for black and 23 minutes for white
+Tarqeq: alright, white is back
+Tarqeq: both players are back to the board, Petr Kouba finally responds
+
+]
+;W[qp]
+;B[ro]C[
+
+-- chat --
+Tarqeq: and Martin KuÅ¾ela soon after
+Tarqeq: this is a second round of the preliminaries, 12 best Czech players compete in this tournament
+Tarqeq: the winner gets the right to challenge last years winner, LukÃ¡Å¡ PodpÄra (7d)
+
+]
+;W[po]
+;B[pn]
+;W[oo]
+;B[nn]
+;W[on]
+;B[om]
+;W[ko]C[
+
+-- chat --
+hajoucha: Where is the game being played?
+
+]
+;B[np]C[
+
+-- chat --
+Tarqeq: in Prague
+Tarqeq: I can be more specific :-)
+
+]
+;W[nq]
+;B[mq]C[
+
+-- chat --
+Tarqeq: it is something of an office
+Tarqeq: I am watching four of the players, there are six more in other rooms, most of whom have even better rating
+hajoucha: I see, thanks. 
+
+]
+;W[nr]
+;B[mr]
+;W[lp]
+;B[mp]
+;W[kp]
+;B[jq]
+;W[nm]
+;B[mm]
+;W[nl]
+;B[ml]
+;W[nk]
+;B[mk]C[Martin KuÅ¾ela [4d\] (black) - 5 minutes main time left
+Petr Kouba [3d\] (white) - 7 minutes main time left
+]
+;W[nj]
+;B[mn]
+;W[kq]
+;B[kr]
+;W[lr]
+;B[ms]
+;W[jr]
+;B[qr]
+;W[pr]C[
+
+-- chat --
+Tarqeq: both players are almost in byo-yomi
+
+]
+;B[qq]
+;W[rp]
+;B[rq]
+;W[sp]
+;B[ps]C[
+
+-- chat --
+lemonjin: ko
+Tarqeq: apologies for delay
+Tarqeq: yes, ko
+
+]
+;W[ql]
+;B[rm]
+;W[rs]
+;B[qs]
+;W[os]
+;B[or]
+;W[oq]
+;B[ns]
+;W[sq]
+;B[or]
+;W[gl]
+;B[pp]
+;W[fl]
+;B[fr]
+;W[gr]
+;B[dr]
+;W[br]
+;B[bq]
+;W[aq]
+;B[gs]
+;W[hr]
+;B[cn]
+;W[bn]
+;B[cp]
+;W[bo]
+;B[qg]
+;W[fc]
+;B[dc]
+;W[bf]
+;B[bg]
+;W[ce]
+;B[be]
+;W[df]
+;B[cg]
+;W[dg]
+;B[de]
+;W[bh]
+;B[af]
+;W[fe]
+;B[li]
+;W[ph]
+;B[pg]
+;W[nh]
+;B[og]
+;W[ng]
+;B[nf]
+;W[mf]
+;B[me]
+;W[lg]
+;B[lf]
+;W[mg]
+;B[ne]
+;W[le]
+;B[ld]
+;W[kf]
+;B[qc]
+;W[qd]
+;B[pc]
+;W[oc]
+;B[ob]
+;W[rc]
+;B[od]
+;W[nc]
+;B[nb]
+;W[mc]
+;B[lc]
+;W[rb]
+;B[pb]
+;W[re]
+;B[jd]
+;W[ij]
+;B[ks]
+;W[qi]
+;B[ri]
+;W[rj]
+;B[rk]
+;W[pj]
+;B[sj]
+;W[qk]
+;B[ir]
+;W[rl]
+;B[pe]
+;W[rh]
+;B[io]
+;W[jo]
+;B[ip]
+;W[in]
+;B[ji]
+;W[mj]
+;B[lj]
+;W[lk]
+;B[kl]
+;W[ii]
+;B[qe]
+;W[rd]
+;B[he]
+;W[ie]
+;B[id]
+;W[hf]
+;B[if]
+;W[je]
+;B[gf]
+;W[hd]
+;B[ge]
+;W[gd]
+;B[ff]
+;W[ee]
+;B[ef]
+;W[ic]
+;B[eh]
+;W[dh]
+;B[jc]
+;W[hb]
+;B[hg]
+;W[jb]
+;B[ei]
+;W[kd]
+;B[mb]
+;W[eg]
+;B[fg]
+;W[ej]
+;B[ek]
+;W[fh]
+;B[fi]
+;W[gh]
+;B[hh]
+;W[gi]
+;B[bl]
+;W[bm]
+;B[fj]
+;W[hi]
+;B[dj]
+;W[gg]
+;B[hf]
+;W[ih]
+;B[bi]
+;W[ah]
+;B[ci]
+;W[jf]
+;B[el]
+;W[ck]
+;B[bk]
+;W[dk]C[W+R
+])

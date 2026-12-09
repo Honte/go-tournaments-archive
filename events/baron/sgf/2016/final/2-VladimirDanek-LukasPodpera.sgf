@@ -1,0 +1,102 @@
+(;CA[utf-8]FF[4]ST[2]RU[AGA]OT[1x30 byo-yomi]AP[CGoban:3]SZ[19]GM[1]GN[Go Baron title match, game 2\: Daněk (b) - Podpěra (w)]
+EV[Go Baron]RO[2]DT[2016-12-03]PC[Prague]PB[Vladimír Daněk]BR[5d]PW[Lukáš Podpěra]
+WR[7d]KM[7.5]TM[3600]RE[W+Resign]MULTIGOGM[1]
+;B[pd];W[dd];B[pq];W[dp];B[pk];W[nc];B[lc];W[qf];B[pf];W[pg];B[of];W[qd];B[qe];W[re]
+;B[pe];W[rg];B[qc];W[rd];B[og];W[ph];B[gd]C[GoBaron1 [-\]\: Lukáš is leading 1-0 after yesterday's game
+GoBaron1 [-\]\: 3 wins are required to get the title and the golden first prize
+]
+;W[df]C[Oni [-\]\: time settings?
+];B[rc]C[GoBaron1 [-\]\: Fischer time, 60 min + 30 s per move
+GoBaron1 [-\]\: that makes for a ~4h game
+]
+;W[jc];B[ld];W[gf];B[id];W[if];B[hg];W[hf];B[jd];W[pc];B[oc];W[dk];B[jp]C[elsky [1d\]\: so far the wall doesnt do much how to use it
+elsky [1d\]\: i mean h14 for w
+]
+;W[po]C[GoBaron1 [-\]\: use it to erase black?
+];B[qp]C[elsky [1d\]\: generally- it looks pretty useless
+]
+;W[op];B[oq];W[mp];B[np];W[no];B[nq];W[mm];B[lq];W[fq]C[GoBaron1 [-\]\: w down to 31 min, b still 54 min left
+]
+;B[ci];W[ck];B[ce];W[cf]C[Tictactoe [-\]\: who is the transcriber/relayer today?
+]
+;B[ff]C[GoBaron1 [-\]\: Laman, all day, every day \:)
+Uberdude [3d\]\: what is meaning of q17? probe to get s18 yose because he fears black might q18 and s18 later?
+]
+;W[gg];B[fe];W[de]C[Uberdude [3d\]\: why not white f15? squeeze seems ok
+];B[eh]
+;W[fi];B[fh];W[gh];B[ei];W[fj];B[fg];W[fc];B[gc];W[gb];B[hb];W[fb]C[sheeryjay [?\]\: GoBaron1 - so do you want me to come today? ;-)  ... I would not like to break your "all day, every day"  ... but ;-)
+]
+;B[km]C[GoBaron1 [-\]\: sheeryjay\: come any time \:)
+shark [4k\]\: l7 it is, looks fine, i was wondering for ages where to play best in this situation
+shark [4k\]\: g12 looks scary
+RiFLoK [3k\]\: g11 h10 
+RiFLoK [3k\]\: r5 and p12 really big?
+GoBaron1 [-\]\: i'd say w won't make much with his walls, but he got a good cash in the upper left
+sheeryjay [?\]\: Okie, I'll come transcribe today. Could you PM me the address, I can't seem to be able to find it \:-(. Also if I PM you will it make sound and disturb players or can I PM you?
+GoBaron1 [-\]\: sheeryjay\: let's move to cz room chat
+]
+;W[mk];B[cp];W[co];B[dq];W[ep];B[bq];W[bo];B[er];W[fr];B[cr];W[qo];B[nj];W[mj];B[ni]
+;W[im];B[mn];W[ln];B[nn];W[mo];B[lm]C[GoBaron1 [-\]\: w 9 min, b 29 min left
+];W[nm]
+;B[on];W[pm];B[lo];W[om];B[kn];W[oo];B[qi]C[elsky [1d\]\: looks like great result for b
+]
+;W[qh];B[il];W[hl];B[ik];W[hk];B[hj];W[hm];B[kk];W[mq];B[mr];W[lp];B[kq];W[lr];B[kr]
+C[anton007 [-\]\: o2 m1 r3 
+];W[pi];B[pj];W[nk];B[ri];W[rh];B[rk];W[rm];B[oj];W[mi]
+;B[ej];W[fk]C[shark [4k\]\: not sente because of q17 o17  aji?
+shark [4k\]\: at n11 
+]
+;B[ek];W[el]C[shark [4k\]\: well guess b has too many libs anyway
+];B[fl];W[gi]
+C[anton007 [-\]\: now b have big endgame b9 
+Meruem92 [3d\]\: doesn't b9 only work with a stone around b13?
+]
+;B[ki];W[nh];B[oh]C[shark [4k\]\: is w even alive there?
+shark [4k\]\: at r5 
+Meruem92 [3d\]\: m12 connects
+GoBaron1 [-\]\: that's the current topic
+anton007 [-\]\: w can play o2 m1 r3 
+Meruem92 [3d\]\: so i'd say it's alive
+]
+;W[kh];B[jh];W[lh];B[mg];W[mh];B[oi];W[jg]C[anton007 [-\]\: b is ahead
+];B[ih]C[GoBaron1 [-\]\: w 7 min, b 25 min left
+anton007 [-\]\: w must play 02..
+]
+;W[ng]C[shark [4k\]\: does he get endgame in the corner then or why?
+shark [4k\]\: seems rather that the l4  aji gets killed
+Meruem92 [3d\]\: i think he's implying something like o2 m1 r3
+]
+;B[ho]C[Meruem92 [3d\]\: but can't see a real working sequence so far....
+];W[gn]
+C[anton007 [-\]\: no problem with s7 stone
+Meruem92 [3d\]\: anton, can you write the whole sequence? because i'm missing it
+anton007 [-\]\: o2 m1 r3 s3 r2 q4 s4 s5 t4 t5 q2 t3 s4 
+]
+;B[dl];W[em]C[pipikani\: not s4 after r3?
+];B[bl]C[Meruem92 [3d\]\: that's what i've been reading too...
+anton007 [-\]\: lol. i am idiot
+]
+;W[cl]C[fujichan [2d\]\: B win with that no ?
+papadog [5k\]\: b ahead
+Dino9 [-\]\: I think w is ahead a little ~5pts
+]
+;B[db];W[dc]C[papadog [5k\]\: no_way from my scope of view, danek doing well this game
+]
+;B[fd];W[eb]C[anton007 [-\]\: w is behind
+];B[bf]C[Dino9 [-\]\: Hane in top right corner is big
+a2g [3k\]\: why didnt w b9 instead of c8 ?
+]
+;W[bg];B[bd];W[cd];B[bh];W[be];B[bk];W[bj];B[cj];W[bm];B[aj];W[al];B[bi];W[bp];B[cq]
+;W[me];B[md];W[ne];B[nd];W[pb];B[ob];W[rb];B[qb];W[sc];B[pa];W[ha]C[GoBaron1 [-\]\: w 7 min, b 15 min left
+]
+;B[ia];W[ib];B[ga];W[hc];B[ic];W[ha];B[sf];W[rf];B[hb];W[nr];B[ls];W[ha];B[sh];W[sg]
+;B[hb]C[RiFLoK [3k\]\: a3?
+];W[aq];B[ar];W[ha];B[cm];W[dm];B[hb]C[papadog [5k\]\: why b h19? risky
+GoBaron1 [-\]\: b confident enough to wrap up the game?
+]
+;W[jj];B[hd];W[ij];B[kj];W[jl];B[jk]C[Meruem92 [3d\]\: l5 is a big ko now
+];W[jm]
+;B[kl];W[jo]C[Meruem92 [3d\]\: unless it's not a ko anymore
+];B[kp];W[ko];B[jn]
+;W[io];B[in];W[ip];B[hq];W[hn]C[GoBaron1 [-\]\: black resigned
+])

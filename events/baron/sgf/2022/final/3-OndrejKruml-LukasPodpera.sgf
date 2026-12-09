@@ -1,0 +1,274 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[3600]OT[1x30 byo-yomi]
+GN[Go Baron Finals, game 3, Podpera (w) - Kruml (b)]PW[Lukáš Podpěra]PB[Ondřej Kruml]WR[7d]BR[6d]DT[2023-01-07]RO[3]PC[Praha]US[Veedee]C[CZBaron1 [-\]: Welcome
+CZBaron1 [-\]: Czech Go Baron finals, match best of 5, game 3
+CZBaron1 [-\]: Ondrej Kruml leads 2-0
+krabicka [2d?\]: Bude stream na Youtube, pokud technika nezklame, začátek cca ve 4 :)
+tvojemama [?\]: kdo bude streamovat? ty a kachnak jako minule?
+vajnstejn [?\]: na tuhle hru se hodně těším, Lukan bude pod velkým tlakem, ale určitě bych ho ještě neodepisoval
+]RE[W+Resign]
+;B[qd]
+;W[dc]
+;B[cp]
+;W[pq]
+;B[nc]
+;W[qn]C[krabicka [2d?\]: já, pisa na telefonu - snad to bude fungovat
+]
+;B[ce]C[tvojemama [?\]: thx!
+]
+;W[ep]
+;B[eo]
+;W[fo]
+;B[en]
+;W[dp]
+;B[co]
+;W[cq]
+;B[fp]
+;W[fq]
+;B[gp]
+;W[gq]
+;B[hp]
+;W[hq]
+;B[ip]
+;W[iq]
+;B[jp]
+;W[bq]C[to1al [1d?\]: A kde bude stream?
+krabicka [2d?\]: na youtube - pošlu link pak
+]
+;B[fd]C[comeon [?\]: f16 - that's the spirit:)
+]
+;W[de]
+;B[dd]
+;W[ed]
+;B[cd]
+;W[ee]
+;B[ec]
+;W[fc]
+;B[eb]
+;W[gd]C[krabicka [2d?\]: Takže stream jede https://youtu.be/0llbjEbRKbI
+Zleon [2d?\]: link nefunguje
+krabicka [2d?\]: teď
+Zleon [2d?\]: jo uz
+]
+;B[db]
+;W[fe]
+;B[cg]
+;W[qi]
+;B[fh]C[bro [?\]: bring it on Lukan
+]
+;W[kq]
+;B[kp]
+;W[lq]
+;B[pm]
+;W[pn]
+;B[nm]C[segev [1k\]: b moyo terrify :)
+]
+;W[kc]
+;B[qk]
+;W[qf]
+;B[ii]
+;W[dk]C[Veedee [-\]: Takhle pomalu ještě nehráli
+Veedee [-\]: surprise !
+Veedee [-\]: I would guess that W is going to win without fighting, has lot of points
+CZBaron1 [-\]:  už se těším na byoyomi :(
+krabicka [2d?\]: Nový odkaz https://youtu.be/3OT274Fbdp4, omluvám se teď zkusím lepší net
+Veedee [-\]: byoyomi does not exist
+krabicka [2d?\]: https://youtu.be/3OT274Fbdp4
+]
+;B[ci]C[CZBaron1 [-\]: so time pressure
+tymak [2d?\]: btw, zapisuje pořád Laman?
+Veedee [-\]: ted Jana
+Veedee [-\]: rano ja
+Veedee [-\]: chceš zapsat partii zitra?
+CZBaron1 [-\]: B 39 min, W 42 min
+]
+;W[fl]
+;B[cm]
+;W[gj]C[tymak [2d?\]: bohuzel se do Prahy nedostanu
+to1al [1d?\]: Zítra se bude ještě hrát?
+CZBaron1 [-\]: to záleží ...
+]
+;B[gi]C[Veedee [-\]: all 3 last moves by B were weak
+segev [1k\]: didnt understand c11 but c7 was crucial
+segev [1k\]: g11 understandable, even i think good move
+]
+;W[hl]C[Tanguy [1p\]: there were few ways to just live on the left side or erase in sente big time, but lukan went all in with that "erase the whole moyo"
+tvojemama [?\]: ai agrees with the last 3 moves losing 2-3 pts each,
+Tanguy [1p\]: there is lot of space, but it gives black some chances imo, perhaps with a future double attack on top or right group
+tvojemama [?\]: last w way bad as well tho, next B G7 is supposedly good
+tvojemama [?\]: but it still is even game (black losing by +- 5pts)
+Tanguy [1p\]: maybe black was slack, but i don't like white plan...while he managed to enter, black fixed his two main weaknesses (c11 and c7) and now g7 in sente
+Tanguy [1p\]: 5 points is not an even game :) But this fight is kinda pointless to estimate by points right now, mistakes will be made 
+DaCat [7d\]: i don't mind black's play
+DaCat [7d\]: very solid shapes, get to attack relaxed for the rest of the game
+segev [1k\]: c11 was crucial there?
+DaCat [7d\]: maybe it's my style :D
+Tanguy [1p\]: agreed
+Tanguy [1p\]: my style as white i would have played b7 instead of d9 ^^
+DaCat [7d\]: :D
+DaCat [7d\]: still, this looks like something we could play @Tanguy
+Tanguy [1p\]: I wouldn't dare to crawl like lukan did on the bottom
+DaCat [7d\]: xD
+Tanguy [1p\]: that's a bit too much xd
+DaCat [7d\]: hmm last game we played you had like 20 stones on the third line on move 25 
+DaCat [7d\]: ;)
+Tanguy [1p\]: i must have reasons to play wrong
+DaCat [7d\]: AI even liked it
+Tanguy [1p\]: that's a reason :d
+]
+;B[jk]C[DaCat [7d\]: hmm f10 looked like a vital point
+DaCat [7d\]: no takers?
+]
+;W[fn]C[farfrom [1k\]: G7 better avoided this
+farfrom [1k\]: noe black must work for K4
+Tanguy [1p\]: i think ondra should push m4
+Tanguy [1p\]: i bet lukan answers n3
+Tanguy [1p\]: would help a lot for the fight xd
+DaCat [7d\]: ahahha
+DaCat [7d\]: savage
+ben0 [7d\]: so double elimination didnt work for Lukan, bo3 also didnt work, and it seems bo5 also wont be a suitable option for him for the next pro quali, what is left I wonder
+DaCat [7d\]: xD
+DaCat [7d\]: I predicted next pro quali would be bo5
+DaCat [7d\]: but only in the finals
+DaCat [7d\]: maybe both players get the title if it's a half point
+]
+;B[bl]C[ben0 [7d\]: it would be a bo..."infinite until Lukan gets the lead"
+]
+;W[jl]
+;B[kl]
+;W[jm]
+;B[km]
+;W[ik]C[Veedee [-\]: Ondrej Kruml is the organizer of next pro qual.   ;)
+]
+;B[jj]
+;W[kn]C[cezary [4d\]: I guess there could be some gratification if you can consistently get to the second place
+]
+;B[lp]C[KA0S [4d?\]: Considering the nature of the tournament, that would mean that every year there's one player that goes past you as the last years winner won't be participating. That sound much more frustrating than gratificating to me
+ben0 [7d\]: n5 looks nice here
+CZBaron1 [-\]: B: 8 min 30sec, W: 24 min left
+]
+;W[in]
+;B[ln]
+;W[bk]
+;B[bj]
+;W[em]C[Tanguy [1p\]: re, what happened
+]
+;B[of]C[Tanguy [1p\]: easy life with points, need some magic
+Tanguy [1p\]: b8 is...
+Tanguy [1p\]: good ?
+]
+;W[rd]
+;B[rc]
+;W[re]
+;B[pc]
+;W[ph]
+;B[ck]C[Tanguy [1p\]: black played an incredible number of slack moves this game :/
+Tanguy [1p\]: had to s15 and fight
+Tanguy [1p\]: s15 r15 s17 q16 r17 s14 t16 p15 o15 
+Tanguy [1p\]: then try h17 i dunno
+Tanguy [1p\]: this is too easy for white everywhere
+]
+;W[fb]C[rlucas [5d\]: yeah s17 was bad
+rlucas [5d\]: game still seems close though
+]
+;B[jc]C[Tanguy [1p\]: doesn't look like visually
+Tanguy [1p\]: or from the flow of the game at least
+]
+;W[jd]
+;B[kb]C[rlucas [5d\]: there might be something here
+rlucas [5d\]: white l16 b j18
+cezary [4d\]: how many points do you consider close at this point
+rlucas [5d\]: within komi
+]
+;W[jb]
+;B[ic]
+;W[ib]C[Tanguy [1p\]: depends on the game in fact
+Tanguy [1p\]: if it's just easy yose til the end, 5 points is gg, if it's situation like this, 5 points is comebackable
+Tanguy [1p\]: but lukan is strong at making the situation turning into easy yose
+Tanguy [1p\]: i want to see p11 for black at some point
+]
+;B[id]C[tomason [2k?\]: there are some photos at https://goweb.cz/2023/01/finale-go-barona/ , both in nice dress:)
+]
+;W[lb]
+;B[kd]
+;W[lc]
+;B[je]
+;W[nh]
+;B[mq]
+;W[qm]
+;B[pl]
+;W[mr]
+;B[nr]
+;W[nq]
+;B[mp]
+;W[or]
+;B[lr]
+;W[ns]
+;B[jq]C[rlucas [5d\]: game looks really hard for black now
+segev [1k\]: w got himself really big corner in exchnge for that invade
+rlucas [5d\]: mostly just yose left
+Tanguy [1p\]: i'm afraid that's not going to be an entertaining yose guys xD
+farfrom [1k\]: Like watching Real Madrid
+]
+;W[lh]
+;B[hj]
+;W[dm]
+;B[cn]
+;W[fj]
+;B[rk]
+;W[kr]
+;B[jr]
+;W[ls]C[KA0S [4d?\]: Oh wow, I would have been too afraid to leave top right white group like that
+]
+;B[sn]C[CZBaron1 [-\]: B has 32 sec, W 10 min left
+CZBaron1 [-\]: Fisher time each move gains 30 sec
+]
+;W[ro]C[KA0S [4d?\]: Ah thanks, was just about to ask about that
+]
+;B[so]
+;W[sp]
+;B[rp]
+;W[sm]
+;B[sq]
+;W[rn]
+;B[pp]
+;W[qq]
+;B[qp]
+;W[op]
+;B[oo]
+;W[po]
+;B[np]
+;W[oq]
+;B[on]
+;W[rq]
+;B[hs]
+;W[fs]
+;B[oi]
+;W[oh]
+;B[rh]
+;W[ri]
+;B[si]
+;W[sj]
+;B[sg]
+;W[rg]C[cezary [4d\]: you have a really nice goban there!
+]
+;B[qg]
+;W[rf]C[cezary [4d\]: black stones also look properly oiled (if i see correctly) nice attention to detail by the organisers :)
+]
+;B[rj]
+;W[qh]
+;B[sk]
+;W[sf]
+;B[dj]
+;W[hk]
+;B[bp]C[cezary [4d\]: looks like lukan has this one in the bag
+]
+;W[na]
+;B[ob]
+;W[mj]C[CZBaron1 [-\]: W+res
+KA0S [4d?\]: Next games tomorrow?
+CZBaron1 [-\]: yes, tomorrow at 9:30 CET
+KA0S [4d?\]: Thanks for scribing
+CZBaron1 [-\]: zour welcome
+CZBaron1 [-\]: your welcome
+])

@@ -1,0 +1,441 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[Go Baron: Daněk (w) - Hora (b)]PW[Vladimír Daněk]PB[Jan Hora]WR[5d]BR[6d]DT[2016-11-20]EV[Go Baron]RO[5]PC[Prague]RE[W+2.50]
+;B[cp]
+;W[pq]
+;B[dc]
+;W[pc]
+;B[qn]
+;W[ep]
+;B[pe]
+;W[qe]
+;B[qf]
+;W[qd]
+;B[pg]
+;W[nc]C[GoBaron1 [-\]: 4 players left, Hora is the only one undefeated
+GoBaron1 [-\]: (left in the competition)
+]
+;B[qk]
+;W[cq]C[GoBaron1 [-\]: any player with two losses gets eliminated
+GoBaron1 [-\]: the overall winner after today will challenge Lukáš Podpěra for the Go Baron title
+nidza92 [-\]: that's a cool name
+]
+;B[iq]
+;W[bp]
+;B[lq]
+;W[qo]C[kryft [1k\]: Is this basically the Czech national championship, or is there a separate tournament for that?
+]
+;B[qp]C[GoBaron1 [-\]: Czech Championship is a separate event
+tymak [-\]: czech championship is different tournament...this is like czech honinbo tournamet
+GoBaron1 [-\]: with longer tradition but smaller prizemoney
+]
+;W[pp]
+;B[ro]
+;W[po]C[kryft [1k\]: Ah :)
+Hipparion [-\]: longer tradition than for the Honinbo ?
+GoBaron1 [-\]: no
+GoBaron1 [-\]: Championship has longer tradition than Baron
+]
+;B[qq]C[Hipparion [-\]: ah
+]
+;W[rn]
+;B[rp]
+;W[ql]
+;B[pn]
+;W[on]
+;B[pm]
+;W[pl]
+;B[om]
+;W[rm]
+;B[pr]
+;W[or]
+;B[qr]
+;W[np]
+;B[nm]C[Liso66 [?\]: And what about new inspiration: GoBaron vs Czech go AI? 
+]
+;W[lp]
+;B[kp]
+;W[lo]C[Zonked [3d\]: w p1 sente against corner.
+]
+;B[qj]
+;W[ok]
+;B[nk]
+;W[nj]
+;B[ko]
+;W[mq]
+;B[lr]
+;W[ln]
+;B[lm]
+;W[oi]
+;B[od]
+;W[oc]
+;B[re]
+;W[kn]
+;B[lj]
+;W[li]
+;B[ki]
+;W[kj]
+;B[lk]C[Hipparion [-\]: since R8 this game looks too easy for w in my opinion
+]
+;W[lh]
+;B[kh]
+;W[jj]
+;B[jl]
+;W[lg]
+;B[kg]
+;W[kf]
+;B[ih]
+;W[hj]
+;B[jf]C[tymak [-\]: isnt O4 group in danger?
+]
+;W[lf]
+;B[hl]
+;W[fj]C[kono: it lives or runs
+GoBaron1 [-\]: w would probably show one move and say "alive, no?"
+kono: B has no time to run with this group, it is B's decision whether to close it or prevent eyes
+]
+;B[je]
+;W[io]C[kono: sorry :D. He reads my comments aparemntly
+]
+;B[fl]
+;W[dj]
+;B[ld]
+;W[me]
+;B[dl]
+;W[df]C[GoBaron1 [-\]: w 19 min, b 6 min left
+]
+;B[dq]
+;W[dp]
+;B[co]
+;W[bo]
+;B[eq]C[comfyditch [1k\]: why did they start with so little time? what is the occasion?
+GoBaron1 [-\]: Go Baron qualification tournament
+]
+;W[cr]
+;B[fp]C[GoBaron1 [-\]: but the games are played with Fischer time 45 min + 20 s pre move
+comfyditch [1k\]: \]but only 45 mns?
+]
+;W[cn]C[GoBaron1 [-\]: with 20 s bonus per each move, it is not so short time
+kono: 20s per move is approx another 50 mins
+]
+;B[no]C[kono: remember B's 6 mins may increase
+]
+;W[im]
+;B[il]
+;W[mr]C[comfyditch [1k\]: go on.....
+comfyditch [1k\]:  I see
+comfyditch [1k\]: a reasonable system
+]
+;B[gq]C[comfyditch [1k\]: buy time with ko threats
+]
+;W[km]C[comfyditch [1k\]: for
+]
+;B[kl]
+;W[mm]
+;B[ml]
+;W[ll]
+;B[gi]
+;W[lm]
+;B[kk]C[kono: maybe W could afford E6 before this ko?
+oyo [5k\]: What now for white? Can he continue the attack?
+]
+;W[nn]
+;B[oo]
+;W[mn]
+;B[gj]
+;W[cc]
+;B[cd]
+;W[dd]
+;B[bd]C[comfyditch [1k\]: w need only keep b from getting pts
+]
+;W[cb]
+;B[db]
+;W[ed]
+;B[fc]C[cekalo [1k\]: who is winning
+GoBaron1 [-\]: w 11 min, b 1 min left
+]
+;W[ce]
+;B[be]
+;W[bf]
+;B[cg]
+;W[cf]
+;B[bb]C[cekalo [1k\]: o8
+]
+;W[fi]C[liusasori [3d\]: o8 is small there
+liusasori [3d\]: only 12 points gote, is not even big yose
+]
+;B[fh]
+;W[eh]C[cekalo [1k\]: you need to start small
+]
+;B[nl]C[cekalo [1k\]: and make your way up 
+liusasori [3d\]: ok maybe it was the right time :)
+]
+;W[mj]
+;B[mk]
+;W[gh]
+;B[fg]
+;W[gk]
+;B[hi]
+;W[fk]
+;B[hk]
+;W[gl]
+;B[fm]
+;W[en]
+;B[dm]
+;W[go]
+;B[fo]
+;W[fn]
+;B[gm]C[cekalo [1k\]: d6
+]
+;W[eo]
+;B[hm]
+;W[fr]
+;B[fq]
+;W[jr]
+;B[kq]C[cekalo [1k\]: i see dead b stones
+kolayn112 [2k\]: м1
+]
+;W[hr]
+;B[hq]
+;W[ir]
+;B[jn]
+;W[jq]
+;B[jm]
+;W[op]
+;B[jp]C[cekalo [1k\]: g6
+]
+;W[gr]
+;B[ho]
+;W[ff]C[kolayn112 [2k\]: е2
+Hipparion [-\]: e2 doesn't do anything
+]
+;B[gg]
+;W[rk]
+;B[rj]
+;W[qh]
+;B[rh]
+;W[rg]C[kono: e1 is better than e2 , but it is points in sente only
+Hipparion [-\]: do you mean that it would capture G2 ?
+]
+;B[ph]C[unrealmist [4k\]: g2 is alive
+]
+;W[ri]
+;B[sk]
+;W[rl]
+;B[rf]C[Hipparion [-\]: I smell a gigantic ko
+a2g [5k\]: yes ko
+unrealmist [4k\]: black has local threath though
+]
+;W[pi]
+;B[qi]
+;W[sh]
+;B[qg]C[Hipparion [-\]: w doesn't think he can win the ko ?
+]
+;W[rh]C[unrealmist [4k\]: I thought white can make at least some profit from ko
+]
+;B[sg]
+;W[rd]
+;B[si]
+;W[jc]
+;B[kd]
+;W[lb]
+;B[md]
+;W[nd]
+;B[ne]
+;W[nf]
+;B[oe]
+;W[of]
+;B[pf]
+;W[nh]
+;B[eg]
+;W[dg]
+;B[dh]
+;W[ei]
+;B[es]
+;W[fs]C[cekalo [1k\]: you can only make profit from ko if you have some cash in the bank
+]
+;B[ds]
+;W[ks]
+;B[fd]
+;W[se]
+;B[rh]
+;W[ef]
+;B[gf]
+;W[ae]
+;B[bc]
+;W[kc]C[kono: k18 was not better?
+]
+;B[ci]
+;W[cj]
+;B[bj]
+;W[bk]
+;B[bh]
+;W[ai]
+;B[aj]
+;W[di]
+;B[ck]
+;W[bg]
+;B[bl]
+;W[ch]
+;B[bi]
+;W[cs]
+;B[ib]
+;W[jd]
+;B[ke]
+;W[hc]
+;B[hb]
+;W[ps]
+;B[rr]
+;W[gn]
+;B[hn]
+;W[he]C[elsky [1d\]: k winning by komi?
+]
+;B[jb]C[elsky [1d\]: sorry w winning
+]
+;W[hf]C[tomason [?\]: How goes the second game? Still playing?
+GoBaron1 [-\]: i think it is w+some
+GoBaron1 [-\]: no, scurge won
+GoBaron1 [-\]: cg :)
+]
+;B[hg]
+;W[kb]
+;B[ls]
+;W[kr]
+;B[bm]
+;W[gc]
+;B[gb]
+;W[er]
+;B[dr]
+;W[hp]
+;B[ip]
+;W[if]C[kono: g4 is 4pt gote
+]
+;B[fe]
+;W[ee]
+;B[ig]
+;W[bn]
+;B[ka]
+;W[mc]
+;B[dn]
+;W[do]C[SIsmack: cg to scurge!
+SIsmack: w will winn this imo
+]
+;B[mi]
+;W[le]
+;B[ge]
+;W[hd]
+;B[gp]
+;W[ec]
+;B[oh]
+;W[og]
+;B[eb]
+;W[ek]
+;B[qs]
+;W[os]
+;B[ms]
+;W[ns]
+;B[la]
+;W[ma]
+;B[ja]
+;W[am]
+;B[al]
+;W[an]
+;B[sn]
+;W[sm]
+;B[so]
+;W[cm]
+;B[cl]
+;W[ad]
+;B[ac]
+;W[af]C[kono: very close, but W seems leading
+]
+;B[ah]C[Hipparion [-\]: yep
+Pingu007 [2d\]: j17
+Pingu007 [2d\]: or m17
+Pingu007 [2d\]: looks like last pt
+]
+;W[pd]
+;B[ic]C[Hipparion [-\]: w+2.5 I'd say
+]
+;W[id]
+;B[lc]
+;W[oj]
+;B[el]
+;W[mb]
+;B[jg]
+;W[ol]C[SIsmack: if w wins, who plays next round?
+Pingu007 [2d\]: 48 and komi for w 51 for b
+]
+;B[gd]
+;W[ni]
+;B[ie]
+;W[sl]C[SIsmack: kruml vs danek?
+]
+;B[em]C[Pingu007 [2d\]: 52 maybe
+SIsmack: it would be unfair, hora one game less
+]
+;W[sj]
+;B[sd]
+;W[sc]
+;B[sk]
+;W[sq]C[Pingu007 [2d\]: ah aga rules so dame are pts
+]
+;B[sr]
+;W[sj]
+;B[sf]
+;W[sd]
+;B[sk]
+;W[ca]
+;B[da]
+;W[sj]
+;B[is]
+;W[hs]
+;B[sk]
+;W[fb]
+;B[ba]
+;W[sj]C[qpqpqp [4k\]: black has more threats
+Pingu007 [2d\]: looks like
+]
+;B[mg]
+;W[mh]
+;B[sk]C[qpqpqp [4k\]: I see only one for white
+kono: W can threaten by playing neutrals, right?
+]
+;W[ag]
+;B[dk]
+;W[sj]
+;B[ng]C[qpqpqp [4k\]: right :)
+]
+;W[mf]
+;B[sk]C[qpqpqp [4k\]: j11 
+]
+;W[qm]C[qpqpqp [4k\]: k5 
+qpqpqp [4k\]: so two
+kono: so maybe W should start to threaten by neutrals, and keep "real" threats as final threats?
+]
+;B[pj]C[Hipparion [-\]: and b has at least 3
+sukmi: o2 n5 b3 3 min
+]
+;W[sj]C[qpqpqp [4k\]: b has c4 p3 n5 
+]
+;B[cp]
+;W[co]
+;B[sk]
+;W[pk]
+;B[sj]
+;W[mo]C[SIsmack: vlada pojistil 
+SIsmack: :D
+oyo [5k\]: This lose 1 pt no?
+kono: no
+]
+;B[]C[sukmi: wit win?
+SIsmack: 329 moves, solid
+]
+;W[]TW[na][oa][pa][qa][ra][sa][nb][ob][pb][qb][rb][sb][qc][rc][de][cg][mg][ng][dh][mi][ej][ao][no][oo][ap][cp][mp][aq][bq][nq][oq][ar][br][nr][as][bs][gs][is][js]TB[aa][ca][ea][fa][ga][ha][ia][ab][cb][fb][cc][rg][gh][hh][jh][qh][sh][ai][ii][ji][ri][hj][ij][jj][kj][ak][bk][ik][jk][im][in][io][jo][hp][sp][rq][sq][rs][ss]C[GoBaron1 [-\]: W+1.5
+SIsmack: velka gratulace!
+Hipparion [-\]: 2.5 you mean ?
+SIsmack: 1.5 he means.
+SIsmack: aga rulez
+GoBaron1 [-\]: sorry, 2.5
+GoBaron1 [-\]: see you in an hour for the next round
+])
