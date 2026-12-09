@@ -1,0 +1,23 @@
+; TC[T141121A]
+; CL[A]
+; EV[Go Baron Qualification]
+; PC[CZ, Praha]
+; DT[2014-11-21,2014-11-23]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Prokop Jan                     5d CZ  SRic    8+/b    6+/b    4+/w    2+/w    3+/b    2+/b     6     1 |10433654
+   2 Hora Jan                       6d CZ  APra    9+/b    7+/b      0+    1-/b    4+/w    1-/w     4     2 |10401083
+   3 Kruml Ondrej                   5d CZ  Brno    5-/w   12+/w    7+/b    5+/b    1-/w      0=     3     3 |10886524
+   4 Jurek Martin                   4d CZ  BMik   12+/w    5+/w    1-/b    6+/w    2-/b      0=     3     3 |10213753
+   5 Cipra Petr                     3d CZ  MJes    3+/b    4-/b    8+/b    3-/w      0=      0=     2     5 |10249503
+   6 Nechanicky Radek               5d CZ  SNym   11+/w    1-/w    9+/w    4-/b      0=      0=     2     5 |10250196
+   7 Danek Vladimir                 5d CZ  APra   10+/w    2-/w    3-/w      0=      0=      0=     1     7 |10213016
+   8 Kachyna Ondrej                 2d CZ  Brno    1-/w   11+/b    5-/w      0=      0=      0=     1     7 |14725876
+   9 Zaloudkova Klara               3d CZ  ADra    2-/w   10+/w    6-/b      0=      0=      0=     1     7 |10798106
+  10 Winkelhoefer Petr              5d CZ  APra    7-/b    9-/b      0=      0=      0=      0=     0    10 |12662045
+  11 Kuzela Martin                  4d CZ  Zlin    6-/b    8-/w      0=      0=      0=      0=     0    10 |10250702
+  12 Kostka Ivan                    3d CZ  TFMi    4-/b    3-/b      0=      0=      0=      0=     0    10 |10286716

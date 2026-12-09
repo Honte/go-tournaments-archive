@@ -1,0 +1,297 @@
+(;CA[utf-8]FF[4]ST[2]RU[AGA]OT[5x30 byo-yomi]AP[CGoban:3]SZ[19]GM[1]GN[Czech Go Baron final2  W\: Ondrej Kruml  B\: Lukas Podpera]
+EV[Go baron final 2]RO[2]DT[2021-12-11]PC[The KGS Go Server at http\://www.gokgs.com/]
+PB[Lukan]PW[Scurge]KM[7.5]TM[3600]RE[B+15.5]MULTIGOGM[1]
+;B[pq];W[qd];B[cp];W[cd]C[CZBaron1 [-\]\: dobre rano
+CZBaron1 [-\]\: good morning
+]
+;B[qn];W[eq]C[CZBaron1 [-\]\: 2nd round of the Final
+];B[dn];W[pp];B[qp];W[oq];B[po]
+;W[op];B[pr]C[SIkrtek [?\]\: Dobré ráno! Dobrou hru!
+];W[qq];B[or];W[mq];B[rq]
+C[CZBaron1 [-\]\: chlapci hraji oblibene fuseki jako bleskovku
+];W[jp];B[oc];W[pc]
+;B[od];W[qf];B[ec];W[hc];B[kc];W[fd]C[CZBaron1 [-\]\: The final match is best of 5. The first game was won by Lukan
+]
+;B[ed];W[ee];B[fc];W[gd];B[cc];W[bc];B[dd];W[ce]C[CZBaron1 [-\]\: there will be a stream, Jan Prokop 6 dan commenting, on youtube
+CZBaron1 [-\]\: CAGo youtube channel, see goweb.cz  for address
+]
+;B[de];W[df];B[bb];W[cb]C[CZBaron1 [-\]\: Time\:  Scurge has 3 minutes more than on start, he is playing fast (Fischer time)
+]
+;B[dc]C[Zdenek [?\]\: Ahoj. Ten stream někde běží?
+CZBaron1 [-\]\: nebezi. Prave mi rekli, ze bude az odpoledne.
+CZBaron1 [-\]\: Jan Simara ochorel, jan prokop okomentuje 3 partie behem odpoledne
+]
+;W[bd]C[Zdenek [?\]\: to je dobré to vědět
+CZBaron1 [-\]\: Stream with comments is postponed to afternoon, sorry.
+]
+;B[ef];W[fe];B[ab];W[dg];B[ci];W[dl]C[CZBaron1 [-\]\: What do you think about upper left? New joseki? or bad for W ?
+]
+;B[bg];W[bf]C[vojtago [7d?\]\: i actually might prefer W
+];B[ei]C[moyoman [?\]\: I was hoping this would be talked about on the stream, now I have to make my own opinion, darn it. \:)
+CZBaron1 [-\]\: W had definitely better position UL, however for 2 extra moves
+moyoman [?\]\: I don't like it for white, actually. The white group seems cramped.
+CZBaron1 [-\]\: Moyoman\:  or watch the stream afternoon.  All 3 games will be discussed
+]
+;W[dj];B[di];W[fg];B[cg];W[cf]C[moyoman [?\]\: Ah, I see all 3 games, that's good!
+]
+;B[gi];W[fl];B[fn]C[fvfv\: Scurge is the strongest Ondrej in Czechia?
+];W[hl]C[lib01 [-\]\: lukas is
+Zleon [-\]\: lukas is the strongest ondrej?
+moyoman [?\]\: Yeah, his full name is Lukas Ondrej Podpera. Didn't you know?
+CZBaron1 [-\]\: hehe
+CZBaron1 [-\]\: Ondrej Silt is still strongest Ondrej, I believe. However he is not active last 3 years
+]
+;B[ek]C[fvfv\: thanks \:)
+Zleon [-\]\: scurge won against mano 3 days ago
+];W[el]
+;B[gk];W[gl]C[fvfv\: who is mano?
+Zleon [-\]\: ondrej silt
+CZBaron1 [-\]\: Silt
+fvfv\: ok
+]
+;B[ij]C[fvfv\: G4?
+fvfv\: or maybe C3?
+CZBaron1 [-\]\: Ondrej thinking hard. He spent more time on this move than on the rest.
+CZBaron1 [-\]\: e5+h4  or c3  or ,,?
+CZBaron1 [-\]\: or c2
+]
+;W[cr]C[fvfv\: \:)
+CZBaron1 [-\]\: Ondrej is very pieceful
+CZBaron1 [-\]\: peaceful
+]
+;B[fp]C[fvfv\: if this keima, maybe he could have peeped first at E5? I wonder if that is better
+]
+;W[ep];B[eo];W[go]C[CZBaron1 [-\]\: G5 with 100 decibel
+CZBaron1 [-\]\: poor goban
+fvfv\: \:)
+fvfv\: I heared before that Lukan is the one who likes to smash the stones on board real hard
+CZBaron1 [-\]\: Lukan is today very "weak"  ;)  = silent
+]
+;B[gn]C[Jirka1K\: pro CZBaron1\: Dala by se ze zapisu odstranit ta větev černý 13 na R3? Ono to dělá KGS AI "drobné" problémy.
+CZBaron1 [-\]\: nevim jak. myslim ze to nejde
+vojtago [7d?\]\: vsak se to da odstrihnout po stahnuti na disk a pak to nahrat do AI
+Jirka1K\: A prohodit ji se správnou asi také nejde. Myslel jsem něco jako vybrat ten tah a někde najít volbu zrušit variantu.
+CZBaron1 [-\]\: pri zapisu v kgs neexistuje delete, bohuzel. to bych ten tah smazal hned
+Jirka1K\: pro vojtago\: Napsal jsem KGS AI, což je online AI přímo v KGS.
+vojtago [7d?\]\: aha, nevsiml jsem si, sry
+]
+;W[gp];B[hn]C[Comments1 [-\]\: g4 looked bad - so much aji.
+Comments1 [-\]\: j5 is the next logical move now. 
+Tunvior [13k?\]\: won't h8 get too weak that way?
+Comments1 [-\]\: Yes, it will
+SImasakrzz [?\]\: Is there a stream?
+vojtago [7d?\]\: bude odpoledne od omina
+Comments1 [-\]\: But if W plays k8, B will counter with f3 
+CZBaron1 [-\]\: stream only afternoon
+Jirka1K\: KGS AI se vyskytuje ve verzi 3.5.124 pro windows, nikoliv ve verzi 3.5.23.
+SImasakrzz [?\]\: Oki
+Comments1 [-\]\: That's why e4 e5 and g5 g6 was probably bad.
+CZBaron1 [-\]\: h6 instead of g4 probably better
+Comments1 [-\]\: k8 f3 f5 e2 and W looks lost
+Comments1 [-\]\: j5 j7 h10 h11 c7 c6 c10 and W has to hope he can make life.
+Comments1 [-\]\: I can discover about 1-1/2 eye - probably it will be ko
+SImasakrzz [?\]\: Someone is drunk, w or czbaron
+katulok [1k\]\: no, related to c18
+Comments1 [-\]\: Is this played as an IRL game with a real Go board?
+krabicka [4d?\]\: uff, you never know what to expect from scurge \:D
+SImasakrzz [?\]\: Exactly lol
+CZBaron1 [-\]\: czbaron is not drunk (yet).  I was disconnected for a minute, then it happened - dont know why
+]
+;W[io]C[Comments1 [-\]\: j5 is not a good move anyway, because it doesn't work. But it is consistent.
+SIkachnak [?\]\: i think this is the right choice, b cannot kill definitely f8
+SIkachnak [?\]\: just enclose and let live
+Comments1 [-\]\: Later B will play f3 f5 g3 e2 j3 j4 k3 etc. 
+SIkachnak [?\]\: might be possible
+SIkachnak [?\]\: f3 g3, if scared
+Comments1 [-\]\: B must choose between j6 k6 k7 and j7 
+Comments1 [-\]\: f3 g3 f2 f5 e2 d3 and next j3 is a problem
+]
+;B[in]C[Comments1 [-\]\: hmmm, B is aiming at k8 f3 f5 e2 f2 g3 d2 j4 
+Comments1 [-\]\: I don;t know the exact order, but if B gets stones at F3 and G3 (and W at F5), playing at J4 catches W's stones.
+moyoman [?\]\: F3 still somehow works? That's bad.
+Comments1 [-\]\: But W has more urgent things to do. He must get out, e.g. with j9  or k8 
+Comments1 [-\]\: W c7 might be good too, but it's still not so interesting because then W's stones at f8 are forced to live.
+]
+;W[fo]C[Comments1 [-\]\: At this moment, the role of g8 is to split B's positions, so barely living with c7 c6 c10 is not that interesting.
+]
+;B[jl]C[Comments1 [-\]\: f5 is 'honte'-ish. It takes all the aji out of f4 but I can't see how W can cope after B K8
+Comments1 [-\]\: c7 c6 c10 b8 looks like a local kill
+]
+;W[do];B[en]C[krabicka [4d?\]\: is this sacrifice?
+moyoman [?\]\: He's sacrificing it?
+CZBaron1 [-\]\: not necessarily. 
+]
+;W[co];B[cn];W[bo];B[bn]C[krabicka [4d?\]\: not sure about this, it looks pretty big
+Comments1 [-\]\: How can he not sac it? 
+lib01 [-\]\: looks like..)
+]
+;W[an];B[am]C[Comments1 [-\]\: a6 is a blunder
+];W[ap]C[Comments1 [-\]\: this is crazy
+krabicka [4d?\]\: yeah
+]
+;B[ao]C[krabicka [4d?\]\: probably impossible to win ko
+Comments1 [-\]\: what is there to win?
+Comments1 [-\]\: But this is already resignable.
+krabicka [4d?\]\: he wishes black will connect
+mirekj [-\]\: or even B b4? instead of taking the ko
+krabicka [4d?\]\: but it is not going to happen
+Comments1 [-\]\: Even if B just connects...
+]
+;W[ba]C[Comments1 [-\]\: g17 d18 a6 b8 B is still doing great
+];B[db];W[an];B[dp]
+;W[bp];B[ao]C[Comments1 [-\]\: ouch
+Born2beKyu [3d\]\: Oo
+];W[ca]C[Comments1 [-\]\: c19 b3 is enough
+krabicka [4d?\]\: probably white loses sente there and will fight another day
+]
+;B[da]C[Comments1 [-\]\: Literally, an other day. Because today is lost...
+];W[an]
+C[moyoman [?\]\: You think this will go to sunday? I'm starting to doubt it.
+];B[bq]
+C[Comments1 [-\]\: W can never win the ko at B7
+Comments1 [-\]\: so c3 (or technically, d3) and B cab just tenuki
+katulok [1k\]\: D3 givesmore ko theats
+]
+;W[cq]C[Comments1 [-\]\: Yes, more ko threats, but the loss is smaller if W loses the ko
+]
+;B[ao];W[fb]C[Comments1 [-\]\: So if B captures with a3 now, W's stone at c3 would have been better at d3 
+katulok [1k\]\: yes, but he has to all in
+Comments1 [-\]\: But the choice is up to B
+Comments1 [-\]\: f18 is also a loss. For points, it would be better to play h18 as a ko threat
+]
+;B[gb]C[Comments1 [-\]\: g18, a6 and B g17 is fine for B
+CZBaron1 [-\]\: Time\: Lukas 24 min, Ondrej 5 min
+]
+;W[gc]C[Comments1 [-\]\: h18 next?
+Comments1 [-\]\: that would give W a few ko threats, but that's ok
+]
+;B[fa]C[Comments1 [-\]\: Not bad for a guy who is famous for being bad a at attacking...
+]
+;W[an];B[ho];W[hp];B[ao];W[hb]C[moyoman [?\]\: It felt like he didn't have a choice.
+SIkachnak [?\]\: i think the ko is kinda impossilbe to win for white, because black would never defend b7, and if white played it black would not answer anything in the world
+]
+;B[eb]C[SIkachnak [?\]\: stop drinking baron we need you \:)
+];W[an];B[jo];W[ip]
+;B[ao];W[dq]C[CZBaron1 [-\]\: problem with connection here. sometimes the move shows up after 1 minute, sometimes never
+entropy [3d\]\: who is winning?
+Born2beKyu [3d\]\: basically w just played gote yose in middle game
+entropy [3d\]\: just saw the replay
+entropy [3d\]\: looks like f5 was big mistake
+entropy [3d\]\: game still looks close terriotory wise
+entropy [3d\]\: but black has potential in middle
+CZBaron1 [-\]\: I liked  f5 + d5. W could then play c6 instead of c5
+]
+;B[qh]C[entropy [3d\]\: yeo
+entropy [3d\]\: yep
+];W[ph];B[pi];W[pg];B[oi];W[qi]
+;B[qj];W[ri]C[Comments1 [-\]\: The moves f18 etc. now have lost points too, whil B's ko threats did not lose any points.
+]
+;B[rj]C[Comments1 [-\]\: p18 or l5 both looks fine
+];W[mc];B[md]C[Comments1 [-\]\: whatever happens at the top, s12 and l5 are miai
+]
+;W[mb]C[Comments1 [-\]\: q18 r18 q16 r17 m16 is fine for B
+];B[ld]C[Comments1 [-\]\: B just wants sente
+Comments1 [-\]\: and play l5 to finish the game
+]
+;W[ob];B[ng];W[rh]C[Comments1 [-\]\: o13 is enough too, and safe (Lukas style)
+]
+;B[lg]C[Comments1 [-\]\: m13 is a very slow move 
+];W[nn]C[Comments1 [-\]\: Maybe W can k9 j9 k7 j8 k6 
+Comments1 [-\]\: l5 takes away any remaining aji
+]
+;B[ko]C[Comments1 [-\]\: o2 o7 and the game is over (again).
+Comments1 [-\]\: But this is a good lesson in How to win a won game.
+Comments1 [-\]\: B can slow the door in the middle by playing f12 e13 g13 g14 h13 
+CZBaron1 [-\]\: m13 was good, because W m13 was his last hope
+]
+;W[oo]C[Comments1 [-\]\: m13 was slow. but it removed all aji. If B had been behind, he should have played f12 e13 g13 or so
+CZBaron1 [-\]\: f12  f14   wishful thinking?
+]
+;B[lq];W[lp];B[kp];W[kq];B[lr]C[Comments1 [-\]\: f12 f14 is already a slight gain for B
+]
+;W[mr];B[kr];W[jq];B[ms]C[Comments1 [-\]\: f12 f14 k13 would have been good then (instead of m13 )
+Comments1 [-\]\: meanwhile, B finishes the game
+]
+;W[pn];B[qo]C[Comments1 [-\]\: actually, does he?
+];W[lo]C[Comments1 [-\]\: if o2 now k6 l6 k7 l7 j7 b8 l8 could lead to a huge fight
+]
+;B[nr]C[Comments1 [-\]\: k6 would become a huge fight
+Comments1 [-\]\: m6 l7 is too  easy - W loses on territory
+moyoman [?\]\: Maybe black will throw away the K5 stones?
+]
+;W[km]C[Ten [1p\]\: Alas, twas not to be
+];B[jm];W[ln];B[jn];W[jr];B[nq];W[mp]C[Comments1 [-\]\: o1 
+Comments1 [-\]\: or m1 - it's hard to say.... 
+]
+;B[ns];W[js];B[ls];W[pm];B[lk]C[Ten [1p\]\: Like one-third point of a difference?
+]
+;W[qm];B[np]C[SImasakrzz [?\]\: rip?
+];W[no]C[Comments1 [-\]\: Yes, o1 is slightly better, I guess
+]
+;B[nl];W[rn];B[ro];W[so]C[Comments1 [-\]\: s6 s5 t5 and then p8 o7 o9 looks possible to live
+]
+;B[qr];W[rl];B[pd];W[qc]C[Comments1 [-\]\: q9 looks somewhat vital.
+];B[pk]C[Comments1 [-\]\: But B could also try s13, just to see
+highhand [4k\]\: both players amateurs? what level?
+Comments1 [-\]\: Lukan is close to pro
+CZBaron1 [-\]\: almost pro
+HumblePlay [3d\]\: black is a pro in disguise of amateur
+Comments1 [-\]\: W is top amateur
+highhand [4k\]\: thx
+]
+;W[ml];B[mm];W[nm]C[Born2beKyu [3d\]\: Lukan was 0.5 point away from pro title
+]
+;B[ll]C[Comments1 [-\]\: how many times 0.5 points?
+];W[mn]C[Comments1 [-\]\: A few times, I think.
+]
+;B[ol]C[CZBaron1 [-\]\: 3 times
+Born2beKyu [3d\]\: one he lost by 0.5, another by 1.5 vs Jabarin and 3.5 against Tanguy
+tymak [?\]\: yep...Lukan should be honorary 0.5p
+Comments1 [-\]\: hahaha
+]
+;W[om]C[Comments1 [-\]\: n6 was better at p8 I guess
+CZBaron1 [-\]\: Lukan 19, Ondrej 1 min
+moyoman [?\]\: White lives... yay?
+CZBaron1 [-\]\: w always alive
+Comments1 [-\]\: h13 is Lukas'style?
+]
+;B[hg]C[Comments1 [-\]\: yup
+Comments1 [-\]\: maybe f12 f14 h13 was slightly sharper
+]
+;W[ia]C[domie [1d?\]\: B very far ahead or I miss something ?
+Comments1 [-\]\: no, B is ahead
+HumblePlay [3d\]\: 10 points i count
+highhand [4k\]\: why these moves so slow, g19 is not big enough?
+]
+;B[ga];W[an];B[bl];W[if]C[moyoman [?\]\: I think Lukan is just making it simple at the cost of a few points.
+]
+;B[ig]C[moyoman [?\]\: It would be sort of funny if he lost by 0.5 after that...
+]
+;W[hf]C[highhand [4k\]\: b f12?
+];B[gg];W[gf];B[fh];W[ac];B[aa];W[eg];B[jf];W[je]
+;B[ke];W[jd];B[lc];W[lm];B[mk];W[ag];B[bh]C[Goprince [5d\]\: b is ahead almost twenty \:/how to make it 0.5 game ^^
+]
+;W[nf];B[ne]C[Born2beKyu [3d\]\: even tenuki is not ebough here
+Born2beKyu [3d\]\: enough
+]
+;W[og];B[nh];W[kf];B[jg]C[moyoman [?\]\: I guess you're right. Not even much chance for good old self-atari here.
+]
+;W[of];B[mf];W[lb]C[Goprince [5d\]\: trust that SE see's some hope
+];B[kb];W[ka]
+;B[nc];W[nb];B[pe];W[jb]C[moyoman [?\]\: Ah, I see that SE is very optimistic about white's chances. \:)
+]
+;B[qe];W[re];B[sp];W[sn];B[sj]C[Goprince [5d\]\: w has to t11
+];W[qg];B[sl];W[rm]
+;B[jc];W[ic];B[dh];W[oe];B[kd];W[kl];B[kk]C[Goprince [5d\]\: r13 so odd
+];W[ah]
+;B[ai];W[af];B[si];W[sh];B[qk];W[pl];B[mm];W[ao];B[ml];W[oh];B[ni];W[rk];B[sk];W[pf]
+C[XioLyTu [1k\]\: gg
+CZBaron1 [-\]\: B +15,5
+moyoman [?\]\: When is the next game?
+soto [11k\]\: Thank you and bravo to the players !
+Comments1 [-\]\: thx
+CZBaron1 [-\]\: next round 15.15
+CZBaron1 [-\]\: Thanks for watching
+CZBaron1 [-\]\: Up to move 80 the game was perfect, says AI
+DannyH [5k\]\: pm or am
+])

@@ -1,0 +1,302 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]
+GN[B Baron 2025]PW[Vít Brunner]PB[Zbyněk Dach]WR[4d]BR[4d]RO[5]PC[https://online-go.com/review/1575158]C[
+
+-- chat --
+CAGo2: 5th round of double elimination B Baron tournament held in Brno, Czech Republic.
+CAGo2: Details (in Czech) here: https://goweb.cz/2025/11/b-baron-placeholder/
+CAGo2: Should start at 9:00.
+CAGo2: Only 4 players left. One of these two will be eliminated after this game.
+CAGo2: (After nigiri, last refreshment / toilet break)
+]RE[B+Resign]MULTIGOGM[1]
+;B[dd]
+;W[pp]
+;B[pd]
+;W[cp]
+;B[eq]
+;W[do]
+;B[hq]
+;W[qf]
+;B[qh]
+;W[qc]
+;B[qd]
+;W[pc]
+;B[od]
+;W[rd]
+;B[re]
+;W[rc]
+;B[rf]
+;W[nc]
+;B[qq]
+;W[pq]
+;B[qp]
+;W[po]
+;B[qo]
+;W[qn]
+;B[rn]
+;W[kq]
+;B[cr]
+;W[ck]
+;B[cf]
+;W[qm]
+;B[rm]
+;W[ql]
+;B[on]
+;W[ol]
+;B[mq]
+;W[ko]
+;B[mo]
+;W[qr]
+;B[rr]
+;W[or]
+;B[qs]
+;W[mr]
+;B[lp]
+;W[lr]
+;B[kp]
+;W[jp]
+;B[jq]
+;W[jo]
+;B[jr]
+;W[pn]
+;B[nq]
+;W[nr]
+;B[mm]
+;W[mk]
+;B[ll]
+;W[kj]
+;B[jl]
+;W[ho]
+;B[lj]
+;W[lk]
+;B[kk]
+;W[jj]
+;B[nk]
+;W[nl]
+;B[ml]
+;W[mj]
+;B[li]
+;W[nj]
+;B[hl]
+;W[gq]
+;B[gp]
+;W[hp]
+;B[gr]
+;W[iq]
+;B[hr]
+;W[go]
+;B[fp]
+;W[fo]
+;B[pr]
+;W[oq]
+;B[en]
+;W[eo]
+;B[gk]
+;W[jh]
+(;B[lg]
+;W[gi]
+;B[fj]
+;W[fi]
+;B[dj]
+;W[jf]
+;B[cm]
+;W[dl]
+;B[cj]
+;W[bj]
+;B[bi]
+;W[bl]
+;B[bq]C[
+
+-- chat --
+CAGo2: Black 22 minutes, White 20 minutes and thinking
+]
+;W[fl]
+;B[ei]
+;W[le]
+;B[aj]
+;W[bk]
+;B[bo]
+;W[bp]
+;B[ap]
+;W[bn]
+;B[md]
+;W[nd]
+;B[ne]
+;W[mc]
+;B[me]C[
+
+-- chat --
+SImasakrzzzzz: Moc nejsou body bilej...
+]
+;W[ld]
+;B[lf]
+;W[ng]
+;B[ni]
+;W[oj]
+;B[nh]
+;W[ph]
+;B[pi]
+;W[oi]
+;B[oh]
+;W[pg]
+;B[og]
+;W[of]
+;B[pf]
+;W[pe]
+;B[qg]
+;W[pf]
+;B[nf]
+;W[qi]
+;B[oe]
+;W[pj]
+;B[qe]
+;W[pi]C[
+
+-- chat --
+CAGo2: Zbynek said "ok, that was nice".
+]
+;B[oc]
+;W[ob]
+;B[ri]
+;W[rj]
+;B[rh]
+;W[fc]C[
+
+-- chat --
+CAGo2: Both have 16 minutes.
+]
+;B[ke]
+;W[kf]
+;B[bm]
+;W[cn]
+;B[an]
+;W[dm]
+;B[cq]
+;W[fe]
+;B[gl]
+;W[am]
+;B[al]
+;W[ak]
+;B[am]
+;W[km]
+;B[kl]
+;W[mn]
+;B[nn]
+;W[ln]
+;B[nm]
+;W[im]
+;B[il]
+;W[jm]
+;B[fb]
+;W[gb]
+;B[eb]
+;W[gc]
+;B[lc]
+;W[kd]
+;B[jd]
+;W[je]
+;B[kc]
+;W[ke]
+;B[fh]
+;W[gh]
+;B[lb]
+;W[mb]
+;B[fg]
+;W[gg]
+;B[ff]
+;W[gf]
+;B[ee]
+;W[ed]
+;B[ec]
+;W[fd]
+;B[de]
+;W[bh]
+;B[kh]
+;W[ki]
+;B[lh]
+;W[hj]C[
+
+-- chat --
+CAGo2: Both have 8 minutes.
+]
+;B[jg]
+;W[ig]
+;B[la]
+;W[nb]
+;B[ie]
+;W[if]
+;B[ib]
+;W[hb]
+;B[hd]
+;W[he]
+;B[hc]
+;W[id]
+;B[ic]
+;W[jc]
+;B[jb]
+;W[ga]
+;B[jd]
+;W[ie]
+;B[fm]
+;W[ek]
+;B[fk]C[
+
+-- chat --
+OndraKruml: posledni sance cerneho
+]
+;W[cl]
+;B[ao]
+;W[co]
+;B[aq]
+;W[el]
+;B[ci]
+;W[ai]
+;B[gm]C[
+
+-- chat --
+OndraKruml: vitek si zahrava, neni to nejake semeai?
+OndraKruml: e10 musi
+]
+;W[ej]C[
+
+-- chat --
+Warlord: ale cierny nestiha D6, nie?
+OndraKruml: tohle asi bilemu bude asi stacit, ale proc jsme se do toho pousteli
+]
+;B[dn]C[
+
+-- chat --
+OndraKruml: ted c12
+tymak: cerny doufá E12 a ko?
+]
+;W[eh]
+;B[dh]
+(;W[di]C[
+
+-- chat --
+OndraKruml: omg
+tymak: D12 chytalo čistě, ne?
+]
+;B[in]
+;W[hn]
+;B[ei]
+;W[dg]
+;B[eg]C[
+
+-- chat --
+Warlord: o_O
+CAGo2: B+R
+OndraKruml: aha omg
+OndraKruml: tak to je jeste horsi, to je teda silenej konec pro vikta :(
+SImasakrzzzzz: Pras jak svin :)
+])
+(;W[dg]C[
+
+-- chat --
+OndraKruml: c12 urcite
+]))
+(;B[og]C[
+
+-- chat --
+Megabeest: j8?
+]))

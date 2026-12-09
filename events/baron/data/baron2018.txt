@@ -1,0 +1,23 @@
+; TC[T181123A]
+; CL[A]
+; EV[Go Baron Challenger]
+; PC[CZ, Praha]
+; DT[2018-11-23,2018-11-25]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Hora Jan                       6d CZ  APra   12+/w    6-/w    7+/b    5+/b    2+/w      0+    2+/w     6     1 |10401083
+   2 Simara Jan                     6d CZ  KVaS   11+/w    8+/b      0+    3+/b    1-/b    3+/w    1-/b     5     2 |10749860
+   3 Prokop Jan                     6d CZ  SRic    7+/w    9+/b    6+/w    2-/w    4+/b    2-/b      0=     4     3 |10433654
+   4 Danek Vladimir                 5d CZ  APra    8-/w   11+/b    9+/w    6+/w    3-/w      0=      0=     3     4 |10213016
+   5 Cipra Petr                     3d CZ  MJes    6-/w   12+/w    8+/w    1-/w      0=      0=      0=     2     5 |10249503
+   6 Kruml Ondrej                   5d CZ  Brno    5+/b    1+/b    3-/b    4-/b      0=      0=      0=     2     5 |10886524
+   7 Mirka Jakub                    3d CZ  Plze    3-/b   10+/w    1-/w      0=      0=      0=      0=     1     7 |10262934
+   8 Koranda Tomas                  4d CZ  Plze    4+/b    2-/w    5-/b      0=      0=      0=      0=     1     7 |10233498
+   9 Nechanicky Radek               5d CZ  SNym   10+/b    3-/w    4-/b      0=      0=      0=      0=     1     7 |10250196
+  10 Kouba Petr                     3d CZ  APWS    9-/w    7-/b      0=      0=      0=      0=      0=     0    10 |14533926
+  11 Kachyna Ondrej                 3d CZ  Brno    2-/b    4-/w      0=      0=      0=      0=      0=     0    10 |14725876
+  12 Kuzela Martin                  4d CZ  Zlin    1-/b    5-/b      0=      0=      0=      0=      0=     0    10 |10250702

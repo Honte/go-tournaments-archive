@@ -1,0 +1,17 @@
+{
+  "site": {
+    "name": "Go Baron Archive",
+    "eventName": "Go Baron",
+    "acronym": "Baron",
+    "description": "Archive of all Go Baron tournaments",
+    "yearDescription": "Results of Baron {year}",
+    "allTimeStatsDescription": "All-time statistics of all Go Baron participants",
+    "playerStatsDescription": "Participation statistics of {player} in all Go Baron events"
+  },
+  "details": {
+    "goToWebsite": "Go to Baron {year} website"
+  },
+  "winners": {
+    "first": "Go Baron"
+  }
+}

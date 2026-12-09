@@ -1,0 +1,13 @@
+; TC[T181214A]
+; CL[A]
+; EV[Go Baron Title Match]
+; PC[CZ, Praha]
+; DT[2018-12-14,2018-12-16]
+; HA[h9]
+; KM[7.5]
+; TM[120]
+; CM[ (submitted by cieply)]
+;.
+;
+1 Hora Jan        6d CZ  APra  3       2+/b   2+/w   2-/b   2-/w   2+/b    |10401083
+2 Podpera Lukas   7d CZ  APWS  2       1-/w   1-/b   1+/w   1+/b   1-/w    |13201914

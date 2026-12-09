@@ -97,3 +97,29 @@ describe('parseH9 unresolved pairings', () => {
     assert.equal(tournament.results[1].games[1]?.color, 'black');
   });
 });
+
+describe('parseH9 time', () => {
+  it('parses integer, fractional, and hour-based TM values into minutes', () => {
+    for (const [raw, expected] of [
+      ['90', 90],
+      ['0', 0],
+      ['82.5', 82.5],
+      ['112.5', 112.5],
+      ['2h', 120],
+      ['3h', 180],
+      ['1h45', 105],
+      ['2h15', 135],
+      ['2h30', 150],
+      ['3h15', 195],
+      [' 2H05 ', 125],
+      ['1.5h', 90],
+    ] as const) {
+      assert.equal(parseH9(`; EV[Test]\n; TM[${raw}]`).time, expected);
+    }
+  });
+
+  it('returns NaN for missing or empty TM values', () => {
+    assert.ok(Number.isNaN(parseH9('; EV[Test]').time));
+    assert.ok(Number.isNaN(parseH9('; EV[Test]\n; TM[]').time));
+  });
+});

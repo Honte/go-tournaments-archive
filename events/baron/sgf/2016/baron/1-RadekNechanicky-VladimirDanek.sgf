@@ -1,0 +1,315 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[Go Baron: Daněk (w) - Nechanický (b)]PW[Vladimír Daněk]PB[Radek Nechanický]WR[5d]BR[5d]DT[2016-11-18]EV[Go Baron]RO[1]PC[Prague]RE[W+Resign]
+;B[qd]
+;W[dc]
+;B[pq]
+;W[dq]
+;B[oc]
+;W[po]
+;B[pl]
+;W[mp]
+;B[oo]
+;W[on]
+;B[no]
+;W[qq]
+;B[nq]
+;W[pr]
+;B[qp]
+;W[pp]
+;B[oq]
+;W[qr]
+;B[pn]
+;W[qo]
+;B[qn]
+;W[ro]C[archaeon [?\]: Is s5 worth a white move at this stage?
+]
+;B[kp]
+;W[jc]
+;B[dn]
+;W[cl]
+;B[fq]
+;W[fp]
+;B[gp]
+;W[ep]
+;B[gq]
+;W[go]
+;B[ho]
+;W[em]
+;B[dr]
+;W[cr]
+;B[fo]
+;W[gn]
+;B[fm]
+;W[fn]
+;B[dm]
+;W[dl]C[GoBaron2 [-\]: b already down to 19 min, w still has 39 left
+GoBaron2 [-\]: (of Fischer time 45min+20s per move)
+]
+;B[dp]
+;W[cp]
+;B[en]
+;W[eo]
+;B[el]
+;W[hn]
+;B[ej]
+;W[io]
+;B[iq]
+;W[ci]
+;B[de]
+;W[dh]
+;B[ec]
+;W[gj]
+;B[gi]
+;W[fi]
+;B[fj]
+;W[fh]
+;B[gk]
+;W[hj]
+;B[hk]
+;W[ij]
+;B[ik]
+;W[jj]
+;B[jk]
+;W[kj]
+;B[dd]
+;W[ko]
+;B[jn]C[Zonked [3d\]: all true players ofcourse end their game withmore time than they began with.
+Zonked [3d\]: w c17 looks very big
+]
+;W[jp]
+;B[jq]
+;W[kq]
+;B[jo]
+;W[lp]
+;B[ip]
+;W[om]
+;B[kn]
+;W[ln]C[oyo [5k\]: how will this fight ends?
+]
+;B[kp]C[Zonked [3d\]: weird b taking the ko
+Zonked [3d\]: w n6 and w is happy I think
+Zonked [3d\]: hmm,I Guess there is b m2 issue
+]
+;W[cc]C[oyo [5k\]: ignore and take?
+Zonked [3d\]: still aji even if you tae
+Zonked [3d\]: which sort of encourages to answer this move
+Zonked [3d\]: w g17 continuations looks pretty scary
+Zonked [3d\]: maybe g17 cn be handled with f17...
+Zonked [3d\]: still good for w tho
+GoBaron2 [-\]: w 26min, b 12min left
+oyo [5k\]: is bottom left w group safe?
+Zonked [3d\]: oyo, yes
+Zonked [3d\]: b d6 end up having shortage of libs if u try to kill
+Zonked [3d\]: d5 e3 e2 b6 and w is connected
+oyo [5k\]: I see, but there is 2-3 ko threats there right?
+Zonked [3d\]: sure, but topleft alsocontains lots of ko threats
+]
+;B[lo]C[Zonked [3d\]: w can play n5 later to try to moe out with ko
+Zonked [3d\]: but first attack topleft b group
+]
+;W[be]C[oyo [5k\]: b will g17?
+Zonked [3d\]: I wou have prefered g17 or f17 before b15
+]
+;B[hc]C[Zonked [3d\]: e18
+oyo [5k\]: ooh 1 space further
+]
+;W[fc]
+;B[eb]C[oyo [5k\]: cut?
+Zonked [3d\]: dont think so
+Zonked [3d\]: attack the whole, not pieces
+Zonked [3d\]: if you attack pieces you give opponent forcing moves to easily settle
+oyo [5k\]: so f15?
+Zonked [3d\]: maybe super brutal f16
+ootpsr [2k\]: I would go F16 now as white
+Zonked [3d\]: w g17 would have good troll value
+]
+;W[ed]C[oyo [5k\]: ^^
+oyo [5k\]: seems like I'm getting closer to 5d
+Zonked [3d\]: I guess w felt he has no good attack
+]
+;B[fd]
+;W[ee]
+;B[fb]C[oyo [5k\]: so w took many points there
+]
+;W[ef]C[oyo [5k\]: n17 next?
+elsky [1d\]: it looks like h17 wasnt that good
+Zonked [3d\]: h17 was good I think
+Zonked [3d\]: b lied in sente
+Zonked [3d\]: lived*
+GoBaron2 [-\]:  :)
+elsky [1d\]: can he tenuki now?
+bert [?\]: radek does not lie, never
+Zonked [3d\]: I would rather play p8 or something in that area than anything at the top
+Zonked [3d\]: or at veryleast extension on the right
+bert [?\]: m17 look logical
+Zonked [3d\]: m17 looks useless to me, you cant kill m17, now with the w wall looming there
+Zonked [3d\]: and w n17 wont make any pints, and only gives b more forcing moves
+oyo [5k\]: m17 k15 m15 would extend b in sente no?
+Zonked [3d\]: w wont play k15
+Zonked [3d\]: w will tenuki if u play m17
+oyo [5k\]: even if he tenukis b can't kill?
+Zonked [3d\]: well, maybe k17 dies, but b wont get profit
+]
+;B[ol]C[Zonked [3d\]: the aji will be so bad for trying to kill its not worth it
+oyo [5k\]: invade next I guess then
+Zonked [3d\]: wonder if w can play n5 here
+Zonked [3d\]: probably not
+Zonked [3d\]: e14 looks like victory declartion
+Zonked [3d\]: practically wasted move
+]
+;W[mo]C[bert [?\]: there you go
+oyo [5k\]: there you ko
+Zonked [3d\]: b m2 and try to kill everything
+oyo [5k\]: risky
+oyo [5k\]: is this the right timing though?
+oyo [5k\]: for w to start this
+oyo [5k\]: reducing top would've seemed proper
+oyo [5k\]: I mean right side
+Zonked [3d\]: b cant claim right side with one move, so its not super urgent
+GoBaron2 [-\]: w 22min, b 2min left
+Zonked [3d\]: but its big, right side moves that is
+oyo [5k\]: what would you play? s16?
+ootpsr [2k\]: N6 out of the question?
+]
+;B[mm]C[Zonked [3d\]: n7 is pretty
+Zonked [3d\]: s16 seems like a reasonable exchange
+]
+;W[lm]C[Zonked [3d\]: o6 n6 n2 o2 o1 p1 o4 p4 p2 n1 n3 or some such
+Zonked [3d\]: the aji looks really annoying
+Zonked [3d\]: to me it looks like w can connect n4 to q2 if he so chooses
+Zonked [3d\]: assuming o6 n6 exchange
+]
+;B[ml]
+;W[ll]
+;B[kk]
+;W[lk]
+;B[lj]
+;W[mk]C[Zonked [3d\]: what is b doing...
+Zonked [3d\]: this looks really really really bad for b
+]
+;B[mn]C[Zonked [3d\]: lol
+]
+;W[nl]
+;B[nn]C[oyo [5k\]: o9 sente then ko?
+Tasky [3d\]: m11 now
+]
+;W[nk]
+;B[nm]
+;W[li]C[oyo [5k\]: o9 and net is better than m11
+]
+;B[ko]
+;W[gd]
+;B[gc]
+;W[ge]
+;B[jd]
+;W[kd]
+;B[id]
+;W[kc]
+;B[ke]
+;W[le]
+;B[lf]C[Zonked [3d\]: w o2 is funny yose for later
+]
+;W[je]
+;B[kf]
+;W[mc]
+;B[me]
+;W[ob]C[bbred [3k\]: mokey jump is better?
+]
+;B[ld]
+;W[nb]
+;B[pb]
+;W[od]
+;B[pc]
+;W[ib]
+;B[hf]
+;W[ig]
+;B[gf]
+;W[jf]
+;B[fe]
+;W[ff]
+;B[fc]
+;W[hb]
+;B[cb]C[elsky [1d\]: it seems w can d18
+]
+;W[db]
+;B[bc]
+;W[bb]
+;B[gh]C[GoBaron2 [-\]: w: "should i tenuki?"
+GoBaron2 [-\]: b: "let's try"
+]
+;W[df]
+;B[ni]
+;W[mj]C[Zonked [3d\]: nothing matters much, maybe b is still in the game if p10 secures whole right side or something equally silly
+]
+;B[jg]C[Zonked [3d\]: but I dont think so
+]
+;W[jh]
+;B[kg]
+;W[if]
+;B[ih]
+;W[hh]
+;B[hg]
+;W[ii]
+;B[ie]
+;W[ih]C[Zonked [3d\]: b has to play n11 to remoe eyes
+Zonked [3d\]: but w will get so many new librties it wont matter
+]
+;B[mi]C[Zonked [3d\]: besides, b only has 5 liberties
+Zonked [3d\]: w p10
+]
+;W[ic]
+;B[nc]
+;W[lc]
+;B[ok]
+;W[lh]
+;B[mh]
+;W[rn]
+;B[hd]
+;W[fg]
+;B[gg]
+;W[hi]
+;B[he]C[oyo [5k\]: no chance for b
+]
+;W[ea]
+;B[fa]
+;W[da]
+;B[rl]
+;W[ms]
+;B[mr]C[oyo [5k\]: zonked? black got the whold right side is he still in the game?
+]
+;W[ns]
+;B[ls]
+;W[or]
+;B[nr]
+;W[os]
+;B[lr]
+;W[er]
+;B[bm]
+;W[bl]
+;B[bo]
+;W[bp]
+;B[kh]
+;W[rm]
+;B[qm]
+;W[sl]
+;B[sk]
+;W[sm]
+;B[rk]
+;W[md]
+;B[nd]
+;W[hp]
+;B[fr]
+;W[do]
+;B[al]
+;W[bj]
+;B[ak]
+;W[ao]
+;B[an]
+;W[ap]
+;B[dj]
+;W[cj]
+;B[nj]
+;W[ga]C[GoBaron2 [-\]: b resigned
+GoBaron2 [-\]: thank you for your attention
+])

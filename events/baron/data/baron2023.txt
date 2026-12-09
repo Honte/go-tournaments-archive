@@ -1,0 +1,17 @@
+; TC[T231124B]
+; CL[A]
+; EV[Go Baron Challenger]
+; PC[CZ, Praha]
+; DT[2023-11-24,2023-11-26]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Simara Jan                     1p CZ  Imba   0+ 4+/w 3+/b 2-/w 3+/w 2+/b     5     1 |10749860
+   2 Hora Jan                       6d CZ  APra 6+/b 3-/b 5+/b 1+/b   0+ 1-/w     4     2 |10401083
+   3 Prokop Jan                     6d CZ  Imba   0+ 2+/w 1-/w 4+/b 1-/b   0=     3     3 |10433654
+   4 Cipra Petr                     4d CZ  CPis 5+/b 1-/b 6+/w 3-/w   0=   0=     2     4 |10249503
+   5 Dach Zbynek                    4d CZ  BMik 4-/w   0+ 2-/w   0=   0=   0=     1     5 |10233872
+   6 Konopac Daniel                 3d CZ  APra 2-/w   0+ 4-/b   0=   0=   0=     1     5 |10298893

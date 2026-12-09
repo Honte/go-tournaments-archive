@@ -1,0 +1,20 @@
+; TC[T161118B]
+; CL[A]
+; EV[Go Baron 2016]
+; PC[CZ, Praha]
+; DT[2016-11-18,2016-11-20]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by tymak)]
+;.
+   1 Danek Vladimir                 5d CZ  APra    8+/w    4-/w    6+/w      0+    2+/w      0+    2+/w     5     1 |10213016
+   2 Hora Jan                       6d CZ  APra    9+/b    8+/w    3+/b    4+/w    1-/b    3+/b    1-/b     5     2 |10401083
+   3 Kruml Ondrej                   5d CZ  Brno    7+/b    6+/b    2-/w    5+/w    4+/b    2-/w      0=     4     3 |10886524
+   4 Prokop Jan                     6d CZ  SRic    5+/w    1+/b      0+    2-/b    3-/w      0=      0=     3     4 |10433654
+   5 Kouba Petr                     3d CZ  APWS    4-/b   10+/w    7+/w    3-/b      0=      0=      0=     2     5 |14533926
+   6 Jurek Martin                   5d CZ  BMik   10+/b    3-/w    1-/b      0=      0=      0=      0=     1     6 |10213753
+   7 Cipra Petr                     4d CZ  MJes    3-/w    9+/b    5-/b      0=      0=      0=      0=     1     6 |10249503
+   8 Nechanicky Radek               5d CZ  SNym    1-/b    2-/b      0=      0=      0=      0=      0=     0     8 |10250196
+   9 Bartova Jitka                  3d CZ  APra    2-/w    7-/w      0=      0=      0=      0=      0=     0     8 |13849748
+  10 Kuzela Martin                  4d CZ  Zlin    6-/w    5-/b      0=      0=      0=      0=      0=     0     8 |10250702

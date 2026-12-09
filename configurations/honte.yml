@@ -110,6 +110,8 @@ events:
         prefix: skgc
       - id: csgc
         prefix: csgc
+      - id: baron
+        prefix: baron
   - title:
       en: National Tournaments
       pl: Mistrzostwa Krajowe

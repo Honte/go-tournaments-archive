@@ -1,0 +1,49 @@
+website: https://goweb.cz/go-baron/
+top:
+  - Lukas Podpera
+  - Ondrej Silt
+  - Ondrej Kruml
+name: 4th Go Baron
+stages:
+  - type: tournament
+    file: baron2015.txt
+    dir: 2015/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-4 4:W+10.5 round:3 sgf:2015/baron/3-LukasPodpera-JanHora.sgf
+      - 1-5 1:B+13.5 round:2 sgf:2015/baron/2-LukasPodpera-RadekNechanicky.sgf
+      - 2-1 1:W+0.5 round:7 sgf:2015/baron/7-OndrejKruml-LukasPodpera.sgf
+      - 2-4 4:W+R round:2 sgf:2015/baron/2-OndrejKruml-JanHora.sgf
+      - 2-8 2:B+6.5 round:1 sgf:2015/baron/1-OndrejKruml-PetrKouba.sgf
+      - 3-1 1:W+R round:6 sgf:2015/baron/6-JanProkop-LukasPodpera.sgf
+      - 3-2 2:W+R round:5 sgf:2015/baron/5-JanProkop-OndrejKruml.sgf
+      - 3-4 3:B+R round:4 sgf:2015/baron/4-JanProkop-JanHora.sgf
+      - 4-1 1:W+R round:5 sgf:2015/baron/5-JanHora-LukasPodpera.sgf
+      - 4-10 4:B+R round:1 sgf:2015/baron/1-JanHora-PetrSvasek.sgf
+      - 5-1 1:W+6.5 round:4 sgf:2015/baron/4-RadekNechanicky-LukasPodpera.sgf
+      - 6-8 6:B+17.5 round:3 sgf:2015/baron/3-TomasKoranda-PetrKouba.sgf
+      - 6-9 6:B+R round:1 sgf:2015/baron/1-TomasKoranda-VladimirDanek.sgf
+      - 12-3 3:W+3.5 round:1 sgf:2015/baron/1-BronislavSnidal-JanProkop.sgf
+  - type: tournament
+    name: Final
+    file: baron2015final.txt
+    dir: 2015/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+R round:1 sgf:2015/final/1-LukasPodpera-OndrejSilt.sgf
+      - 1-2 1:B+R round:3 sgf:2015/final/3-LukasPodpera-OndrejSilt.sgf
+      - 2-1 1:W+R round:4 sgf:2015/final/4-OndrejSilt-LukasPodpera.sgf
+      - 2-1 2:B+3.5 round:2 sgf:2015/final/2-OndrejSilt-LukasPodpera.sgf

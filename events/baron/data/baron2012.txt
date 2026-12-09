@@ -1,0 +1,27 @@
+; TC[T121123B]
+; CL[A]
+; EV[Go Baron Qualification]
+; PC[CZ, Praha]
+; DT[2012-11-23,2012-11-25]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Silt Ondrej                    6d CZ  AKun   16+/w    8+/w    7+/b    4+/b      0=      0=     4     1 |10337481
+   2 Hora Jan                       6d CZ  APra   15+/w    5+/w    4-/w    8+/b    5+/b    3+/w     5     2 |10401083
+   3 Danek Vladimir                 5d CZ  APra   11+/w    4-/w    9+/b    6+/w    4+/b    2-/b     4     3 |10213016
+   4 Simara Jan                     6d CZ  KVaS   14+/b    3+/b    2+/b    1-/w    3-/w      0=     3     4 |10749860
+   5 Jurek Martin                   4d CZ  BMik    9+/b    2-/b   11+/w    7+/b    2-/w      0=     3     4 |10213753
+   6 Podpera Lukas                  5d CZ  APWS   13+/b    7-/w   10+/b    3-/b      0=      0=     2     6 |13201914
+   7 Prokop Jan                     5d CZ  SRic   12+/w    6+/b    1-/w    5-/w      0=      0=     2     6 |10433654
+   8 Kruml Ondrej                   4d CZ  Brno   10+/w    1-/b   12+/w    2-/w      0=      0=     2     6 |10886524
+   9 Nechanicky Radek               5d CZ  SNym    5-/w   15+/w    3-/w      0=      0=      0=     1     9 |10250196
+  10 Winkelhoefer Petr              5d CZ  APra    8-/b   16+/w    6-/w      0=      0=      0=     1     9 |12662045
+  11 Koranda Tomas                  4d CZ  Plze    3-/b   14+/w    5-/b      0=      0=      0=     1     9 |10233498
+  12 Dach Karel                     4d CZ  Plze    7-/b   13+/b    8-/b      0=      0=      0=     1     9 |10298508
+  13 Knecht Richard                 4d CZ  Brno    6-/w   12-/w      0=      0=      0=      0=     0    13 |10462650
+  14 Kozelek Tomas                  4d CZ  AMFF    4-/w   11-/b      0=      0=      0=      0=     0    13 |13850342
+  15 Dach Zbynek                    4d CZ  Plze    2-/b    9-/b      0=      0=      0=      0=     0    13 |10233872
+  16 Cieply Martin                  3d CZ  TOst    1-/b   10-/b      0=      0=      0=      0=     0    13 |10801967

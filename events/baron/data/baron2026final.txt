@@ -1,0 +1,11 @@
+; CL[A]
+; EV[Go Baron Title Match]
+; PC[CZ, Praha]
+; DT[2026-12-05,2026-12-06]
+; HA[h9]
+; KM[7.5]
+; TM[120]
+;.
+;
+1 Podpera Lukas   7d CZ  APWS  3 2+ 2+ 2+            |13201914
+2 Simara Jan      1p CZ  Imba  0 1- 1- 1-            |10749860

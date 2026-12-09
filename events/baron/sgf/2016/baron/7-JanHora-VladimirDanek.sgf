@@ -1,0 +1,292 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[AGA]SZ[19]KM[7.50]TM[2700]OT[1x20 byo-yomi]
+GN[Go Baron: Daněk (w) - Hora (b)]PW[Vladimír Daněk]PB[Jan Hora]WR[5d]BR[6d]DT[2016-11-20]EV[Go Baron]RO[7]PC[Prague]RE[W+Resign]
+;B[pd]
+;W[dc]
+;B[pq]
+;W[eq]
+;B[de]
+;W[po]
+;B[do]C[GoBaron1 [-\]: this is the qualification final, the winner becomes the challenger to Lukáš Podpěra in the title match
+]
+;W[cp]
+;B[co]
+;W[bp]
+;B[fo]
+;W[ep]
+;B[eo]
+;W[bo]
+;B[cm]C[elsky [1d\]: a joseki? :-)
+Hipparion [-\]: once in a while, they remember that notion exists :)
+]
+;W[cg]
+;B[cc]
+;W[gc]
+;B[fd]C[scurge [?\]: Jsme v pivovarskem klubu naproti karlinskemu divadlu
+]
+;W[eb]
+;B[cf]
+;W[dh]
+;B[cb]
+;W[jc]
+;B[ci]
+;W[bf]
+;B[be]
+;W[df]
+;B[ce]
+;W[di]
+;B[cj]
+;W[ef]
+;B[ee]
+;W[dj]
+;B[bn]
+;W[ck]
+;B[bk]
+;W[dk]
+;B[cl]
+;W[gf]
+;B[pl]
+;W[mp]
+;B[oo]
+;W[on]
+;B[no]
+;W[pp]
+;B[nq]
+;W[qq]
+;B[oq]
+;W[nn]
+;B[mo]
+;W[qr]
+;B[lc]
+;W[jp]
+;B[gq]
+;W[gp]C[flurane [5k\]: when the challenge against Podbera starts?
+]
+;B[hp]C[GoBaron1 [-\]: it is yet to be officially decided, but probably in two weeks
+GoBaron1 [-\]: the 2-4 Dec weekend
+]
+;W[kn]
+;B[ln]C[kono: Podbera is B5 in this game. Podpera is E3+E4
+GoBaron1 [-\]:  :)
+kono: his real name is Podpera though
+]
+;W[ol]
+;B[km]
+;W[jn]
+;B[ll]
+;W[jm]
+;B[ok]
+;W[nl]
+;B[ql]
+;W[qn]
+;B[jl]
+;W[il]
+;B[ik]
+;W[jk]
+;B[kl]
+;W[hm]
+;B[hk]C[H16 [2d\]: f4?
+]
+;W[jj]
+;B[hl]
+;W[im]
+;B[fl]C[kono2: g5 only move?
+elsky [1d\]: looks good
+]
+;W[mk]C[osil [7k\]: okay
+osil [7k\]: i cannot read
+qpqpqp [4k\]: you are not alone
+]
+;B[jr]C[osil [7k\]: i think i prefer b now
+elsky [1d\]: w undermined
+]
+;W[fp]
+;B[jq]C[qpqpqp [4k\]: j4 
+]
+;W[go]
+;B[he]
+;W[ig]
+;B[fr]C[Cassis0 [5d\]: b well of
+]
+;W[kq]
+;B[kr]
+;W[lo]
+;B[lp]
+;W[ko]
+;B[lq]
+;W[mn]C[Cassis0 [5d\]: what the hell
+tymak [-\]: b has to sacrifice?
+]
+;B[ji]C[Cassis0 [5d\]: there is no reason... 
+]
+;W[ij]
+;B[if]
+;W[jg]
+;B[fc]
+;W[ge]
+;B[gd]
+;W[hd]
+;B[id]
+;W[hc]
+;B[ic]
+;W[ib]
+;B[jd]C[qpqpqp [4k\]: didnt those two play yesterday?
+Hipparion [-\]: yes
+elsky [1d\]: they simply like it 
+GoBaron1 [-\]: everyone else got eliminated
+GoBaron1 [-\]: and only one can remain, so they have a rematch
+qpqpqp [4k\]: ok, so the final is best of 2?
+GoBaron1 [-\]: "rematch"
+tymak [-\]: tournament id double-knockout
+qpqpqp [4k\]: aaa, I see
+tymak [-\]: so you can play twice with same player
+]
+;W[hf]C[qpqpqp [4k\]: thanks tymak
+osil [7k\]: who won yesterday ?
+]
+;B[ie]C[qpqpqp [4k\]: Vladimir
+]
+;W[kc]C[Hipparion [-\]: 2.5 victory with white :)
+osil [7k\]: thanks
+]
+;B[kd]
+;W[lb]
+;B[hb]
+;W[jb]
+;B[gb]
+;W[mc]
+;B[ld]
+;W[pj]
+;B[qj]
+;W[qi]
+;B[pi]
+;W[rj]
+;B[qk]
+;W[ph]
+;B[oi]
+;W[rh]
+;B[qg]
+;W[qh]
+;B[nh]
+;W[ng]
+;B[mg]
+;W[mh]
+;B[og]
+;W[oh]
+;B[ni]
+;W[nf]
+;B[pg]
+;W[rg]
+;B[qe]
+;W[rf]
+;B[mi]
+;W[oe]
+;B[pe]
+;W[oc]
+;B[pc]
+;W[ob]
+;B[re]C[Jirka: These players played (with each other) today, not yesterday.
+]
+;W[si]
+;B[ne]
+;W[od]
+;B[of]
+;W[mf]
+;B[lh]
+;W[qf]
+;B[pf]
+;W[lf]
+;B[pb]C[Zonked [3d\]: if w tries to kill corner, b can n15 m14 l14 to capture the 3 cuttingstones
+Zonked [3d\]: tho Im ot sure n14 stones are worth more than corner reduction
+Zonked [3d\]: they look sort of same size
+]
+;W[lg]
+;B[rm]C[kono: 4 stones attack the other black group
+scurge [?\]: Isn't b dead?
+]
+;W[rk]C[elsky [1d\]: deadish
+GoBaron1 [-\]: black's got 1 min to answer scurge
+ixido [8k\]: could be zombie
+]
+;B[kh]C[qpqpqp [4k\]: miai
+levye [3k\]: m10 ?
+]
+;W[kg]
+;B[lj]
+;W[kj]
+;B[rn]C[elsky [1d\]: timesuji?
+Cassis0 [5d\]: ko?
+elsky [1d\]: at N12 u mean?
+]
+;W[lk]C[Cassis0 [5d\]: s5
+]
+;B[rp]
+;W[ro]
+;B[so]C[Cassis0 [5d\]: or no ko
+levye [3k\]: r4
+Cassis0 [5d\]: r5
+]
+;W[qo]C[qpqpqp [4k\]: blunder?>
+Koubic [3d\]: just connect
+qpqpqp [4k\]: o9 sente soon?
+]
+;B[mj]
+;W[ki]
+;B[nk]
+;W[oj]
+;B[jh]C[qpqpqp [4k\]: ok, nevermind
+]
+;W[kk]C[qpqpqp [4k\]: I'm seeing stuff
+]
+;B[hh]C[osil [7k\]: so does b
+levye [3k\]: like dead groups ?
+Cassis0 [5d\]: over
+]
+;W[hj]C[Cassis0 [5d\]: f2 was super unneeded
+qpqpqp [4k\]: I see dead groups
+]
+;B[hi]C[ixido [8k\]: nowhere to run nowhere to hide
+osil [7k\]: sacrifying m8 unneeded as well ?
+]
+;W[gj]C[levye [3k\]: ko at f14 ?
+]
+;B[hg]
+;W[md]C[elsky [1d\]: r4 t4?
+]
+;B[ff]
+;W[gg]C[MikePhelps [7d?\]: f12
+Cassis0 [5d\]: ...
+]
+;B[fh]
+;W[fg]
+;B[eg]C[qpqpqp [4k\]: R
+]
+;W[eh]
+;B[gh]C[levye [3k\]: f11 ?
+]
+;W[dg]
+;B[fe]
+;W[eg]
+;B[fj]
+;W[fk]
+;B[ek]C[levye [3k\]: looks dead to me
+MikePhelps [7d?\]: b still dead, nevertheless w played some weird moves in the center
+]
+;W[fi]
+;B[qp]
+;W[rq]
+;B[sp]C[a2g [5k\]: s1 alive
+]
+;W[sn]
+;B[sm]
+;W[sq]
+;B[sn]
+;W[rs]C[GoBaron1 [-\]: W+R
+osil [7k\]: res
+GoBaron1 [-\]: thanks for wathing
+elsky [1d\]: Vlada for baron
+scurge [?\]: Wooooow 
+elsky [1d\]: thx for the relay
+Yanwangye [-\]: what does w play after b f11? Oo
+osil [7k\]: thanks Go Baron
+])

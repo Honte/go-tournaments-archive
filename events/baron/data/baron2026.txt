@@ -1,0 +1,17 @@
+; TC[T261127E]
+; CL[A]
+; EV[Go Baron Challenger]
+; PC[CZ, Brno]
+; DT[2026-11-27,2026-11-29]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by Lukan)]
+;.
+1 Simara Jan     1p CZ  Imba  0+     4+     2+     3+     2+     5    1     |10749860
+2 Prokop Jan     6d CZ  Imba  7+     3+     1-     4+     1-     3    2     |10433654
+3 Kruml Ondrej   6d CZ  Imba  6+     2-     5+     1-     0=     2    3     |10886524
+4 Komin Jan      5d CZ  APWS  5+     1-     6+     2-     0=     2    3     |19637596
+5 Kostka Ivan    4d CZ  TFMi  4-     0+     3-     0=     0=     1    5     |10286716
+6 Cipra Petr     3d CZ  CPis  3-     7+     4-     0=     0=     1    5     |10249503
+7 Salom Ludek    3d CZ  APra  2-     6-     0=     0=     0=     0    7     |10586103

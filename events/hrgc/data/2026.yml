@@ -1,0 +1,50 @@
+top:
+  - 
+  - 
+  - Teo Sladetic
+name: 33rd Croatian Championship
+stages:
+  - type: tournament
+    file: hr2026.txt
+    dir: 2026/top6
+    placeOffset: 1
+    promoted: 1
+    name: Challengers
+    scoringColumns:
+      - wins
+      - sos
+      - sosos
+      - null
+    breakers:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-4 1:B+R round:4 sgf:2026/top6/4-RokoCrvelin-TadejTukara.sgf ogs:https://online-go.com/review/1833367
+      - 1-6 1:B+23.5 round:2 sgf:2026/top6/2-RokoCrvelin-KarloVlahovic.sgf ogs:https://online-go.com/review/1832802
+      - 2-1 1:W+R round:5 sgf:2026/top6/5-TeoSladetic-RokoCrvelin.sgf ogs:https://online-go.com/review/1833478
+      - 2-4 2:B+R round:3 sgf:2026/top6/3-TeoSladetic-TadejTukara.sgf ogs:https://online-go.com/review/1832909
+      - 2-5 2:B+25.5 round:1 sgf:2026/top6/1-TeoSladetic-MirtaGrigoriu.sgf ogs:https://online-go.com/review/1832707
+      - 3-1 1:W+2.5 round:1 sgf:2026/top6/1-OliverSkocic-RokoCrvelin.sgf ogs:https://online-go.com/review/1832709
+      - 3-2 2:W+R round:2 sgf:2026/top6/2-OliverSkocic-TeoSladetic.sgf ogs:https://online-go.com/review/1832801
+      - 3-5 3:B+R round:4 sgf:2026/top6/4-OliverSkocic-MirtaGrigoriu.sgf ogs:https://online-go.com/review/1833366
+      - 4-3 3:W+8.5 round:5 sgf:2026/top6/5-TadejTukara-OliverSkocic.sgf ogs:https://online-go.com/review/1833479
+      - 4-5 4:B+1.5 round:2 sgf:2026/top6/2-TadejTukara-MirtaGrigoriu.sgf ogs:https://online-go.com/review/1832803
+      - 5-1 1:W+R round:3 sgf:2026/top6/3-MirtaGrigoriu-RokoCrvelin.sgf ogs:https://online-go.com/review/1832910
+      - 5-6 5:B+R round:5 sgf:2026/top6/5-MirtaGrigoriu-KarloVlahovic.sgf ogs:https://online-go.com/review/1833480
+      - 6-2 2:W+R round:4 sgf:2026/top6/4-KarloVlahovic-TeoSladetic.sgf ogs:https://online-go.com/review/1833365
+      - 6-3 3:W+8.5 round:3 sgf:2026/top6/3-KarloVlahovic-OliverSkocic.sgf ogs:https://online-go.com/review/1832911
+      - 6-4 4:W+6.5 round:1 sgf:2026/top6/1-KarloVlahovic-TadejTukara.sgf ogs:https://online-go.com/review/1832708
+  - type: tournament
+    name:
+      pl: Finał
+      en: Final
+    file: hr2026playoff.txt
+    dir: 2026/final
+    notes: to be decided
+    scoringColumns:
+      - wins
+      - null
+      - null
+      - null
+    breakers:
+      - wins

@@ -24,13 +24,13 @@ stages:
       - 4-18 4:B+R round:1 sgf:2012/iapgc/1-ManamiTakenoHaruoYomo-KazukoYamazakiKazuhikoSato.sgf
       - 5-28 5:B+R round:1 sgf:2012/iapgc/1-NaokoHiguchiHiroshiTerada-CarleJoubertFrancoisvanNiekerk.sgf
       - 6-21 6:B+R round:3 sgf:2012/iapgc/3-MaikoTaniKosukeShimizu-UuganbatMunkhErdeneKhadbaatarDeleg.sgf
-      - 7-16 7:B+R round:4 sgf:2012/iapgc/4-YukaKimotoHironobuMori-XFHarfinaDanielThalib.sgf
+      - 7-16 7:B+R round:4 sgf:2012/iapgc/4-YukaKimotoHironobuMori-HarfinaShiaDanielThalib.sgf
       - 8-3 3:W+R round:5 sgf:2012/iapgc/5-YuHuaLuTangYuTsai-NaokoAraiMinoruKuramoto.sgf
       - 10-20 10:B+R round:5 sgf:2012/iapgc/5-NataliaKovalevaDmitrijSurin-MasakoItoMamoruTakasusuki.sgf
       - 12-7 7:W+R round:1 sgf:2012/iapgc/1-AyumiSaooAkiraSaoo-YukaKimotoHironobuMori.sgf
       - 14-11 11:W+R round:2 sgf:2012/iapgc/2-AmySuLionelZhang-KlaraZaloudkovaJanHora.sgf
-      - 16-17 17:W+R round:1 sgf:2012/iapgc/1-XFHarfinaDanielThalib-MilenaBocleSimonBillouet.sgf
-      - 16-23 16:B+R round:5 sgf:2012/iapgc/5-XFHarfinaDanielThalib-ElinaPieniniemiAnttiTormanen.sgf
+      - 16-17 17:W+R round:1 sgf:2012/iapgc/1-HarfinaShiaDanielThalib-MilenaBocleSimonBillouet.sgf
+      - 16-23 16:B+R round:5 sgf:2012/iapgc/5-HarfinaShiaDanielThalib-ElinaPieniniemiAnttiTormanen.sgf
       - 18-25 18:B+R round:3 sgf:2012/iapgc/3-KazukoYamazakiKazuhikoSato-ViktoriiaKorsakDmytroYatsenko.sgf
       - 20-9 9:W+R round:2 sgf:2012/iapgc/2-MasakoItoMamoruTakasusuki-KayokoItoiSatoruFukuda.sgf
       - 22-13 13:W+R round:3 sgf:2012/iapgc/3-SieglindeGruberHelmutWiltschek-SanaeKishimotoYusukeWatanabe.sgf

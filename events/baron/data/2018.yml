@@ -1,0 +1,58 @@
+website:
+  - https://goweb.cz/2018/12/finalegobarona/
+  - https://goweb.cz/2018/11/go-baron-2018/
+top:
+  - Jan Hora
+  - Lukas Podpera
+  - Jan Simara
+name: 7th Go Baron
+stages:
+  - type: tournament
+    file: baron2018.txt
+    dir: 2018/baron
+    placeOffset: 1
+    promoted: 1
+    name: Challenger
+    scoringColumns:
+      - wins
+      - place
+    breakers:
+      - place
+    columns:
+      - wins
+    findSharedPlaces: true
+    games:
+      - 1-5 1:B+R round:4 sgf:2018/baron/4-JanHora-PetrCipra.sgf
+      - 1-7 1:B+R round:3 sgf:2018/baron/3-JanHora-JakubMirka.sgf
+      - 2-1 1:W+0.5 round:7 sgf:2018/baron/7-JanSimara-JanHora.sgf
+      - 2-1 1:W+R round:5 sgf:2018/baron/5-JanSimara-JanHora.sgf
+      - 2-3 2:B+R round:4 sgf:2018/baron/4-JanSimara-JanProkop.sgf
+      - 2-8 2:B+R round:2 sgf:2018/baron/2-JanSimara-TomasKoranda.sgf
+      - 3-2 2:W+R round:6 sgf:2018/baron/6-JanProkop-JanSimara.sgf
+      - 3-4 3:B+T round:5 sgf:2018/baron/5-JanProkop-VladimirDanek.sgf
+      - 3-9 3:B+R round:2 sgf:2018/baron/2-JanProkop-RadekNechanicky.sgf
+      - 6-1 6:B+9.5 round:2 sgf:2018/baron/2-OndrejKruml-JanHora.sgf
+      - 6-3 3:W+R round:3 sgf:2018/baron/3-OndrejKruml-JanProkop.sgf
+      - 6-4 4:W+2.5 round:4 sgf:2018/baron/4-OndrejKruml-VladimirDanek.sgf
+      - 7-3 3:W+R round:1 sgf:2018/baron/1-JakubMirka-JanProkop.sgf
+      - 8-4 8:B+3.5 round:1 sgf:2018/baron/1-TomasKoranda-VladimirDanek.sgf
+      - 8-5 5:W+R round:3 sgf:2018/baron/3-TomasKoranda-PetrCipra.sgf
+      - 9-4 4:W+0.5 round:3 sgf:2018/baron/3-RadekNechanicky-VladimirDanek.sgf
+      - 10-7 7:W+12.5 round:2 sgf:2018/baron/2-PetrKouba-JakubMirka.sgf
+      - 11-2 2:W+R round:1 sgf:2018/baron/1-OndrejKachyna-JanSimara.sgf
+      - 12-1 1:W+26.5 round:1 sgf:2018/baron/1-MartinKuzela-JanHora.sgf
+      - 12-5 5:W+R round:2 sgf:2018/baron/2-MartinKuzela-PetrCipra.sgf
+  - type: tournament
+    name: Final
+    file: baron2018final.txt
+    dir: 2018/final
+    scoringColumns:
+      - wins
+    breakers:
+      - wins
+    games:
+      - 1-2 1:B+3.5 round:5 sgf:2018/final/5-JanHora-LukasPodpera.sgf
+      - 1-2 1:B+R round:1 sgf:2018/final/1-JanHora-LukasPodpera.sgf
+      - 1-2 2:W+8.5 round:3 sgf:2018/final/3-JanHora-LukasPodpera.sgf
+      - 2-1 1:W+16.5 round:2 sgf:2018/final/2-LukasPodpera-JanHora.sgf
+      - 2-1 2:B+9.5 round:4 sgf:2018/final/4-LukasPodpera-JanHora.sgf

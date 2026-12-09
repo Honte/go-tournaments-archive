@@ -1,0 +1,595 @@
+(;CA[utf-8]FF[4]ST[2]RU[AGA]OT[1x30 byo-yomi]AP[CGoban:3]SZ[19]GM[1]GN[Go Baron Title Match g. 3; W\: Podpera 7D B\: Hora 6D]
+EV[Go Baron Title Match ]RO[3]DT[2018-12-15]PC[The KGS Go Server at http\://www.gokgs.com/]
+PB[Jan Hora]BR[6d]PW[Lukas Podpera]WR[7d]KM[7.5]TM[3600]RE[W+8.5]AN[Veedee = Vladimir Danek]
+MULTIGOGM[1]
+;B[qd]C[CZBaron1 [-\]\: Ahoj
+CZBaron1 [-\]\: Cheers
+Laman [2d\]\: ahoj
+];W[dp];B[dd]
+;W[pp];B[qq]C[lukep [4k\]\: ahoj
+];W[pq];B[qp]C[CZBaron1 [-\]\: Hopefully Lukan will show his strength now
+]
+;W[po];B[rn];W[oc]C[CZBaron1 [-\]\: Otherwise this is the last game
+lukep [4k\]\: yesterday's match was disappointing 
+decros [1d\]\: lukan's got quite a work to do now
+Laman [2d\]\: 2-0, must be pressuring for both
+decros [1d\]\: for Hezi?
+CZBaron1 [-\]\: Both look very relaxed. They must be used to such matches.
+ctdogpdf\: its just a game of go, why should they be anxious ?
+]
+;B[kc]C[Laman [2d\]\: yeah, and just some pieces of metal as the prizes
+CZBaron1 [-\]\: If you have no other income, it is more than game
+ctdogpdf\: i doubt amateurs have go as regular income
+]
+;W[pf]C[cheater [7d\]\: some do
+CZBaron1 [-\]\: Even I had it for a couple of years. Lukan is stronger.
+]
+;B[od];W[nd];B[oe];W[pc]C[lukep [4k\]\: It's more than just money. Playing go for a living doesn't make much financial sense. It's a desire to build a legacy and a love for the game. 
+ctdogpdf\: build a legacy ^^
+lukep [4k\]\: I'm sure the money doesn't help though. 
+ctdogpdf\: money is such a problem
+ctdogpdf\: we should get rid of it
+decros [1d\]\: who's relaying?
+CZBaron1 [-\]\: Veedee
+CZBaron1 [-\]\: Vladimir Danek
+]
+;B[qe];W[qc]C[ctdogpdf\: why dont you use a camera and a transcribing program ?
+Laman [2d\]\: is there a transcribing program?
+]
+;B[qh]C[ctdogpdf\: ive seen that computer auto relaying
+];W[cf]C[CZBaron1 [-\]\: I dont know a perfect program. Game record with a mistake is for nothing
+]
+;B[ch];W[cc];B[cd];W[dc];B[ed]C[ctdogpdf\: humans recorders make mistakes all the time
+]
+;W[bd];B[be];W[bc];B[bf];W[fc];B[jp]C[decros [1d\]\: more than software?
+Laman [2d\]\: i don't know of any usable program. if you do, please send link
+CZBaron1 [-\]\: There are bad recorders, good recorders and superb recorders.
+decros [1d\]\: \:D
+cheater [7d\]\: i like that the scribes are humans, it's definitely not many mistakes and they can tell you important info, that softwares can't
+CZBaron1 [-\]\: Laman is able to record 2 lightning games simultaneously   \:)
+]
+;W[hq];B[mp]C[decros [1d\]\: is he? \:) 
+Laman [2d\]\: haha, for sure not reliably O\:-)
+indianayk [3d\]\: if you have camera on top of the board, it seems to be easy to program it
+CZBaron1 [-\]\: In the previous game, sbd asked if you can record the fast end game correctly. You did and wrote long chats.
+indianayk [3d\]\: ok
+]
+;W[qn]C[Laman [2d\]\: indianayk\: i agree. the thing is, no one did yet
+decros [1d\]\: this point is always painful for B, isnt it?
+ctdogpdf\: https\://github.com/Vaufreyd/Go-CamRecorder
+ctdogpdf\: for time info there are wifi clocks too
+]
+;B[qm]C[decros [1d\]\: cheater is right though, SW couldnt chat with us yet \:)
+]
+;W[qr]C[CZBaron1 [-\]\: Even if SW could, I would still prefer people.
+];B[rr]C[ctdogpdf\: people poop, computers dont
+Laman [2d\]\: ctdog\: not bad, thanks
+ctdogpdf\: you're welcome
+ctdogpdf\: always happy to help
+]
+;W[ro];B[qo];W[pn];B[rp];W[rm];B[so]C[ctdogpdf\: fight didnt start yet
+lukep [4k\]\: f16 lookingnice
+lukep [4k\]\: or g15 depending 
+CZBaron1 [-\]\: time\: B 52 min, W 60 min
+]
+;W[mn]C[ctdogpdf\: f16 is weakening l17 ? and g15 aint sente and no good moyo expansion ?
+decros [1d\]\: W doesnt wanna capture?
+ctdogpdf\: capture what ?
+decros [1d\]\: the stone
+cheater [7d\]\: i guess it's not worth accepting f16 for b
+lukep [4k\]\: it's not worth it
+]
+;B[pm];W[om]C[decros [1d\]\: F16 wouldnt have broken, would it?
+cheater [7d\]\: yeah
+cheater [7d\]\: it would
+]
+;B[ol]C[reactive [1d\]\: double hane
+ctdogpdf\: who do you think has better position  ?
+lukep [4k\]\: then imagine how big d6 is
+miao [8d\]\: q8 is certainly an option
+ctdogpdf\: is the fight good for w ?
+decros [1d\]\: isn't it too early to tell?
+ctdogpdf\: i mean q8 leads to fight right ?
+miao [8d\]\: i don´t like l17 and especially how the josekis at the top played out for black
+CZBaron1 [-\]\: B q9 was passive, so Jan had to play p8
+CZBaron1 [-\]\: because he is Jan (Hora)
+miao [8d\]\: q9 would lose the game immediately
+miao [8d\]\: i think
+decros [1d\]\: they meant Q8 now i guess
+miao [8d\]\: white get´s to fix his shape immediately
+miao [8d\]\: p8 is the only move i think
+]
+;W[nl]C[decros [1d\]\: so a peaceful progression now?
+miao [8d\]\: o8 is propably a bit safter than q8
+cheater [7d\]\: o8, interesting, but why?
+decros [1d\]\: B gets the side, W settles?
+cheater [7d\]\: black will extend and then?
+miao [8d\]\: what do you prefer pavol<ß
+miao [8d\]\: connect i guess
+cheater [7d\]\: extend or cut were the options to me
+ctdogpdf\: if b extends cant w attack the bottom stones ?
+miao [8d\]\: aim for r9 and r11 maybe
+cheater [7d\]\: p6 is still there
+]
+;B[pk]C[miao [8d\]\: oh
+miao [8d\]\: now white gains something right?
+];W[ok];B[pl]
+C[miao [8d\]\: with atari connect
+];W[nn]C[dfdfdfdf\: o3
+miao [8d\]\: q9 is weird to me
+miao [8d\]\: ...
+]
+;B[nk]C[dfdfdfdf\: huh
+decros [1d\]\: the "fighting" atari?
+miao [8d\]\: it makes p10 a hot spot on the board
+]
+;W[mk]C[miao [8d\]\: but black would rather help his k4 guy
+cheater [7d\]\: j5 is also a pretty hot spot
+miao [8d\]\: yes
+CZBaron1 [-\]\: B relyes on his fighting strength.
+CZBaron1 [-\]\: It is not easy to kill his stones
+ctdogpdf\: that went pretty ok for him in previous game
+]
+;B[nj]C[miao [8d\]\: j5 k5 k6 j6 l7 m5 l5 m4 might be a continuation
+];W[ll]C[dfdfdfdf\: what
+dfdfdfdf\: why would he connect
+dfdfdfdf\: lol
+]
+;B[io]C[dfdfdfdf\: j5 was the play for sure
+decros [1d\]\: wow what a thickness W got
+cheater [7d\]\: he doesnt j5? \:O and he let black take p9 in sente? that's definitely not the correcct way
+dfdfdfdf\: ya most definitley not
+ctdogpdf\: what does thickness does if no attack ?
+dfdfdfdf\: and his shape is terrible
+]
+;W[go]C[dfdfdfdf\: the entire p7 group is heavy and makes no points - his stones there are very inefficent
+cheater [7d\]\: his shape is great, but too many stones were used to make it...
+dfdfdfdf\: if black b5 now I think hes doing very well
+dfdfdfdf\: with j3 and o2 I think its ok to tenuki here
+cheater [7d\]\: but still, it's hard to say who is leading
+ctdogpdf\: expecting to push out with jumps along g line then c10 ?
+miao [8d\]\: what do you think about the opening? To me it seemed like a big success for white
+dfdfdfdf\: everything other than n10 lol
+cheater [7d\]\: miao, to me too
+ctdogpdf\: w has 2 corners, b is kinda ippoji and has a weak group ?
+dfdfdfdf\: go with b5 here
+]
+;B[il];W[co]C[dfdfdfdf\: im so confused
+dfdfdfdf\: what is j8
+decros [1d\]\: not getting his group killed?
+dfdfdfdf\: unkillable
+ctdogpdf\: unkillable ?
+dfdfdfdf\: like i said with j3 and o2 you can't kill that group
+ctdogpdf\: what about surroundable ?
+ctdogpdf\: pokkable ?
+decros [1d\]\: is it too early to count points? \:D
+]
+;B[ck]C[ctdogpdf\: no way
+Selozhd [-\]\: looks like a good time to count
+ctdogpdf\: is it a solid 30 bottom left ?
+Weishenme [6d\]\: J7 tempting now
+Shalom [11k\]\: j10 ?
+Selozhd [-\]\: I count 25 for bottom left
+ctdogpdf\: what about the top ?
+ctdogpdf\: id like to make b run
+indianayk [3d\]\: i still like j8. otherwise, w will gain points like k2, etc and attacking
+valkyre [1d\]\: l17 lonely
+dfdfdfdf\: is k2 bigger or b5 bigger 
+CZBaron1 [-\]\: B might have 2 weak groups, but splitting attack is difficult to arrange.
+CZBaron1 [-\]\: profitable attack
+decros [1d\]\: but does W need to attack anything?
+indianayk [3d\]\: b5 likely creates two weak groups
+Weishenme [6d\]\: k2 ,J17 also good choices
+dfdfdfdf\: so first of all, k2 is still possible right now. Second, b5 doesn't create a weak group
+miao [8d\]\: hard to find a plan for white how to use blacks group to profit
+miao [8d\]\: k2 j7 and n17 seem decent to me in terms of size though
+miao [8d\]\: but neither is putting a lot of pressure on blacks group
+ctdogpdf\: w is solid too
+ctdogpdf\: hard to put pressure on him
+]
+;W[jr]C[decros [1d\]\: this takes both points and attacks, no?
+dfdfdfdf\: this is why j8 is so bad
+miao [8d\]\: it depens
+miao [8d\]\: it threatens to take more points 
+ctdogpdf\: j7 next looks painful
+miao [8d\]\: but in an area where white is extremely thick
+miao [8d\]\: so the value is not too great
+decros [1d\]\: how about
+miao [8d\]\: also f3 might become a weakpoint
+valkyre [1d\]\: k2 nice
+decros [1d\]\: if this secures the bottom left W could be saiying that's already enough?
+Shalom [11k\]\: black might consider tenuki at h17 perhaps ?
+valkyre [1d\]\: steals the base
+miao [8d\]\: i think a natural move would be g6
+miao [8d\]\: to help the group and build the center
+miao [8d\]\: but then f3 disappears
+CZBaron1 [-\]\: miao\: how got f3 more aji than before k2 ? Could you explain pls
+ctdogpdf\: because of the cut ?
+Orcbolg [3d\]\: how many rounds do they play?
+Orcbolg [3d\]\: they played yesterday right?
+ctdogpdf\: they played this morning
+decros [1d\]\: B needs to win 1, W 3
+CZBaron1 [-\]\: Match for 3 wins. Score is 2Q
+CZBaron1 [-\]\:  0
+Orcbolg [3d\]\: thanks
+miao [8d\]\: the attachment of h2 is potentially more annyoing after k2
+decros [1d\]\: H2??
+Laman [2d\]\: you can find detailed info in CZBaron1's profile
+miao [8d\]\: if we think in terms of life an death
+CZBaron1 [-\]\: I am not used to this keyboard where backspace is next to enter  \:(
+miao [8d\]\: like f3 r4 h2
+miao [8d\]\: *f3 e4 h2
+decros [1d\]\: so H2 a probe?
+miao [8d\]\: yes
+dfdfdfdf\: its just a shape thing
+decros [1d\]\: nice, would never occur to me
+miao [8d\]\: but there is more to it
+Shalom [11k\]\: f3 g3 and ?
+dfdfdfdf\: you would never probe with h2 right here
+dfdfdfdf\: hes using it to explain the l&d here later
+Weishenme [6d\]\: H9
+dfdfdfdf\: i would think
+ctdogpdf\: h9 ?
+ctdogpdf\: looks slow
+miao [8d\]\: f3 f4 g2 h4 gives black life in the corner with c3 but substancially weakens the already weak center stones of black
+decros [1d\]\: actually how much potential does B have in the center?
+decros [1d\]\: in the upper right quarter i mean
+dfdfdfdf\: not very much tbh
+decros [1d\]\: upper left*
+miao [8d\]\: hard to say
+ctdogpdf\: there's no point in the center anyway
+miao [8d\]\: it might depend on how much he is willing to give up with his weak group
+decros [1d\]\: perhaps none with B's weak group?
+]
+;B[fq]C[ctdogpdf\: gg
+decros [1d\]\: probe?
+miao [8d\]\: i like this style of play
+]
+;W[ho]C[Orcbolg [3d\]\: l9?
+CZBaron1 [-\]\: Hora is in a good shape this weekend
+miao [8d\]\: j6 propably i guess
+decros [1d\]\: is W aiming at J/K7?
+ctdogpdf\: i like the style of play where you offer your opponent the choice between being dead and being behind
+miao [8d\]\: l9 is not unthinkable though
+miao [8d\]\: but j7 pertains a big shape weakness
+Orcbolg [3d\]\: yeah it is thin
+Weishenme [6d\]\: b had advantage, so I don't get this f3
+miao [8d\]\: black still has an advantage
+miao [8d\]\: i think
+miao [8d\]\: at least if he had one before
+CZBaron1 [-\]\: I think that B had never adv.  Black got sth extra on the right side after bad opening.
+]
+;B[kk]C[miao [8d\]\: that is possible czbaron
+Shalom [11k\]\: so what aji does f3 have ?
+miao [8d\]\: hard to say
+ctdogpdf\: if b wins 3-0 against 7d, does he rank up ?
+Orcbolg [3d\]\: haha this is nice 
+dfdfdfdf\: l5?
+miao [8d\]\: depends how white wants to deal with it shalom
+Orcbolg [3d\]\: inviting a fight
+miao [8d\]\: if e c3 e2 b5 will be an aji for example
+miao [8d\]\: *e4 first move
+CZBaron1 [-\]\: Black was afraid that he might lose his 6dan grade, so now he is safe
+]
+;W[mj]C[Orcbolg [3d\]\: what is the best move now?
+Shalom [11k\]\: o11 I suppose
+ctdogpdf\: what about going center now ?
+ctdogpdf\: g15 or sth ?
+Shalom [11k\]\: but I have to admit, that is a 11k move
+Orcbolg [3d\]\: d6 looks like a good way to poke the shape
+wade [7d\]\: l5 looks like a nice tesuji
+wade [7d\]\: l6*
+wade [7d\]\: nope still l5
+decros [1d\]\: miai?
+wade [7d\]\: seems like it
+miao [8d\]\: not sure l5 is enough at the moment though
+wade [7d\]\: i didnt mean now \:)
+miao [8d\]\: because b will get j6 l4 k3 l2
+wade [7d\]\: f4 is more important
+decros [1d\]\: is b thinking about how to respond locally?
+miao [8d\]\: but yeah that is one of the reasons why i like j6 bettter
+decros [1d\]\: or where to tenuki?
+dfdfdfdf\: pretty sure black can d2
+dfdfdfdf\: and then h2
+miao [8d\]\: n10 is very valuable for white
+miao [8d\]\: and o11 as well
+decros [1d\]\: ah, so B won't respond?
+Orcbolg [3d\]\: yeah b needs sente
+sheeryjay [?\]\: CZBaron1, should I come to make some photos? Or does it look like there will be also game tomorrow?
+]
+;B[cq];W[dq];B[dr];W[er]C[miao [8d\]\: c3 is not the way
+Orcbolg [3d\]\: I dont think this is sente
+miao [8d\]\: too small i think
+miao [8d\]\: too passive
+miao [8d\]\: lukan is not even considering choices here
+ctdogpdf\: small and passive, thats painful to hear
+]
+;B[br]C[decros [1d\]\: small??
+miao [8d\]\: not that small though^^
+];W[ds];B[cs]
+;W[cr]C[decros [1d\]\: and there we go
+miao [8d\]\: but considering the boardstate i would not recommend it 
+Orcbolg [3d\]\: its a ko now so b got what he wanted
+miao [8d\]\: at all
+ctdogpdf\: so the fight starts with a ko
+Orcbolg [3d\]\: I think without a ko w would be just fine
+miao [8d\]\: a ko is good enough you think?
+CZBaron1 [-\]\: sheery\: you would be welcome today.
+ctdogpdf\: isnt j6 dangerous now ?
+]
+;B[ir]C[miao [8d\]\: this is an interesting threat
+miao [8d\]\: white will propably take i think
+miao [8d\]\: but not sure \:)
+Orcbolg [3d\]\: can w run out with p10?
+Selozhd [-\]\: is o11 a threat for w?
+ctdogpdf\: b would loose sente following this up ?
+miao [8d\]\: p10 is an option but that group could possibly become a burden for white
+miao [8d\]\: so it is not clear at all if p10 is recommendable
+miao [8d\]\: at least to me
+Orcbolg [3d\]\: it would make b profit disapper though
+miao [8d\]\: c13 looks like a more positive ko threat to me
+decros [1d\]\: so it wouldn be dead to begi with?
+miao [8d\]\: but e17 contains a lot of threats for black
+]
+;W[iq];B[dr]C[miao [8d\]\: so white needs to make a decision
+sheeryjay [?\]\: CZBaron1, how do I get up there without disturbing players? I can sms you when I am at door? Hopefully the game won't be finished in 50 minutes?
+decros [1d\]\: but if W loses this he would be quite behind no?
+]
+;W[ph]C[ctdogpdf\: maybe he will decide to flip the board and murder his opponent ?
+miao [8d\]\: this is a very good threat i feel
+Orcbolg [3d\]\: yeah p10 is coming \:D
+miao [8d\]\: i think i might tenuki this
+miao [8d\]\: s black
+SGlonsky [?\]\: Perhaps Not big enough 
+Shalom [11k\]\: e1 
+miao [8d\]\: black will just keep getting more and more overconentrated if he answers passivly
+]
+;B[ni]C[Orcbolg [3d\]\: wow
+miao [8d\]\: if he answers agressively like o11 he is taking big risks
+CZBaron1 [-\]\: These players are not weak
+]
+;W[qg]C[ctdogpdf\: here we go
+Shalom [11k\]\: hm, does not even take the ko
+dfdfdfdf\: s12
+Orcbolg [3d\]\: o15 needed now imo
+]
+;B[qi];W[pi]C[SGlonsky [?\]\: P10 no threat anymore 
+ctdogpdf\: lol
+SGlonsky [?\]\: Now it is again of course 
+miao [8d\]\: this looks dangerous for white actually
+Orcbolg [3d\]\: it seems w didnt gain at all
+CZBaron1 [-\]\: W 46 min, B 26 min
+]
+;B[pj];W[rh];B[ri]C[SGlonsky [?\]\: Q12 getting heavy 
+miao [8d\]\: q10 is a conservative choice
+ctdogpdf\: o13 now ?
+Shalom [11k\]\: o13 
+miao [8d\]\: s13 is the really spicy variation
+]
+;W[ng]C[Orcbolg [3d\]\: now w might just double hame
+Orcbolg [3d\]\: I think running diht would be bad for w
+Orcbolg [3d\]\: fight*
+Shalom [11k\]\: o15 
+]
+;B[ne]C[miao [8d\]\: i dont´t think whites shape allows a doubble hane
+miao [8d\]\: also this result is questionable for white still
+Orcbolg [3d\]\: I would just try to seal top side
+]
+;W[mg]C[ctdogpdf\: wow
+miao [8d\]\: you cannot
+miao [8d\]\: n13 is the only move
+Orcbolg [3d\]\: hmm
+dfdfdfdf\: white is playing pretty bad tbh
+Orcbolg [3d\]\: this is so risky
+miao [8d\]\: n16 now i guess
+dfdfdfdf\: like huh
+Shalom [11k\]\: n16 o17 m15 ?
+Orcbolg [3d\]\: b will have good shape on top
+dfdfdfdf\: n16 and then after m15
+Orcbolg [3d\]\: and e1 is huge after b gains sente
+dfdfdfdf\: and then he can still cut with m11
+]
+;B[og]C[miao [8d\]\: i think white will get to connect
+];W[of]C[miao [8d\]\: p13 is in a way stupid
+miao [8d\]\: black can always get it but doesn´t want it
+miao [8d\]\: because white get´s stronger and black gets weaker
+miao [8d\]\: all black get´s is the option for some points
+dfdfdfdf\: ya p13 is bad
+dfdfdfdf\: not a doubt
+miao [8d\]\: when this happens to you as black
+ctdogpdf\: maybe theres a crazy deep reading behind ?
+dfdfdfdf\: lol no
+miao [8d\]\: take a breath and go back to plan a
+Weishenme [6d\]\: b p12 not ok it seems
+miao [8d\]\: atari at n16
+dfdfdfdf\: ya 
+dfdfdfdf\: and just continue on
+ctdogpdf\: m12 ?
+miao [8d\]\: m12 is too fighsty
+miao [8d\]\: pushing white into a potential moyo while leaving own shape weaknesses on the top
+ctdogpdf\: what now ?
+Shalom [11k\]\: take the stone at s12 first ?
+Laman [2d\]\: my Lizzie has b at 43% and would follow with N16
+]
+;B[oh];W[pg]C[miao [8d\]\: no wonder
+miao [8d\]\: eventough i am a bit more critical of blacks position
+sheeryjay [?\]\: CZBaron1, I'll be at the bottom door to the building at 18\:20 hopefully
+]
+;B[rg]C[CZBaron1 [-\]\: sheery\: ok
+Weishenme [6d\]\: s14 only move no ?
+aloshain\: maybe white's considering taking ko?
+]
+;W[rf]C[miao [8d\]\: s14 is not forced at all
+];B[sh]C[miao [8d\]\: as well as r14 after atari
+]
+;W[oi];B[oj]C[Shalom [11k\]\: how about n15 here
+];W[me]C[miao [8d\]\: hehe
+miao [8d\]\: lukan is couragous
+miao [8d\]\: sacrifice
+miao [8d\]\: maybe
+miao [8d\]\: most likely
+]
+;B[md];W[nc];B[mf];W[le]C[chansiukit [1d\]\: no one care the lower left
+TORSTIN [2d?\]\: you do
+miao [8d\]\: no time to care yet \:)
+]
+;B[lf]C[miao [8d\]\: wow
+CZBaron1 [-\]\: Why not connect
+];W[nf]C[miao [8d\]\: he didn´t like the result of the sacrifice i guess
+chansiukit [1d\]\: r14?
+miao [8d\]\: now he get´s to squeese
+McCormick [1k\]\: so s15?
+ctdogpdf\: l15 first ?
+]
+;B[ke];W[ld];B[lc];W[mc];B[kd];W[md]C[Shalom [11k\]\: does that contribute to a potential moyo ?
+ctdogpdf\: potentially
+]
+;B[re];W[pd]C[ctdogpdf\: and theres still this bottom left ko
+ogolony [-\]\: e1 
+]
+;B[es]C[Shalom [11k\]\: ah right, forgot about that ko
+CZBaron1 [-\]\: Dont give advise !
+ctdogpdf\: lol
+miao [8d\]\: what does lizzy think now?
+miao [8d\]\: black ahead?
+Laman [2d\]\: 24% \:)
+jibun [3k\]\: ?
+miao [8d\]\: lol
+Orcbolg [3d\]\: w ahead more I think
+miao [8d\]\: interesting
+]
+;W[ko]C[ctdogpdf\: when ahead get more ahead
+];B[jq];W[kr]C[jibun [3k\]\: w easy to move to center
+jibun [3k\]\: w ahead i think
+Shalom [11k\]\: h2 now ?
+]
+;B[hr]C[Laman [2d\]\: then again, my Lizzie is not very bright, poor gal
+];W[gr]
+;B[gq]C[ctdogpdf\: you date a stupid girl too ?
+Orcbolg [3d\]\: lol what
+];W[is]
+;B[fr];W[hs]C[Laman [2d\]\: L5 was -18%
+miao [8d\]\: no surprise
+miao [8d\]\: i think lizzy wants to attack at h10 or so first
+miao [8d\]\: or c9 first
+]
+;B[eo]C[ctdogpdf\: what about e5 ?
+Orcbolg [3d\]\: I whink g17 is very valuable
+Shalom [11k\]\: I think c5 should find eyes
+]
+;W[dl];B[dk]C[ctdogpdf\: poking at the moyo ?
+CZBaron1 [-\]\: W 45, B 12 min
+to1al [7k?\]\: Kdo přenáší?
+ctdogpdf\: only at easters
+]
+;W[fl]C[miao [8d\]\: f7 highlights black´s shape wekanesses again
+];B[gm];W[ek]
+C[Orcbolg [3d\]\: c8
+];B[em];W[fm];B[fn];W[dm];B[gn]C[Orcbolg [3d\]\: very strange
+Orcbolg [3d\]\: b is fine now
+ctdogpdf\: now w running with a weak group into b's influence
+Orcbolg [3d\]\: j6 would be perfect for b
+CZBaron1 [-\]\: W destroying B moyo - other point of view
+ctdogpdf\: all other point of view must be destroyed
+Orcbolg [3d\]\: how is the pct?
+]
+;W[ei];B[bm];W[ci];B[bi];W[dh];B[cj];W[cg]C[ctdogpdf\: so messy
+];B[di]C[CZBaron1 [-\]\: messy? usual game
+]
+;W[eh]C[Orcbolg [3d\]\: its not go if your brain doesnt explode
+];B[bg];W[ef]C[CZBaron1 [-\]\: Everything cleared up now. Only the winner is unknown
+]
+;B[dn]C[ctdogpdf\: looks like a long game still
+];W[in]C[wade [7d\]\: g17?
+];B[hc]
+;W[fd];B[qf];W[pe];B[ce];W[rd]C[human [6d\]\: who won game 2?
+Laman [2d\]\: Hora did. he's leading 2-0
+human [6d\]\: thanks
+]
+;B[fb];W[gb];B[eb];W[ec];B[gc];W[db];B[hb]C[Heliodor [?\]\: the CZBaron finish is a best of 5?
+CZBaron1 [-\]\: Both are counting points now
+CZBaron1 [-\]\: Best of 5, yes
+Heliodor [?\]\: ty
+]
+;W[se];B[fe];W[ba];B[gi]C[Weishenme [6d\]\: life won"t be free
+Heliodor [?\]\: only two things are sure
+Heliodor [?\]\: death and taxes
+Warfreak2 [-\]\: and lukas beating noobs
+Weishenme [6d\]\: are u French ?
+Weishenme [6d\]\: --> heliodor
+Warfreak2 [-\]\: not that jan hora is a noob, of course, but i don't claim lukas surely beats him
+Heliodor [?\]\: German
+Heliodor [?\]\: je ne parle pas francais
+human [6d\]\: probably g13 /shrug
+]
+;W[gg]C[Heliodor [?\]\: \:-)
+Heliodor [?\]\: good guess
+];B[ge];W[hh]C[CZBaron1 [-\]\: B only 40 seconds
+]
+;B[pr];W[or];B[kh];W[hj]C[human [6d\]\: this could become ko after all
+Orcbolg [3d\]\: I think w just alive
+Orcbolg [3d\]\: and wins the game
+human [6d\]\: i mean if its between that and ko then b will choose the ko
+]
+;B[gk]C[Heliodor [?\]\: Weishemne, is there a French who claims "death and taxes" as intellectual property?
+]
+;W[gj];B[qs]C[ctdogpdf\: what does that mean ?
+];W[fk];B[hn]C[Heliodor [?\]\: Just a way to ask why Weishemne thought I´am French
+Heliodor [?\]\: this was a actually a citatiob of Benjamin Franklin
+human [6d\]\: i guess b has to play p1 soon
+Heliodor [?\]\: who lived for a coüple of years as American ambassador  in Paris
+]
+;W[jn];B[os];W[nr]C[Heliodor [?\]\: during the rule of Louis XVI
+human [6d\]\: i wonder if b laments not answering s16
+ctdogpdf\: i heard he liked kite a lot
+]
+;B[ej];W[fi];B[df];W[dg]C[Warfreak2 [-\]\: gooooo lukas
+];B[mb];W[nb];B[lb];W[if]
+;B[ii];W[hi]C[Heliodor [?\]\: yeah, thanks to Franklins kiting adventure a lot of buildings didn`t burn down during lightnings
+]
+;B[ie];W[kl]C[Heliodor [?\]\: but he was lucky to survive
+];B[jf]C[ctdogpdf\: maybe he was the original flash
+human [6d\]\: i think b should play h4
+Heliodor [?\]\: the one million volt man
+]
+;W[gp]C[Heliodor [?\]\: no hints, human!
+CZBaron1 [-\]\: h4 by B was a big sente
+]
+;B[fp]C[human [6d\]\: i'm going to count
+ctdogpdf\: i have a nephew who does that too
+]
+;W[ns]C[Heliodor [?\]\: not omly humans can count
+];B[nh];W[hf];B[ff];W[fg];B[fo]
+;W[hp];B[ps]C[human [6d\]\: its close but maybe w+ a couple
+CZBaron1 [-\]\: B played in his last second
+]
+;W[hd];B[id];W[de];B[cm];W[lg];B[kf];W[jk]C[SIkachnak [?\]\: W leading by couple points
+]
+;B[kj];W[fj];B[im];W[dj];B[ci];W[sg];B[sf];W[ea];B[ga];W[sg];B[rh];W[ji]C[McCormick [1k\]\: k11
+]
+;B[ki];W[jj];B[jh];W[ih];B[ik];W[ij];B[jm]C[decros [1d\]\: SE says W+18
+];W[km]
+C[Laman [2d\]\: keep in mind AGA rules
+];B[cl];W[el];B[fs];W[gs]C[Laman [2d\]\: which SE handles poorly
+]
+;B[gl];W[hk];B[hl];W[ee];B[ad];W[ac];B[ae]C[Heliodor [?\]\: SE a liar anyway
+];W[ma]
+;B[la];W[na];B[ig];W[da];B[fa];W[lk]C[human [6d\]\: give SE some slack, i can't figure out stone counting either
+]
+;B[en];W[ej];B[sf];W[he];B[gd]C[Heliodor [?\]\: but w seems really ahead
+];W[sg]
+;B[nm];W[mm];B[sf];W[qj];B[rj];W[sg];B[bb];W[ab];B[sf];W[hg];B[jg];W[sg];B[kn];W[ln]
+;B[sf];W[rs];B[ss];W[sg];B[jo];W[kn];B[sf];W[qk];B[rk];W[sg];B[lh];W[sf];B[mh];W[lj]
+C[CZBaron1 [-\]\: komi is 6.5, as W could not play last
+CZBaron1 [-\]\: W 8.5
+Laman [2d\]\: thank you, CZBaron
+decros [1d\]\: game over?
+Heliodor [?\]\: 3\:9 would be too painful for us kibitzers
+Heliodor [?\]\: 3\:0
+CZBaron1 [-\]\: 2 \: 1 for Hora
+aloshain\: well done Lukas!
+to1al [7k?\]\: Thx for streem
+Laman [2d\]\: CZBaron\: see you tomorrow morning at Karlín
+CZBaron1 [-\]\: at 9.00
+CZBaron1 [-\]\: Laman will be welcome  \:)
+])

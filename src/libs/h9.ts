@@ -65,7 +65,7 @@ export function parseH9(input: string): H9Tournament {
     dates: properties.DT ? properties.DT.split(',').map((date) => date.trim()) : [],
     handicap: properties.HA ? parseInt(properties.HA.slice(1), 10) : 0,
     komi: parseFloat(properties.KM),
-    time: parseInt(properties.TM, 10),
+    time: parseTime(properties.TM),
     comments: properties.CM,
     results: rows.map((row) => parseRowResults(row, gameColumns)),
     other,
@@ -225,6 +225,27 @@ function parseLocation(location?: string) {
     country: index >= 0 ? location!.slice(0, index).trim() : undefined,
     location: index >= 0 ? location!.slice(index + 1).trim() : location?.trim(),
   };
+}
+
+const TIME_HOURS_REGEX = /^(?<hours>\d+(?:\.\d+)?)h(?<minutes>\d+(?:\.\d+)?)?$/i;
+
+function parseTime(value?: string): number {
+  const trimmed = value?.trim();
+
+  if (!trimmed) {
+    return Number.NaN;
+  }
+
+  const match = TIME_HOURS_REGEX.exec(trimmed);
+
+  if (match) {
+    const hours = parseFloat(match.groups!.hours);
+    const minutes = match.groups!.minutes ? parseFloat(match.groups!.minutes) : 0;
+
+    return hours * 60 + minutes;
+  }
+
+  return parseFloat(trimmed);
 }
 
 const PAIR_RANK = /^\d{1,2}[dkp]$/i;

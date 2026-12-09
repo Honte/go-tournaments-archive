@@ -1,0 +1,23 @@
+; TC[T241101B]
+; CL[A]
+; EV[Go Baron Qualification]
+; PC[CZ, Praha]
+; DT[2024-11-01,2024-11-03]
+; HA[h9]
+; KM[7.5]
+; TM[85]
+; CM[ (submitted by cieply)]
+;.
+;
+   1 Kachyna Ondrej                 3d CZ  Brno   10+/b    7+/b    3+/b    2+/w    4+/w    2+/w     6     1 |14725876
+   2 Kovarik Michal                 2d CZ  APra    8+/b    4+/b      0+    1-/b    3+/b    1-/b     4     2 |13050378
+   3 Konopac Daniel                 3d CZ  APra   11+/w    5+/w    1-/w    5+/b    2-/w      0=     3     3 |10298893
+   4 Sebela Jan                     3d CZ  Brno   12+/b    2-/w    9+/w    6+/w    1-/b      0=     3     3 |15462359
+   5 Caha Frantisek                 3d CZ  APWS    6+/w    3-/b    8+/b    3-/w      0=      0=     2     5 |15686935
+   6 Cipra Petr                     4d CZ  CPis    5-/b   11+/b    7+/b    4-/b      0=      0=     2     5 |10249503
+   7 Holecek David                  4d CZ  SRev    9+/w    1-/w    6-/w      0=      0=      0=     1     7 |10250504
+   8 Brunner Vit                    4d CZ  Imba    2-/w   12+/w    5-/w      0=      0=      0=     1     7 |12513842
+   9 Bartova Jitka                  3d CZ  APra    7-/b   10+/w    4-/b      0=      0=      0=     1     7 |13849748
+  10 Javurek Jaromir                3d CZ  APra    1-/w    9-/b      0=      0=      0=      0=     0    10 |10474189
+  11 Mirka Jakub                    3d CZ  Plze    3-/b    6-/w      0=      0=      0=      0=     0    10 |10262934
+  12 Timko Michal                   3d CZ  APWS    4-/w    8-/b      0=      0=      0=      0=     0    10 |16462072

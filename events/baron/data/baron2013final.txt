@@ -1,0 +1,13 @@
+; TC[T131206B]
+; CL[A]
+; EV[Go Baron Title Match]
+; PC[CZ, Praha]
+; DT[2013-12-06,2013-12-07]
+; HA[h9]
+; KM[7.5]
+; TM[120]
+; CM[ (submitted by cieply)]
+;.
+;
+1 Silt Ondrej     6d CZ  AKun  3        2+/b   2+/w   2+/b    |10337481
+2 Podpera Lukas   6d CZ  APWS  0        1-/w   1-/b   1-/w    |13201914

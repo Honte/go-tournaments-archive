@@ -1,0 +1,173 @@
+players:
+  - id: atomsu
+    name: Adriana Tomšů
+    pastNames:
+      - Adriana Tomsu
+    egd: 16225396
+  - id: bsnidal
+    name: Bronislav Snídal
+    pastNames:
+      - Bronislav Snidal
+    egd: 10750476
+  - id: dkonopac
+    name: Daniel Konopáč
+    pastNames:
+      - Daniel Konopac
+    egd: 10298893
+  - id: dholecek
+    name: David Holeček
+    pastNames:
+      - David Holecek
+    egd: 10250504
+  - id: fcaha
+    name: František Čáha
+    pastNames:
+      - Frantisek Caha
+    egd: 15686935
+  - id: ikostka
+    name: Ivan Kostka
+    egd: 10286716
+  - id: jmirka
+    name: Jakub Mírka
+    pastNames:
+      - Jakub Mirka
+    egd: 10262934
+  - id: jhora
+    name: Jan Hora
+    egd: 10401083
+  - id: jkomin
+    name: Jan Komín
+    pastNames:
+      - Jan Komin
+    egd: 19637596
+  - id: jprokop
+    name: Jan Prokop
+    egd: 10433654
+  - id: jsebela
+    name: Jan Šebela
+    pastNames:
+      - Jan Sebela
+    egd: 15462359
+  - id: jsimara
+    name: Jan Šimara
+    pastNames:
+      - Jan Simara
+    egd: 10749860
+  - id: jbartova
+    name: Jitka Bártová
+    pastNames:
+      - Jitka Bartova
+    egd: 13849748
+  - id: kdach
+    name: Karel Dach
+    egd: 10298508
+  - id: kzaloudkova
+    name: Klára Žaloudková
+    pastNames:
+      - Klara Zaloudkova
+    egd: 10798106
+  - id: lsalom
+    name: Luděk Šalom
+    pastNames:
+      - Ludek Salom
+    egd: 10586103
+  - id: lpodpera
+    name: Lukáš Podpěra
+    pastNames:
+      - Lukas Podpera
+    egd: 13201914
+  - id: mcieply
+    name: Martin Cieplý
+    pastNames:
+      - Martin Cieply
+    egd: 10801967
+  - id: mjurek
+    name: Martin Jurek
+    egd: 10213753
+  - id: mkuzela
+    name: Martin Kužela
+    pastNames:
+      - Martin Kuzela
+    egd: 10250702
+  - id: mtimko
+    name: Michal Timko
+    egd: 16462072
+  - id: ofidrmuc
+    name: Ondřej Fidrmuc
+    pastNames:
+      - Ondrej Fidrmuc
+    egd: 12501247
+  - id: okachyna
+    name: Ondřej Kachyňa
+    pastNames:
+      - Ondrej Kachyna
+    egd: 14725876
+  - id: okruml
+    name: Ondřej Kruml
+    pastNames:
+      - Ondrej Kruml
+    egd: 10886524
+  - id: osilt
+    name: Ondřej Šilt
+    pastNames:
+      - Ondrej Silt
+    egd: 10337481
+  - id: pcipra
+    name: Petr Cipra
+    egd: 10249503
+  - id: pkouba
+    name: Petr Kouba
+    egd: 14533926
+  - id: pnechanicky
+    name: Petr Nechanický
+    pastNames:
+      - Petr Nechanicky
+    egd: 10233267
+  - id: psvasek
+    name: Petr Svašek
+    pastNames:
+      - Petr Svasek
+    egd: 17550907
+  - id: pwinkelhoefer
+    name: Petr Winkelhöfer
+    pastNames:
+      - Petr Winkelhoefer
+    egd: 12662045
+  - id: rnechanicky
+    name: Radek Nechanický
+    pastNames:
+      - Radek Nechanicky
+    egd: 10250196
+  - id: rknecht
+    name: Richard Knecht
+    egd: 10462650
+  - id: tberkman
+    name: Tadeáš Berkman
+    pastNames:
+      - Tadeas Berkman
+    egd: 15050739
+  - id: tgrosser
+    name: Tomáš Grosser
+    pastNames:
+      - Tomas Grosser
+    egd: 10225908
+  - id: tkoranda
+    name: Tomáš Koranda
+    pastNames:
+      - Tomas Koranda
+    egd: 10233498
+  - id: tkozelek
+    name: Tomáš Koželek
+    pastNames:
+      - Tomas Kozelek
+    egd: 13850342
+  - id: vdanek
+    name: Vladimír Daněk
+    pastNames:
+      - Vladimir Danek
+    egd: 10213016
+  - id: zdach
+    name: Zbyněk Dach
+    pastNames:
+      - Zbynek Dach
+    egd: 10233872
