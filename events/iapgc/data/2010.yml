@@ -22,7 +22,7 @@ stages:
       - 10-13 10:B+R round:1 sgf:2010/1-IreneShaGanshengShi-SakiTobitaTakanariAbiru.sgf
       - 11-2 2:W+R round:1 sgf:2010/1-YuikoTaniYukiHirano-YurikoHiraokaSatoshiHiraoka.sgf
       - 12-6 6:W+21.5 round:5 sgf:2010/5-YuriSekiguchiAtsushiKoyama-AoiKumamotoTetsuyaHayashi.sgf
-      - 12-24 12:B+R round:2 sgf:2010/2-YuriSekiguchiAtsushiKoyama-XFHarfinaDanielThalib.sgf
+      - 12-24 12:B+R round:2 sgf:2010/2-YuriSekiguchiAtsushiKoyama-HarfinaShiaDanielThalib.sgf
       - 14-16 14:B+5.5 round:4 sgf:2010/4-ManamiTakenoHaruoYomo-KatarzynaMazurekLeszekSoldan.sgf
       - 15-21 15:B+14.5 round:5 sgf:2010/5-WanChenCurtisTang-SimapornSetthawongNuttakritTaechaamnuayvit.sgf
       - 16-19 16:B+R round:5 sgf:2010/5-KatarzynaMazurekLeszekSoldan-SaraTirabassiAndreaPartiti.sgf
